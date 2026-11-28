@@ -510,16 +510,16 @@ plans.push({
 plans.push({
   "date": "2026-11-28",
   "day": "Saturday, 28 November",
-  "title": "Where the Rain Keeps Watch",
-  "place": "Duskwood · rain-soaked lantern road; retrospective of Darkshire, Raven Hill and Blind Mary's farmhouse",
-  "level": "Level 26 · player confirmed · API: 264 completed IDs, 17 active",
-  "summary": "Xuthar continues his adventures through Duskwood and reports level 26. The original screenshot captures a lonely road in driving rain. Five Duskwood quests newly observed complete on 26 November are now incorporated into the story; no exact hand-in order or additional visits on 28 November are inferred.",
-  "reportUrl": "chronicle.html#duskwood-rain-2026-11-28",
-  "reportLabel": "Live Chronicle · Duskwood field report",
-  "bookUrl": "book.html?character=xuthar#x-nov28-where-rain-keeps-watch",
-  "bookLabel": "The Last Witness · Chapters 200–207",
-  "photo": "assets/images/screenshots/WoWScrnShot_112826_095956.webp",
-  "photoCaption": "28 November · Duskwood in the rain · Original 1920 × 1080 screenshot",
+  "title": "From Duskwood Rain to the Last Bell of Gnomeregan",
+  "place": "Duskwood · Dun Morogh · Gnomeregan · Darkshire",
+  "level": "Levels 26–27 · Gnomeregan conquered",
+  "summary": "After a morning on Duskwood’s lantern road, Xuthar and Carro Steelcave descend beneath Dun Morogh with Broken Tooth. Kernobee makes it out and Thermaplugg falls. Xuthar spends the night at the Scarlet Raven Tavern. The evening EU profile records level 27, 292 completed IDs and 16 active quests.",
+  "reportUrl": "chronicle.html#gnomeregan-2026-11-28",
+  "reportLabel": "Live Chronicle · Gnomeregan victory",
+  "bookUrl": "book.html?character=xuthar#x-nov28-bones-at-the-gate",
+  "bookLabel": "The Last Witness · Chapters 208–238",
+  "photo": "assets/images/screenshots/WoWScrnShot_112826_220605.jpg",
+  "photoCaption": "22:06:05 · Tinkers’ Court after the fall of Thermaplugg · Original 1920 × 1080 screenshot",
   "stops": [
     {
       "time": "26 November · 03:53 Italy · first official observation",
@@ -537,14 +537,59 @@ plans.push({
       "description": "The hermit's request for unusual liquor connects the mystery to Tavernkeep Smitts at the Scarlet Raven Tavern."
     },
     {
-      "time": "28 November · 03:43 Italy · latest official snapshot",
+      "time": "28 November · 03:43 Italy · morning profile",
       "title": "264 completed quest IDs · 17 active",
       "description": "The official level is still 25 at this check. Gather Rot Blossoms (#156) is newly active since 25 November. The Night Watch, Worgen in the Woods, Stalvan, Ira's Dagger, Sven's Revenge and the Totem of Infliction remain active."
     },
     {
       "time": "28 November · morning photograph and player report",
       "title": "Rain, lanterns and level 26",
-      "description": "Xuthar continues in Duskwood. The original screenshot shows a lone traveller on a wet cobbled road. The player confirms level 26; the precise route, online status and new hand-ins after the API check are unknown."
+      "description": "Xuthar walks a wet cobbled road in Duskwood. He reports reaching level 26 before the evening expedition."
+    },
+    {
+      "time": "17:13 · official profile",
+      "title": "Five more Duskwood completions",
+      "description": "The first Night Watch assignment, Sven’s Revenge, Gather Rot Blossoms, Juice Delivery and Ira’s Dagger are complete. Level 26, 269 completed IDs, 18 active."
+    },
+    {
+      "time": "19:49–21:13 · photographs",
+      "title": "Snow, firelight and the lift",
+      "description": "A gryphon crosses white hills. Xuthar meets Carro and Broken Tooth, takes the lift and steps through the blue portal."
+    },
+    {
+      "time": "21:16–21:29 · photographs",
+      "title": "Grubbis, Chomper and Viscous Fallout",
+      "description": "The party finds its footing in Emi’s tunnels. After Grubbis and Chomper, they reach the Clean Room and the green-lit floor of the Hall of Gears."
+    },
+    {
+      "time": "21:33–21:34 · photographs",
+      "title": "A voice in the Dormitory",
+      "description": "Xuthar finds Kernobee on the ground, then on his feet asking to leave. A Fine Mess appears in the evening completed record."
+    },
+    {
+      "time": "21:46–21:54 · photographs",
+      "title": "Two machines in the deep workshops",
+      "description": "Electrocutioner 6000 faces the party on its elevated platform. Beyond it, Crowd Pummeler 9-60 falls in the Engineering Labs."
+    },
+    {
+      "time": "22:04:56–22:06:05 · photographs",
+      "title": "Thermaplugg falls",
+      "description": "The first frame shows the Mekgineer facing the party. In the second, Xuthar stands beside the fallen rig with Carro and Broken Tooth at the edge of the court."
+    },
+    {
+      "time": "22:25–22:47 · photographs",
+      "title": "A portrait, open country and a fire",
+      "description": "The friends stand by a propeller craft, then appear on a wet road and beside an outdoor fire."
+    },
+    {
+      "time": "After the expedition · player report",
+      "title": "A bed at the Scarlet Raven",
+      "description": "Tired from the day, Xuthar returns to the inn in Darkshire and falls asleep."
+    },
+    {
+      "time": "23:51 · official profile",
+      "title": "Level 27 · 292 completed IDs and 16 active",
+      "description": "The EU check adds 23 completions since 17:13. Fourteen Gnomeregan IDs cover nine named quests, including six Sparklematic flags. The Duskwood follow-ups and Gnogaine remain open."
     }
   ]
 });

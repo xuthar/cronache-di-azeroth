@@ -7,6 +7,278 @@
   photos.unshift(...[{"time":"20:59:40","src":"assets/images/screenshots/WoWScrnShot_112026_205940.jpg","title":"The lake-road climb","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. Xuthar climbs a narrow hill beside Lake Everstill before reaching Stonewatch.","anchor":"stonewatch-nov20-205940","group":"day20"},{"time":"20:59:43","src":"assets/images/screenshots/WoWScrnShot_112026_205943.jpg","title":"Above the silent waters","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. The Redridge shoreline route below the fortress, photographed in Full HD.","anchor":"stonewatch-nov20-205943","group":"day20"},{"time":"21:00:04","src":"assets/images/screenshots/WoWScrnShot_112026_210004.jpg","title":"The keep above the path","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. Blackrock soldiers watching the road beneath Stonewatch Keep.","anchor":"stonewatch-nov20-210004","group":"day20"},{"time":"21:03:24","src":"assets/images/screenshots/WoWScrnShot_112026_210324.jpg","title":"The bridge into Stonewatch","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. Carro Steelcave, Hawk and Broken Tooth ahead on the timber bridge.","anchor":"stonewatch-nov20-210324","group":"day20"},{"time":"21:05:44","src":"assets/images/screenshots/WoWScrnShot_112026_210544.jpg","title":"Before the final confrontation","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. Tharil'zun, Blackrock guards and a Shadowcaster inside the keep.","anchor":"stonewatch-nov20-210544","group":"day20"},{"time":"21:06:47","src":"assets/images/screenshots/WoWScrnShot_112026_210647.jpg","title":"The Blackrock defeated","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. Xuthar and Carro Steelcave beside the fallen fighters and Blackrock banner.","anchor":"stonewatch-nov20-210647","group":"day20"},{"time":"21:09:50","src":"assets/images/screenshots/WoWScrnShot_112026_210950.jpg","title":"Celebration by the lake","desc":"20 November 2026 · Untouched original 1920×1080 screenshot. Friends gathered near a bright fire at Lakeshire after the victory.","anchor":"stonewatch-nov20-210950","group":"day20"}]);
   photos.unshift({time:"21:33:38",src:"assets/images/screenshots/WoWScrnShot_112126_213338.jpg",title:"Darkshire · Where the Lanterns Hold",desc:"21 November 2026 · The Duskwood adventure begins beneath Darkshire’s clock. Untouched original 1920×1080 game screenshot.",anchor:"duskwood-nov21-213338",group:"day21"});
   photos.unshift(...[{"time": "22:44:05", "src": "assets/images/screenshots/WoWScrnShot_112126_224405.jpg", "title": "The bridge under watch", "desc": "2026-11-21 · A torch-lit stone bridge carries the road into the dark forest. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112126_224405", "group": "duskwood-roads", "dateLabel": "21 Nov"}, {"time": "22:44:34", "src": "assets/images/screenshots/WoWScrnShot_112126_224434.jpg", "title": "Beyond the first lamp", "desc": "2026-11-21 · Xuthar pauses on a wooded path with a torch beside the road. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112126_224434", "group": "duskwood-roads", "dateLabel": "21 Nov"}, {"time": "22:46:14", "src": "assets/images/screenshots/WoWScrnShot_112126_224614.jpg", "title": "Watcher Backus on the road", "desc": "2026-11-21 · Xuthar meets Watcher Backus of the Night Watch on the lit cobblestones. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112126_224614", "group": "duskwood-roads", "dateLabel": "21 Nov"}, {"time": "22:51:43", "src": "assets/images/screenshots/WoWScrnShot_112126_225143.jpg", "title": "The Lost Stalker in the mist", "desc": "2026-11-21 · The original game interface identifies a level-24 Lost Stalker; the tracker is an older state, not the latest quest count. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112126_225143", "group": "duskwood-roads", "dateLabel": "21 Nov"}, {"time": "22:51:44", "src": "assets/images/screenshots/WoWScrnShot_112126_225144.jpg", "title": "A name beyond the tree", "desc": "2026-11-21 · A second original view of the Lost Stalker beyond the dark tree trunk. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112126_225144", "group": "duskwood-roads", "dateLabel": "21 Nov"}, {"time": "10:19:56", "src": "assets/images/screenshots/WoWScrnShot_112226_101956.jpg", "title": "The arches of Raven Hill", "desc": "2026-11-22 · The morning route reaches the ruined cemetery arches, with a torch in the foreground. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_101956", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:20:04", "src": "assets/images/screenshots/WoWScrnShot_112226_102004.jpg", "title": "The road below the graves", "desc": "2026-11-22 · The cobbled road curves beneath a wooded slope and another lonely light. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_102004", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:45:58", "src": "assets/images/screenshots/WoWScrnShot_112226_104558.jpg", "title": "The hermit’s clearing", "desc": "2026-11-22 · A weathered hut and scattered grave markers appear among the trees. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104558", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:46:06", "src": "assets/images/screenshots/WoWScrnShot_112226_104606.jpg", "title": "Between the markers", "desc": "2026-11-22 · Xuthar crosses the clearing near the hermit’s shack and burial ground. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104606", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:46:24", "src": "assets/images/screenshots/WoWScrnShot_112226_104624.jpg", "title": "Abercrombie at his door", "desc": "2026-11-22 · The nameplate identifies Abercrombie, The Hermit, beside his shack and large metal-bound chest. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104624", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:47:20", "src": "assets/images/screenshots/WoWScrnShot_112226_104720.jpg", "title": "The shade of the great trunk", "desc": "2026-11-22 · The path continues between broad trees after the clearing. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104720", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:47:23", "src": "assets/images/screenshots/WoWScrnShot_112226_104723.jpg", "title": "A second look toward the village", "desc": "2026-11-22 · A quieter angle along the same wooded road, preserved as a separate original frame. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104723", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:47:49", "src": "assets/images/screenshots/WoWScrnShot_112226_104749.jpg", "title": "The abandoned house on the hill", "desc": "2026-11-22 · Xuthar approaches a large deserted building amid the gravestones and grass. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104749", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "10:48:35", "src": "assets/images/screenshots/WoWScrnShot_112226_104835.jpg", "title": "Sven and Lars at the western camp", "desc": "2026-11-22 · Sven Yorgen and Lars stand by the tent and campfire; another adventurer is visible nearby. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_104835", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "11:41:34", "src": "assets/images/screenshots/WoWScrnShot_112226_114134.jpg", "title": "The western village road", "desc": "2026-11-22 · The cobbled way passes abandoned houses in the blue daylight. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_114134", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "11:42:14", "src": "assets/images/screenshots/WoWScrnShot_112226_114214.jpg", "title": "The silent square of Raven Hill", "desc": "2026-11-22 · Ruined houses and the monument in the village square face the traveler. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_114214", "group": "duskwood-roads", "dateLabel": "22 Nov"}, {"time": "12:06:01", "src": "assets/images/screenshots/WoWScrnShot_112226_120601.jpg", "title": "The turn beyond the old houses", "desc": "2026-11-22 · The last supplied image follows the road among Raven Hill’s abandoned buildings. · Original 1920×1080 game screenshot.", "anchor": "duskwood-112226_120601", "group": "duskwood-roads", "dateLabel": "22 Nov"}]);
+  photos.unshift(...[
+  {
+    "time": "19:49:15",
+    "title": "The flight north",
+    "desc": "A gryphon crosses a snowy valley. A mast and bare slopes emerge through the low cloud.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_194915.jpg",
+    "anchor": "gnomeregan-194915",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "20:56:34",
+    "title": "Beyond Ironforge’s gate",
+    "desc": "A stone ramp descends between carved pillars and Ironforge guards, with snow visible beyond the threshold.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_205634.jpg",
+    "anchor": "gnomeregan-205634",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:07:06",
+    "title": "An island of firelight",
+    "desc": "Travellers have gathered beside a tent. Firelight colours the canvas and the snow nearest the camp.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_210706.jpg",
+    "anchor": "gnomeregan-210706",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:07:52",
+    "title": "The westward road",
+    "desc": "A narrow stretch of road leads between dark firs to a patch of warm light.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_210752.jpg",
+    "anchor": "gnomeregan-210752",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:08:31",
+    "title": "Tracks in the snowfall",
+    "desc": "Snow blows over the road as Xuthar follows the cobbles between the mountains.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_210831.jpg",
+    "anchor": "gnomeregan-210831",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:11:10",
+    "title": "A meeting at the gates",
+    "desc": "Carro Steelcave and Broken Tooth wait with other travellers on the snow outside Gnomeregan.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211110.jpg",
+    "anchor": "gnomeregan-211110",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:11:54",
+    "title": "Hands on the brass rail",
+    "desc": "Beside Xuthar and Carro, Broken Tooth stands on the iron lift inside a bright brass rail.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211154.jpg",
+    "anchor": "gnomeregan-211154",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:12:33",
+    "title": "Lamps below the mountain",
+    "desc": "A work lamp picks out the edge of a gantry as the travellers enter the industrial passages.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211233.jpg",
+    "anchor": "gnomeregan-211233",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:13:08",
+    "title": "The long service corridor",
+    "desc": "Through a riveted opening, Carro and Broken Tooth move ahead along the passage.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211308.jpg",
+    "anchor": "gnomeregan-211308",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:13:19",
+    "title": "The blue threshold",
+    "desc": "Two travellers stand in front of the swirling blue instance portal set into the metal corridor.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211319.jpg",
+    "anchor": "gnomeregan-211319",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:15:27",
+    "title": "Green on the iron floor",
+    "desc": "Xuthar follows Carro past a bright green spillage on the route inside.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211527.jpg",
+    "anchor": "gnomeregan-211527",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:16:12",
+    "title": "Steps into the blast chamber",
+    "desc": "A short flight of metal stairs rises towards the rough rock where the tunnels open.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_211612.jpg",
+    "anchor": "gnomeregan-211612",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:20:58",
+    "title": "Grubbis and Chomper fall",
+    "desc": "The names of Grubbis and Chomper hang over their fallen forms among the troggs. Broken Tooth stands to the right.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_212058.jpg",
+    "anchor": "gnomeregan-212058",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:23:46",
+    "title": "A machine with a yellow marker",
+    "desc": "In the furnished room, Xuthar faces a cylindrical machine beside a round table and stools.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_212346.jpg",
+    "anchor": "gnomeregan-212346",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:26:58",
+    "title": "Through the broken doorway",
+    "desc": "An open iron frame gives a view of the vast green-lit chamber and the party ahead.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_212658.jpg",
+    "anchor": "gnomeregan-212658",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:29:06",
+    "title": "Viscous Fallout rises",
+    "desc": "A bright green elemental towers above the party. Its red nameplate identifies Viscous Fallout.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_212906.jpg",
+    "anchor": "gnomeregan-212906",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:29:29",
+    "title": "The lower floor after the fight",
+    "desc": "Viscous Fallout’s name has turned grey. On the far side of the broken machinery, green vapour hangs over the companions.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_212929.jpg",
+    "anchor": "gnomeregan-212929",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:32:34",
+    "title": "Looking into the Hall of Gears",
+    "desc": "Xuthar stands on a high rim above a green shaft crossed by pipes and girders.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_213234.jpg",
+    "anchor": "gnomeregan-213234",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:33:17",
+    "title": "Kernobee in the Dormitory",
+    "desc": "The wounded gnome lies at Xuthar’s feet. A yellow exclamation mark shines above his name.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_213317.jpg",
+    "anchor": "gnomeregan-213317",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:34:31",
+    "title": "Kernobee calls for a way out",
+    "desc": "Kernobee is upright by the wall. His speech bubble asks to be taken out as the party gathers near him.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_213431.jpg",
+    "anchor": "gnomeregan-213431",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:41:48",
+    "title": "Movement beyond the doorway",
+    "desc": "A gold-lit threshold frames a group of mechanical enemies across the floor.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_214148.jpg",
+    "anchor": "gnomeregan-214148",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:46:05",
+    "title": "Electrocutioner 6000 on the platform",
+    "desc": "A narrow metal bridge leads to Electrocutioner 6000, whose red nameplate hangs over the raised platform.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_214605.jpg",
+    "anchor": "gnomeregan-214605",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:50:59",
+    "title": "Under the yellow pipes",
+    "desc": "Xuthar follows the long corridor beneath yellow pipework, with a lit bend in the distance.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_215059.jpg",
+    "anchor": "gnomeregan-215059",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:53:14",
+    "title": "The Pummeler beyond the rail",
+    "desc": "Xuthar looks out over an industrial drop. Crowd Pummeler’s nameplate is visible beyond the ledge.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_215314.jpg",
+    "anchor": "gnomeregan-215314",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "21:54:08",
+    "title": "Nine-Sixty falls silent",
+    "desc": "Crowd Pummeler 9-60 lies motionless beneath the overhead pipes with its grey name visible beyond Xuthar.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_215408.jpg",
+    "anchor": "gnomeregan-215408",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "22:04:56",
+    "title": "Thermaplugg holds the court",
+    "desc": "Xuthar, Carro and Broken Tooth face Mekgineer Thermaplugg on the many-sided dais inside Tinkers’ Court.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_220456.jpg",
+    "anchor": "gnomeregan-220456",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "22:06:05",
+    "title": "The last bell of Gnomeregan",
+    "desc": "Xuthar stands beside the fallen Thermaplugg. Carro Steelcave and Broken Tooth remain at the right beneath the great metal faces.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_220605.jpg",
+    "anchor": "gnomeregan-220605",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "22:25:04",
+    "title": "Portrait beside the flying machine",
+    "desc": "Xuthar and Carro stand side by side beside a toothed, propeller-driven aircraft, with Broken Tooth at the edge of the frame.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_222504.jpg",
+    "anchor": "gnomeregan-222504",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "22:44:05",
+    "title": "Open sky again",
+    "desc": "Xuthar, Carro and Broken Tooth share a wet road with green hills open around them.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_224405.jpg",
+    "anchor": "gnomeregan-224405",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  },
+  {
+    "time": "22:47:03",
+    "title": "One fire before the inn",
+    "desc": "The friends stand by a bright outdoor fire among other travellers as rain falls on the camp.",
+    "src": "assets/images/screenshots/WoWScrnShot_112826_224703.jpg",
+    "anchor": "gnomeregan-224703",
+    "group": "gnomeregan",
+    "dateLabel": "28 Nov"
+  }
+]);
   const groups = [
     {id:"xuthar-day-one-photos",label:"DAY ONE · 5 NOVEMBER 2026",heading:"From Northshire to Stormwind and Home",kind:"day1",note:"Twenty-four original Full HD screenshots"},
     {id:"xuthar-day-two-photos",label:"DAY TWO · 6 NOVEMBER 2026",heading:"Crystal Lake, the River & the Woods",kind:"day2",note:"Seven original Full HD screenshots"},
@@ -17,6 +289,7 @@
   groups.unshift({id:"stonewatch-triumph-photos",label:"20 NOVEMBER 2026 · STONEWATCH VICTORY",heading:"The Blackrock Fall · The Fire by the Lake",kind:"day20",note:"Seven original 1920×1080 photos · 20:59:40–21:09:50 · Xuthar and Carro Steelcave"});
   groups.unshift({id:"duskwood-arrival-photos",label:"21 NOVEMBER 2026 · DUSKWOOD BEGINS",heading:"Darkshire · Where the Lanterns Hold",kind:"day21",note:"Original 1920×1080 screenshot · 21:33:38 · The new adventure begins"});
   groups.unshift({id:"duskwood-roads-photos",label:"21–22 NOVEMBER 2026 · LEVEL 25",heading:"The Roads Beyond Darkshire",kind:"duskwood-roads",note:"Seventeen original 1920×1080 photographs · Late 21 November and morning 22 November"});
+  groups.unshift({id:"gnomeregan-photos",label:"28 November 2026 · Dungeon victory",heading:"Gnomeregan · The last bell",kind:"gnomeregan",note:"Thirty original 1920 × 1080 photographs · 19:49:15–22:47:03 · Xuthar, Carro Steelcave and Broken Tooth"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -32,7 +305,7 @@
   header.append(
     make("p","xg-eyebrow","CHRONICLES OF AZEROTH · XUTHAR MORVAYNE"),
     make("h1","","The Photographic Chronicle"),
-    make("p","xg-intro","Real moments, preserved in full. Every thumbnail comes from an original Full HD gameplay screenshot, never from a stretched collage. Seventeen new Duskwood photographs follow the late watch and the western roads, at their untouched 1920×1080 resolution. Open each image for the complete file.")
+    make("p","xg-intro","Real moments, preserved in full. Every thumbnail comes from an original Full HD gameplay screenshot, never from a stretched collage. Thirty new originals follow Xuthar and Carro below Dun Morogh and out onto the road home. Open each image for the complete file.")
   );
   const stats=make("div","xg-summary");
   for(const [number,label] of [[photos.length,"Gameplay photographs"],[groups.length,"Travel collections"]]){
@@ -44,6 +317,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#gnomeregan-photos","Gnomeregan · 28 Nov"],
     ["#duskwood-roads-photos","Duskwood Roads · 21–22 Nov"],
     ["#duskwood-arrival-photos","Duskwood Begins · 21 Nov"],
     ["#stonewatch-triumph-photos","Stonewatch Triumph · 20 Nov"],
@@ -98,6 +372,11 @@
       card.append(anchor,caption);grid.append(card);
     }
     section.append(sectionHead,grid);wrap.append(section);
+    if (group.kind === "gnomeregan") {
+      const previous = make("div", "xg-expedition-archive");
+      previous.id = "previous-expedition-albums";
+      wrap.append(previous);
+    }
   }
   // Legacy deep links continue to reach Day One, with no legacy photo atlas.
   const historic=wrap.querySelector("#xuthar-day-one-photos");

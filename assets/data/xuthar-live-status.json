@@ -2,14 +2,14 @@
   "version": 1,
   "character": "Xuthar Morvayne",
   "realm": "Forever EU · RP PvE",
-  "status": "unknown",
-  "statusConfirmed": false,
+  "status": "resting",
+  "statusConfirmed": true,
   "zone": "Duskwood",
-  "location": "Duskwood · rain-soaked lantern road (last photographed 28 November)",
+  "location": "Scarlet Raven Tavern, Darkshire",
   "coordinates": null,
-  "activity": "Level 26 (player confirmed) · 264 completed quest IDs · 17 active (official snapshot at 03:43)",
+  "activity": "Level 27 · Sleeping after the victory in Gnomeregan with Carro Steelcave",
   "reportedOn": "2026-11-28",
-  "updatedAt": "2026-11-28T14:12:00+01:00",
-  "note": "Player confirms level 26 and Duskwood. Official profile at 03:43 still records level 25; online status and exact location are unconfirmed.",
-  "level": 26
+  "updatedAt": "2026-11-28T23:51:41+01:00",
+  "note": "The player reports returning to sleep at the inn. The EU profile confirms level and quest totals.",
+  "level": 27
 }

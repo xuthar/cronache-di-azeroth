@@ -7,7 +7,7 @@
   const mount=document.getElementById('quests-archive');
   if(!mount)return;
   const feed='https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json';
-  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261128-duskwood-rain';
+  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261128-gnomeregan';
   const sourceLink='https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/xuthar-morvayne';
   const make=(tag,cls,value)=>{
     const el=document.createElement(tag);
@@ -34,28 +34,48 @@
   };
   // Keep every Blizzard completion ID for verification and search, but display one
   // readable card per quest title/region; variant IDs stay out of the public UI.
-  function missionCard(group,notesById,storiesByQuest){
-    const first=group.entries[0],ids=group.entries.map(x=>x.id);
-    const note=ids.map(id=>notesById.get(id)).find(Boolean)||null;
-    const briefing=group.entries.find(x=>typeof x.briefing==='string'&&x.briefing.trim())?.briefing;
-    const description=note?.objective||briefing||
-      'This quest is confirmed completed by Blizzard; its description is not yet available.';
-    const card=make('article','qm-mission');
-    card.id='quest-'+first.id;
-    card.dataset.search=(group.title+' '+group.area+' '+ids.join(' ')+' '+description).toLowerCase();
-    card.dataset.region=group.area;
-    const head=make('header','qm-mission-head'),left=make('div','');
-    text(left,'span','qm-mission-area',group.area);
-    text(left,'h3','',group.title);
-    head.append(left,make('span','qm-verified','✓ Completed'));
+  function missionCard(group, notesById, storiesByQuest, recollections) {
+    const ids = group.entries.map(entry => entry.id);
+    const first = ids[0];
+    const descriptions = [...new Set(ids.map(id => notesById.get(id)?.objective).filter(Boolean))];
+    const briefing = group.entries.find(entry => entry.briefing)?.briefing;
+    const description = descriptions[0] || briefing || 'Recorded in the completed Forever EU quest archive.';
+    const card = make('article', 'qm-mission');
+    card.id = 'quest-' + first;
+    card.dataset.search = [group.title, group.area, ids.join(' '), ...descriptions, briefing || ''].join(' ').toLowerCase();
+    card.dataset.region = group.area;
+    const head = make('header', 'qm-mission-head');
+    const left = make('div', '');
+    text(left, 'span', 'qm-mission-area', group.area);
+    text(left, 'h3', '', group.title);
+    head.append(left, make('span', 'qm-verified', '✓ Completed'));
     card.append(head);
-    text(card,'p','qm-mission-description',description);
-    text(card,'span','qm-mission-id','Quest ID '+first.id);
-    const story=ids.map(id=>storiesByQuest.get(id)).find(Boolean);
-    if(story){
-      const actions=make('div','qm-mission-links');
-      actions.append(link('Read the related adventure ↗','book.html?character=xuthar#'+story.bookAnchor));
-      card.append(actions);
+    text(card, 'p', 'qm-mission-description', description);
+    const references = make('div', 'qm-mission-id qm-stages');
+    for (const id of ids) {
+      const tag = make('span', '', '#' + id);
+      if (id !== first) tag.id = 'quest-' + id;
+      references.append(tag, ' ');
+    }
+    card.append(references);
+
+    const stories = [...new Set(ids.map(id => storiesByQuest.get(id)).filter(Boolean))];
+    const memories = [...new Set(ids.map(id => recollections.get(id)).filter(Boolean))];
+    if (stories.length || memories.length) {
+      const reading = make('details', 'qm-reading');
+      reading.append(make('summary', '', 'Read the quest story'));
+      for (const memory of memories) text(reading, 'p', '', memory);
+      for (const story of stories) {
+        const relatedIds = story.questIds.filter(id => ids.includes(id));
+        text(reading, 'h4', '', story.title);
+        if (ids.length > 1) {
+          const stage = relatedIds.map(id => notesById.get(id)?.objective).find(Boolean);
+          text(reading, 'p', 'qm-mission-id', relatedIds.map(id => '#' + id).join(', ') + (stage ? ' · ' + stage : ''));
+        }
+        text(reading, 'p', '', story.teaser);
+        reading.append(link('Continue in The Last Witness', 'book.html?character=xuthar#' + story.bookAnchor));
+      }
+      card.append(reading);
     }
     return card;
   }
@@ -67,7 +87,7 @@
     head.append(title,make('p','','Original fiction based on quests marked completed by Blizzard or explicitly confirmed by Xuthar. Imagined dialogue and atmosphere do not claim exact gameplay details.'));
     section.append(head);
     const grid=make('div','qm-episodes');
-    for(const e of episodes){
+    for(const e of [...episodes].reverse()){
       if(!e.questIds.some(id=>completed.has(id)||playerConfirmed.has(id)))continue;
       const card=make('article','qm-episode');
       text(card,'span','','ORIGINAL ROLEPLAY FICTION · '+e.subtitle.toUpperCase());
@@ -126,7 +146,7 @@
     const section=make('section','qm-section qm-field-section');section.id='latest-field-report';
     const head=make('div','qm-section-header'),heading=make('div','');
     text(heading,'span','qm-eyebrow',"XUTHAR'S JOURNAL / "+snapshot.day);
-    text(heading,'h2','',(snapshot.zone||'Field report')+' · Latest quest tracker');
+    text(heading,'h2','',(snapshot.zone||'Field report')+' · Archived quest tracker');
     head.append(heading,make('p','',(snapshot.interface||'Questie tracker')+' · '+(snapshot.zone||'Westfall')+(snapshot.coordinates?' ('+snapshot.coordinates.x+', '+snapshot.coordinates.y+')':'')+'. Player-recorded completions are kept separate from the official Blizzard snapshot.'));
     section.append(head);
     const active=snapshot.visibleQuests.filter(x=>x.status==='active');
@@ -177,7 +197,7 @@
     for(const q of items){text(section,'h3','',q.name);text(section,'p','qm-note',q.date+' · '+(q.officialApiVerified?'Confirmed by Xuthar + official Blizzard API':q.confirmationType==='explicit-player-report'?'Confirmed by Xuthar':'Questie tracker · Chronicle convention'));if(q.bookChapterId)section.append(link('Read the adventure →','book.html?character=xuthar#'+q.bookChapterId));}
     return section;
   }
-  function render(feedData,editorial,manual){
+  function render(feedData,editorial,manual,cached){
     const profile=feedData?.characters?.find(x=>x?.id==='xuthar');
     const quests=profile?.officialDetails?.quests;
     const sourceValid=feedData?.schemaVersion===1 &&
@@ -190,6 +210,10 @@
     const playerConfirmed=new Set((manual?.confirmedCompleted||[]).filter(q=>q.confirmationType==='explicit-player-report').map(q=>q.id));
     const notesById=new Map((editorial?.objectives||[]).filter(x=>Number.isInteger(x.id)).map(x=>[x.id,x]));
     const episodeList=Array.isArray(editorial?.episodes)?editorial.episodes:[];
+    const recollections = new Map();
+    for (const memory of editorial?.recollections || []) {
+      for (const id of memory.questIds) recollections.set(id, memory.text);
+    }
     const storyByQuest=new Map;
     for(const episode of episodeList)for(const id of episode.questIds||[])storyByQuest.set(id,episode);
     const rows=quests.completedQuestDetails.filter(x=>Number.isInteger(x?.id)&&completed.has(x.id));
@@ -215,17 +239,22 @@
     mount.append(stats);
     const reports=playerCompletions(manual);if(reports)mount.append(reports);
     const note=make('p','qm-note');
-    note.textContent='Official Blizzard record updated '+timeLabel(feedData.exportedAt)+
+    note.textContent=(cached ? 'Archived official Blizzard snapshot from ' : 'Official Blizzard record updated ')+timeLabel(feedData.exportedAt)+
       '. Completed quest IDs are grouped into readable mission cards by title and region. Blizzard does not provide the exact time each quest was finished.';
     mount.append(note);
-    const fieldReport=fieldReportSection(manual);if(fieldReport)mount.append(fieldReport);
+    const fieldReport=fieldReportSection(manual);
+    if(fieldReport){
+      const archive=make('details','qm-section');
+      archive.append(make('summary','','Earlier in-game quest tracker'),fieldReport);
+      mount.append(archive);
+    }
     mount.append(activeQuestSection(quests,playerConfirmed,notesById),storyCards(episodeList,completed,playerConfirmed));
     const section=make('section','qm-section');section.id='mission-record';
     const sectionHead=make('div','qm-section-header'),heading=make('div','');
     text(heading,'span','qm-eyebrow','THE LAST WITNESS / OFFICIAL QUEST LEDGER');
     text(heading,'h2','','The record of completed deeds');
     sectionHead.append(heading,make('p','',
-      'Each quest appears as a simple completed record: title, description and reference ID.'));
+      'Open a quest to read Xuthar’s account. Each completed stage keeps its Blizzard ID.'));
     section.append(sectionHead);
     const controls=make('div','qm-controls');
     const search=make('div','qm-control'),searchLabel=text(search,'label','','Search missions, regions or quest IDs');
@@ -240,7 +269,7 @@
     const resultCount=make('p','qm-results-note');resultCount.setAttribute('role','status');
     section.append(resultCount);
     const list=make('div','qm-mission-grid');
-    const cards=groups.map(x=>missionCard(x,notesById,storyByQuest));
+    const cards=groups.map(x=>missionCard(x,notesById,storyByQuest,recollections));
     list.append(...cards);section.append(list);
     const apply=()=>{
       const needle=searchInput.value.trim().toLowerCase();
@@ -265,10 +294,20 @@
     if(hash){const target=document.getElementById(hash);if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}
   }
   Promise.all([
-    fetch(feed,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Official feed unavailable');return r.json();}),
+    fetch(feed, {cache:'no-store'})
+      .then(response => {
+        if (!response.ok) throw Error('Live feed unavailable');
+        return response.json();
+      })
+      .then(data => ({data, cached:false}))
+      .catch(async () => {
+        const response = await fetch('assets/data/forever-progress.json?v=20261128-gnomeregan', {cache:'no-cache'});
+        if (!response.ok) throw Error('Archived feed unavailable');
+        return {data:await response.json(), cached:true};
+      }),
     fetch(editorialPath,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch('assets/data/xuthar-quest-log.json?v=20261122-duskwood-roads',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
-  ]).then(([data,editorial,manual])=>render(data,editorial,manual))
+    fetch('assets/data/xuthar-quest-log.json?v=20261128-gnomeregan',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([snapshot,editorial,manual])=>render(snapshot.data,editorial,manual,snapshot.cached))
     .catch(async()=>{mount.replaceChildren(
       make('p','qm-error','The verified Blizzard quest archive is temporarily unavailable. Previous manually recorded adventures remain in the Living Book.')
     );try{const manual=await fetch('assets/data/xuthar-quest-log.json',{cache:'no-store'}).then(r=>r.json());const reports=playerCompletions(manual);if(reports)mount.append(reports);}catch{} mount.append(link('Visit Xuthar’s manual quest record ↗','xuthar.html#xuthar-quests'));});

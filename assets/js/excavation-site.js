@@ -32,8 +32,12 @@
   ]) { const link = make('a', '', label); link.href = href; links.append(link); }
   copy.append(links); dispatch.append(backdrop, copy);
   const loreCover = main.querySelector('.lore-cover');
-  if (page === 'lore' && loreCover) loreCover.after(dispatch);
-  else main.prepend(dispatch);
+  if (page === 'lore' && loreCover) (main.querySelector('#gnomeregan-lore') || loreCover).after(dispatch);
+  else if (page === 'gallery' && document.getElementById('previous-expedition-albums')) {
+    document.getElementById('previous-expedition-albums').prepend(dispatch);
+  } else if (main.querySelector('#gnomeregan-2026-11-28')) {
+    main.querySelector('#gnomeregan-2026-11-28').after(dispatch);
+  } else main.prepend(dispatch);
 
   if (page !== 'gallery') {
     if (location.hash === '#excavation-site') requestAnimationFrame(() => dispatch.scrollIntoView({block:'start'}));

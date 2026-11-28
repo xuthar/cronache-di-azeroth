@@ -287,15 +287,13 @@
     },
     {
       "id": 2923,
-      "objective": "Speak with Tinkmaster Overspark in Ironforge about Techbot.",
-      "source": "editorial-paraphrase-of-quest-reference",
-      "referenceUrl": "https://classicdb.ch/?quest=2923"
+      "objective": "Take Brother Sarno’s referral to Tinkmaster Overspark in Ironforge and learn what happened to Techbot.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2923"
     },
     {
       "id": 2928,
-      "objective": "Collect 24 Robo-mechanical Guts for Shoni in Stormwind.",
-      "source": "editorial-paraphrase-of-quest-reference",
-      "referenceUrl": "https://db.icy-veins.com/wow-forever/quests/2928"
+      "objective": "Collect twenty-four sets of Robo-mechanical Guts from Gnomeregan’s machines for Shoni the Shilent in Stormwind.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2928"
     },
     {
       "id": 92,
@@ -383,13 +381,13 @@
     },
     {
       "id": 56,
-      "objective": "Defeat 8 Skeletal Warriors and 6 Skeletal Mages at Tranquil Gardens, south of Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=56/the-night-watch"
+      "objective": "For Althea Ebonlocke, defeat eight Skeletal Warriors and six Skeletal Mages in Tranquil Gardens. This closes the first Night Watch assignment.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=56"
     },
     {
       "id": 67,
-      "objective": "Investigate the Moonbrook Schoolhouse for information about Stalvan.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=67/the-legend-of-stalvan"
+      "objective": "Follow Clerk Daltry’s record to the old schoolhouse in Moonbrook and search the footlocker for evidence of Stalvan.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=67"
     },
     {
       "id": 96139,
@@ -408,8 +406,8 @@
     },
     {
       "id": 174,
-      "objective": "Bring Viktori one Bronze Tube for his stargazing device.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=174/look-to-the-stars"
+      "objective": "Bring a Bronze Tube to Viktori Prism’Antras in Darkshire for the telescope designed by Cog.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=174"
     },
     {
       "id": 90,
@@ -463,8 +461,8 @@
     },
     {
       "id": 96137,
-      "objective": "Defeat ten Young Black Ravagers and seven Black Ravagers, then speak to Sirra Von’Indi.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=96137/iras-dagger"
+      "objective": "Carry out Ira’s unfinished patrol. Defeat ten Young Black Ravagers and seven Black Ravagers, then consult Sirra Von’Indi in Darkshire.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=96137"
     },
     {
       "id": 149,
@@ -473,8 +471,8 @@
     },
     {
       "id": 95,
-      "objective": "Search behind the old stump at Sven’s former farm for the buried object.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=95/svens-revenge"
+      "objective": "Investigate the disturbed soil behind the stump at Sven’s former farm. His camp is the next lead.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=95"
     },
     {
       "id": 240,
@@ -495,6 +493,111 @@
       "id": 158,
       "objective": "Obtain Zombie Juice requested by the hermit; Tavernkeep Smitts at the Scarlet Raven Tavern is the lead.",
       "sourceUrl": "https://www.wowhead.com/forever/quest=158/zombie-juice"
+    },
+    {
+      "id": 156,
+      "objective": "Collect eight Rot Blossoms from skeletal enemies for Tavernkeep Smitts, who needs them to make Zombie Juice.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=156"
+    },
+    {
+      "id": 159,
+      "objective": "Deliver Smitts’s sealed Zombie Juice to Abercrombie at his shack near Raven Hill.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=159"
+    },
+    {
+      "id": 68,
+      "objective": "Carry the Dusty Unsent Letter from the Moonbrook footlocker back to Clerk Daltry in Darkshire.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=68"
+    },
+    {
+      "id": 175,
+      "objective": "Find Blind Mary and ask about a reflective surface for Viktori’s telescope. Recovering the glass itself belongs to the following stage.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=175"
+    },
+    {
+      "id": 337,
+      "objective": "Return the mud-stained History of Stormwind, found in Duskwood, to the Royal Library in Stormwind.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=337"
+    },
+    {
+      "id": 538,
+      "objective": "Follow Milton Sheaf’s enquiry about Alterac’s lost library to Loremaster Dibbs in Southshore.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=538"
+    },
+    {
+      "id": 79091,
+      "objective": "Give Garion Wendell a copy of Archmage Antonidas’s unabridged autobiography for the Alliance collection in Stormwind.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=79091"
+    },
+    {
+      "id": 95795,
+      "objective": "Tell Dorin Songblade in Lakeshire what became of his brother Daewyn at the Wetlands excavation.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=95795"
+    },
+    {
+      "id": 98824,
+      "objective": "Take the inscribed Titan Relic to High Explorer Magellas in Ironforge’s Hall of Explorers.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98824"
+    },
+    {
+      "id": 2927,
+      "objective": "Take Gnoarn’s message to Ozzie Togglevolt in Kharanos to hear about the efforts to treat the radiation.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2927"
+    },
+    {
+      "id": 2922,
+      "objective": "Recover Techbot’s Memory Core from the malfunctioning machine outside the instance and bring it to Overspark.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2922"
+    },
+    {
+      "id": 2924,
+      "objective": "Gather twelve Essential Artificials from supply containers in Gnomeregan for Klockmort Spannerspan.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2924"
+    },
+    {
+      "id": 2904,
+      "objective": "Escort Kernobee from the Dormitory to the entrance, then report to Scooty in Booty Bay.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2904"
+    },
+    {
+      "id": 2930,
+      "objective": "Use terminals A, B, C and D in succession and return the resulting Prismatic Punch Card to Master Mechanic Castpipe.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2930"
+    },
+    {
+      "id": 2929,
+      "objective": "Defeat Mekgineer Thermaplugg in Tinkers’ Court and report to High Tinker Mekkatorque in Ironforge.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2929"
+    },
+    {
+      "id": 2951,
+      "objective": "Start the Sparklematic cleaning cycle in the Clean Room with a Grime-Encrusted Object and three silver.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2951"
+    },
+    {
+      "id": 4601,
+      "objective": "Start the Sparklematic cleaning cycle in the Clean Room with a Grime-Encrusted Object and three silver.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=4601"
+    },
+    {
+      "id": 4602,
+      "objective": "Start the Sparklematic cleaning cycle in the Clean Room with a Grime-Encrusted Object and three silver.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=4602"
+    },
+    {
+      "id": 2952,
+      "objective": "Retrieve the machine-wrapped parcel from the Sparklematic when its cleaning cycle ends.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2952"
+    },
+    {
+      "id": 4605,
+      "objective": "Retrieve the machine-wrapped parcel from the Sparklematic when its cleaning cycle ends.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=4605"
+    },
+    {
+      "id": 4606,
+      "objective": "Retrieve the machine-wrapped parcel from the Sparklematic when its cleaning cycle ends.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=4606"
     }
   ],
   "episodes": [
@@ -746,6 +849,1554 @@
       "teaser": "Blind Mary's spectral comb and thread, the hermit's strange liquor and a meal returned to Jitters. Five verified completions, remembered on a rain-soaked road.",
       "sourceNote": "First observed complete in the 26 November 03:53 Italy official snapshot; exact hand-in times are not available. Level 26 is a later player report.",
       "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-bones-at-the-gate",
+      "title": "The Gate That Would Not Latch",
+      "subtitle": "The Night Watch · 208",
+      "questIds": [
+        56
+      ],
+      "bookAnchor": "x-nov28-bones-at-the-gate",
+      "teaser": "Commander Althea Ebonlocke showed him the notch in the gatepost. Every night a watcher shut the gate. Every morning the notch was a little deeper. Something on the cemetery side had learned where the latch went.",
+      "sourceNote": "Completed in the Forever EU profile by 17:13 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-svens-stump",
+      "title": "Where the Barn Cast Its Shadow",
+      "subtitle": "Sven's Revenge · 209",
+      "questIds": [
+        95
+      ],
+      "bookAnchor": "x-nov28-svens-stump",
+      "teaser": "Sven remembered exactly where the barn shadow fell at noon. He could still describe the old stump by the door and the splinter that caught a man's sleeve as he passed. Of the thing buried there he knew only what he had seen from hiding. Xuthar took directions from a farmer who had already visited that spot a hundred times in his sleep.",
+      "sourceNote": "Completed in the Forever EU profile by 17:13 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-rot-blossoms",
+      "title": "Flowers for the Cellar",
+      "subtitle": "Gather Rot Blossoms · 210",
+      "questIds": [
+        156
+      ],
+      "bookAnchor": "x-nov28-rot-blossoms",
+      "teaser": "Smitts set a shallow bowl on the counter so Xuthar would know how gently to carry a rot blossom. The flowers he wanted grew in the hollows of the walking dead. In the tavern he handled the bowl with the care of a man discussing pears.",
+      "sourceNote": "Completed in the Forever EU profile by 17:13 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-bottle-for-the-hermit",
+      "title": "Three Turns of Twine",
+      "subtitle": "Juice Delivery · 211",
+      "questIds": [
+        159
+      ],
+      "bookAnchor": "x-nov28-bottle-for-the-hermit",
+      "teaser": "Smitts lashed the stopper down with three turns of twine. Xuthar had seen less ceremony over a keg on a moving cart. He carried the Zombie Juice upright. After a mile, the knocking of the glass against his belt buckle started to sound like a second traveller keeping him company.",
+      "sourceNote": "Completed in the Forever EU profile by 17:13 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-iras-knife",
+      "title": "A Ranger’s Share of the Road",
+      "subtitle": "Ira's Dagger · 212",
+      "questIds": [
+        96137
+      ],
+      "bookAnchor": "x-nov28-iras-knife",
+      "teaser": "The haft of Ira's dagger was worn smooth on the side where a thumb would rest. A hand had gone there at every unexpected sound in the woods. Xuthar understood the shape of that little hollow better after he had walked her road.",
+      "sourceNote": "Completed in the Forever EU profile by 17:13 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-empty-school",
+      "title": "A Schoolroom in Moonbrook",
+      "subtitle": "The Legend of Stalvan · 213",
+      "questIds": [
+        67
+      ],
+      "bookAnchor": "x-nov28-empty-school",
+      "teaser": "A subtraction sum survived on the schoolroom wall. A child had borrowed one from the wrong column and rubbed the mistake with a sleeve. A long grey smear ran across the slate. In a town gutted by the Defias, there had still been a morning on which this mattered very much to somebody.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-unsent-letter",
+      "title": "A Space in the Register",
+      "subtitle": "The Legend of Stalvan · 214",
+      "questIds": [
+        68
+      ],
+      "bookAnchor": "x-nov28-unsent-letter",
+      "teaser": "Daltry put a stone on each corner of the dusty letter. The paper had spent so long folded that it kept trying to shut itself. Across the table, Xuthar watched a dead interval in the town register acquire the shape of a person's handwriting.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-bronze-tube",
+      "title": "A Window No Wider Than a Thumb",
+      "subtitle": "Look to the Stars · 215",
+      "questIds": [
+        174
+      ],
+      "bookAnchor": "x-nov28-bronze-tube",
+      "teaser": "The bronze tube rolled the length of Viktori Prism'Antras's worktable and would have fallen off if Xuthar had not caught it against his hip. The astronomer laughed. For all the grandeur of the heavens, his instrument had so far been defeated by a sloping floor.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-looking-glass",
+      "title": "What Mary Remembered of Light",
+      "subtitle": "Look to the Stars · 216",
+      "questIds": [
+        175
+      ],
+      "bookAnchor": "x-nov28-looking-glass",
+      "teaser": "Xuthar knocked as he had the first time he came for the comb. Blind Mary knew his tread on the loose board before he introduced himself. He explained about the telescope and the missing reflective surface. In a house that had gone grey from sill to ceiling it felt a cruel thing to ask for.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-old-history",
+      "title": "The Mud on Stormwind’s History",
+      "subtitle": "An Old History Book · 217",
+      "questIds": [
+        337
+      ],
+      "bookAnchor": "x-nov28-old-history",
+      "teaser": "There was mud worked into the lettering on the cover. Xuthar could make out the word Stormwind where somebody had rubbed at it with a thumb. He resisted the urge to finish the work. He had lost enough writing to a wet cloth in his own ledger.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-southshore",
+      "title": "Directions Written in a Library Hand",
+      "subtitle": "Southshore · 218",
+      "questIds": [
+        538
+      ],
+      "bookAnchor": "x-nov28-southshore",
+      "teaser": "Milton's directions to Southshore were unusually clear. Xuthar suspected a librarian of having learnt from bitter experience what became of things sent out without a proper address. The name at the bottom was Loremaster Dibbs.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-antonidas",
+      "title": "The Width of a Life",
+      "subtitle": "Archmage Antonidas: The Unabridged Autobiography · 219",
+      "questIds": [
+        79091
+      ],
+      "bookAnchor": "x-nov28-antonidas",
+      "teaser": "Garion Wendell held out both hands when he saw the size of Antonidas's unabridged autobiography. Until that moment Xuthar had considered the word unabridged a promise about the contents. His shoulders had formed a more practical opinion.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-dorins-brother",
+      "title": "The Second Place at the Forge",
+      "subtitle": "Fallen in the Fen · 220",
+      "questIds": [
+        95795
+      ],
+      "bookAnchor": "x-nov28-dorins-brother",
+      "teaser": "Dorin looked behind Xuthar when the priest entered. It lasted only a moment, but it took all the words out of the speech Xuthar had prepared. At the Wetlands excavation he had drawn a cloak over Daewyn Songblade. Here was a brother who still expected Daewyn to come through a door.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-prehistoric-prism",
+      "title": "A Line That Crossed the Glass",
+      "subtitle": "Prehistoric Prism · 221",
+      "questIds": [
+        98824
+      ],
+      "bookAnchor": "x-nov28-prehistoric-prism",
+      "teaser": "High Explorer Magellas cleared his desk with one sweep of an elbow. The titan relic from the Wetlands lay on a square of plain cloth. Light crossed one polished facet and picked out a line too regular to be a flaw in the stone.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-tinkmasters-bench",
+      "title": "A Place Set for Techbot",
+      "subtitle": "Tinkmaster Overspark · 222",
+      "questIds": [
+        2923
+      ],
+      "bookAnchor": "x-nov28-tinkmasters-bench",
+      "teaser": "Brother Sarno had said a machine was in trouble. In Xuthar's experience that usually meant a delayed shipment or cold water in a bathhouse. Tinkmaster Overspark had put a stool beside his bench at exactly the right height for somebody considerably shorter than a gnome.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-day-after",
+      "title": "A Hat on the Peg in Kharanos",
+      "subtitle": "The Day After · 223",
+      "questIds": [
+        2927
+      ],
+      "bookAnchor": "x-nov28-day-after",
+      "teaser": "Gnoarn passed a hand over his bare head as he spoke of the radiation. A man could tell the story of a disaster by counting its dead, or he could remember the morning he first had to buy a hat. It was the latter that sent Xuthar looking for Ozzie Togglevolt.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-techbots-brain",
+      "title": "The Way Home, Stored in Copper",
+      "subtitle": "Save Techbot's Brain! · 225",
+      "questIds": [
+        2922
+      ],
+      "bookAnchor": "x-nov28-techbots-brain",
+      "teaser": "In its working days Techbot could have told a stranger how to reach any workshop in the city. Now its movements came in jerks, each furious little correction carrying it further from where it ought to be. Broken Tooth put his ears back at the noise.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-three-silver",
+      "title": "Three Silver in the Clean Room",
+      "subtitle": "The Sparklematic 5200! · 227",
+      "questIds": [
+        2951,
+        4601,
+        4602
+      ],
+      "bookAnchor": "x-nov28-three-silver",
+      "teaser": "A table, a handful of stools and a machine offering to clean things. Of all the rooms in Gnomeregan, this was the one that troubled Xuthar most. He could picture a mechanic coming in at the change of shift and setting down a lunch tin without looking. The little conveniences of the place had survived their owners.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-bow-on-the-box",
+      "title": "Whoever Taught It to Tie a Bow",
+      "subtitle": "The Sparklematic 5200! · 228",
+      "questIds": [
+        2952,
+        4605,
+        4606
+      ],
+      "bookAnchor": "x-nov28-bow-on-the-box",
+      "teaser": "The bell made Broken Tooth look under the table. A hatch opened. In the tray sat a parcel with a bow on top, loops of exactly equal size. Xuthar had expected a lump of clean metal. The bow undid him.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-essential-artificials",
+      "title": "Twelve Small Reasons to Rebuild",
+      "subtitle": "Essential Artificials · 229",
+      "questIds": [
+        2924
+      ],
+      "bookAnchor": "x-nov28-essential-artificials",
+      "teaser": "Klockmort Spannerspan had drawn the essential artificial on a scrap of paper. It looked so exceedingly ordinary that Xuthar folded the drawing twice and hoped he would recognise one when he saw it. The first waited in a case at knee height, in a part of the city where a child might once have run errands.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-kernobee",
+      "title": "Walking at Kernobee’s Pace",
+      "subtitle": "A Fine Mess · 231",
+      "questIds": [
+        2904
+      ],
+      "bookAnchor": "x-nov28-kernobee",
+      "teaser": "The first thing Kernobee did was try to stand too quickly. Xuthar put a hand under his elbow and felt the whole of the gnome's weight come down on two fingers. In the doorway Carro turned his back on them. He was watching the approaches, and perhaps allowing a frightened stranger a little privacy.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-data-rescue",
+      "title": "A City the Size of a Card",
+      "subtitle": "Data Rescue · 233",
+      "questIds": [
+        2930
+      ],
+      "bookAnchor": "x-nov28-data-rescue",
+      "teaser": "At the first punch terminal a white card went in and a yellow one came out. The machine took so little time about it that Xuthar felt faintly cheated. Somewhere inside was the beginning of the data Master Mechanic Castpipe had asked them to save.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-shonis-drills",
+      "title": "A Bag That Rattled in Twenty-Four Places",
+      "subtitle": "Gyrodrillmatic Excavationators · 234",
+      "questIds": [
+        2928
+      ],
+      "bookAnchor": "x-nov28-shonis-drills",
+      "teaser": "Shoni the Shilent had explained her excavationators by taking a deep breath and drawing a series of increasingly improbable circles in the air. The machines would be splendid. The difficulty lay in getting enough of their insides into the same place.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov28-grand-betrayal",
+      "title": "The Last Bell of Gnomeregan",
+      "subtitle": "The Grand Betrayal · 236",
+      "questIds": [
+        2929
+      ],
+      "bookAnchor": "x-nov28-grand-betrayal",
+      "teaser": "The faces around Tinkers' Court were cast with their mouths open. Xuthar had taken them for the sort of grand civic ornament a council regretted a generation later. Then a mouth lit up and something on little feet dropped out of it.",
+      "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    }
+  ],
+  "recollections": [
+    {
+      "questIds": [
+        5
+      ],
+      "text": "Jitters tried to talk about the things that haunted Raven Hill. His belly interrupted him twice. Xuthar went looking for a cook before asking him for another word."
+    },
+    {
+      "questIds": [
+        6
+      ],
+      "text": "Garrick Padfoot had his price posted in Northshire. After the encounter Xuthar passed the same noticeboard and watched somebody use the empty nail to hang a quite ordinary message."
+    },
+    {
+      "questIds": [
+        7
+      ],
+      "text": "At the edge of the kobold camp, a church bell sounded very near. Xuthar could walk back to the abbey before its last note faded. That short distance put fresh urgency into McBride's orders."
+    },
+    {
+      "questIds": [
+        9
+      ],
+      "text": "In the killing fields a harvester turned towards the sound of a boot. Xuthar had grown up thinking of a harvest as a season for giving thanks. The people of Westfall taught him what a frightening sound its machinery could make."
+    },
+    {
+      "questIds": [
+        11
+      ],
+      "text": "The gnoll bounty took him to the rough edge of Elwynn. When the road reopened a woodcutter went past without so much as looking at the trees. Xuthar counted that a fine reward."
+    },
+    {
+      "questIds": [
+        12,
+        13,
+        14
+      ],
+      "text": "At Sentinel Hill the militia fitted men for guard duty in the same clothes they wore to sow wheat. Xuthar remembered those mud-stiff sleeves each time Gryan asked him to go out again."
+    },
+    {
+      "questIds": [
+        15
+      ],
+      "text": "Echo Ridge answered every knock of a pick twice. Xuthar had to stand still and listen through both echoes before he could give McBride an honest account of the mine."
+    },
+    {
+      "questIds": [
+        18
+      ],
+      "text": "The thieves recognised each other by their bandanas. Laid flat on an abbey table, the scraps looked like cloth any tailor would use. Xuthar had begun to learn how little a uniform explained."
+    },
+    {
+      "questIds": [
+        19
+      ],
+      "text": "When Tharil'zun fell, Carro lowered his weapon slowly enough for Xuthar to see the tremor in his fingers. Down by Lake Everstill that night the same fingers curled around a warm mug."
+    },
+    {
+      "questIds": [
+        20
+      ],
+      "text": "In Lakeshire a Blackrock axe on a chopping block looked much like any other axe. Then Xuthar noticed how many cottage doors had fresh repairs at exactly the height of its blade."
+    },
+    {
+      "questIds": [
+        21
+      ],
+      "text": "The kobolds pushed back harder at Echo Ridge. When Xuthar regained the daylight he could still feel the narrow passage against his shoulders, though there was sky in every direction."
+    },
+    {
+      "questIds": [
+        22
+      ],
+      "text": "The pastry was ready long before Xuthar arrived with the liver. The cook pinched the crust closed in one quick circuit. For the first time all day, something in Westfall smelled like home."
+    },
+    {
+      "questIds": [
+        33
+      ],
+      "text": "A wolf had taken the path of least resistance through a broken section of fence. Once the animals were dealt with, Xuthar showed the farmer the gap. The man was already reaching for a hammer."
+    },
+    {
+      "questIds": [
+        34
+      ],
+      "text": "Bellygrub knew every fence and opening beside the field. Xuthar took a long breath and faced her alone. The quiet that followed was broken by a farmer discovering what she had done to his last row."
+    },
+    {
+      "questIds": [
+        35
+      ],
+      "text": "The bridge in eastern Elwynn carried news as well as carts. Thomas stood where he could watch both banks. Seeing his face, Xuthar put aside the comforting possibility that the murlocs were merely a rumour."
+    },
+    {
+      "questIds": [
+        36,
+        38
+      ],
+      "text": "The recipe travelled more easily than its ingredients. Once the stew began simmering, Xuthar watched another bowl appear at the table without anybody needing to be asked."
+    },
+    {
+      "questIds": [
+        37
+      ],
+      "text": "He called Rolf and Malakai separately on the riverbank. His own two echoes made poor company on the walk between the last places the guards had been seen."
+    },
+    {
+      "questIds": [
+        39
+      ],
+      "text": "Marshal Dughan put down his pen at the second name. Xuthar gave him Thomas's report and stayed while he read it. Some messages should have company when they reach their destination."
+    },
+    {
+      "questIds": [
+        40
+      ],
+      "text": "What a fisherman heard in the reeds had sounded absurd in the tavern. At the water's edge Xuthar heard the same wet, articulate noise, and started back to report it."
+    },
+    {
+      "questIds": [
+        45
+      ],
+      "text": "Webbed prints showed on a patch of mud east of Stone Cairn Lake. Following them taught Xuthar Rolf's fate. For the walk home he wrapped the evidence so it would make no sound against his belt."
+    },
+    {
+      "questIds": [
+        46
+      ],
+      "text": "The bounty brought him back to the foragers at the water. Afterwards he cleaned his boots at the edge of the shallows, careful to keep his eyes on the reeds."
+    },
+    {
+      "questIds": [
+        47
+      ],
+      "text": "A little gold dust went a surprising distance when the wind caught the bag. Xuthar cupped his hand around the opening. A whole morning of mine work could disappear into his sleeve."
+    },
+    {
+      "questIds": [
+        52
+      ],
+      "text": "Beyond Goldshire the animals had begun testing the boundaries of the farms. When a farmer's dog went back to sleeping on the step, Xuthar knew he had made the border quieter."
+    },
+    {
+      "questIds": [
+        54
+      ],
+      "text": "The road to Goldshire began in exactly the same dust as the road back to the abbey. Xuthar shifted McBride's message to his inside pocket and turned south for the first time."
+    },
+    {
+      "questIds": [
+        59
+      ],
+      "text": "The marker for a piece of armour weighed next to nothing. The leatherworker measured Xuthar before reaching for his stock. Survival, it seemed, had a sleeve length."
+    },
+    {
+      "questIds": [
+        60
+      ],
+      "text": "The candles were all different lengths. One was still soft at the tip. Xuthar returned them thinking of all the small pools of light the kobolds had carried through the dark."
+    },
+    {
+      "questIds": [
+        61
+      ],
+      "text": "Morgan counted his brother's shipment. For days afterwards the priest's pack smelled faintly of candle wax, even on roads where there was sunshine enough for everyone."
+    },
+    {
+      "questIds": [
+        62
+      ],
+      "text": "At the mouth of Fargodeep he thought he could always find the sky by turning around. One bend put paid to that theory. The mine gave him his enduring dislike of caves."
+    },
+    {
+      "questIds": [
+        64
+      ],
+      "text": "A farm can be abandoned in an hour. A family will spend the next year remembering what it left in the cupboard. Xuthar carried the heirloom back in both hands."
+    },
+    {
+      "questIds": [
+        65,
+        132,
+        135,
+        141,
+        142,
+        155
+      ],
+      "text": "The Defias trail ran through people who looked as if they would rather die than be seen speaking to a stranger. Xuthar kept their names on the inside fold of his notes."
+    },
+    {
+      "questIds": [
+        66
+      ],
+      "text": "Madame Eva's fear for her granddaughter laid a stranger's name on the table between them. Xuthar wrote down Stalvan carefully enough to recognise it in another man's hand."
+    },
+    {
+      "questIds": [
+        71
+      ],
+      "text": "Thomas laid the medallions side by side against the bridge rail. For a moment two absent guards stood their post together again."
+    },
+    {
+      "questIds": [
+        76
+      ],
+      "text": "Jasperlode sounded different from Fargodeep. Xuthar listened for pick strokes, counted how long they took to return, and carried that hard-earned measure of the tunnels out with his report."
+    },
+    {
+      "questIds": [
+        83
+      ],
+      "text": "The red linen would wash. The seams, picked apart later, would yield cloth for quite another use. Xuthar liked the thought of a Defias mask ending its career as something warm."
+    },
+    {
+      "questIds": [
+        84
+      ],
+      "text": "By the time he reached Billy, the smell of the pie had nearly converted the messenger to the boy's side. He delivered it whole and waited for the promised answer."
+    },
+    {
+      "questIds": [
+        85
+      ],
+      "text": "Bernice's hand went to her throat every time she mentioned the necklace. Xuthar followed the trail towards Billy with that small involuntary gesture fixed in his mind."
+    },
+    {
+      "questIds": [
+        86
+      ],
+      "text": "Billy put a price on information and named it in pastry. Xuthar went looking for the makings of the pie, quietly impressed by the boy's negotiating position."
+    },
+    {
+      "questIds": [
+        87
+      ],
+      "text": "Goldtooth's little hoard looked surprisingly dull under a priest's light. Bernice's necklace caught the glow all the same. This time Xuthar kept a fist round it until he was clear of the mine."
+    },
+    {
+      "questIds": [
+        88
+      ],
+      "text": "Princess had eaten her way through fences built for an ordinary sow. Returning across the field, Xuthar passed a farmer already measuring the gap for repairs."
+    },
+    {
+      "questIds": [
+        89
+      ],
+      "text": "Oslow could name the missing pieces of the bridge from the gaps under a man's boots. Xuthar carried the ironwork home. The first hammer blow over the water drew a little crowd."
+    },
+    {
+      "questIds": [
+        90
+      ],
+      "text": "The wolf meat hissed before Grual had quite lowered the skewers. At a table by the Darkshire window, someone who had eaten cold rations for days lifted his head."
+    },
+    {
+      "questIds": [
+        91
+      ],
+      "text": "Solomon's orders carried the authority of a magistrate, right up to the edge of the Shadowhide territory. Beyond that point their enforcement depended on the boots of the man carrying them."
+    },
+    {
+      "questIds": [
+        92
+      ],
+      "text": "The goulash owed something to nearly every troublesome creature around Lakeshire. The cook lifted the lid. For once the inhabitants of the hills had combined to do the town a good turn."
+    },
+    {
+      "questIds": [
+        93
+      ],
+      "text": "Xuthar reached into the kitchen basket for a crab and came out holding a spider's leg. Grual gave him the look of a man who expected a professional confidence. The recipe stayed in the kitchen."
+    },
+    {
+      "questIds": [
+        94
+      ],
+      "text": "Theocritus could see farther than most men from his tower. His watch upon Morganth still required somebody willing to cross the space between the two mages on foot."
+    },
+    {
+      "questIds": [
+        102
+      ],
+      "text": "A patrol teaches the feet what a map cannot. By the time Xuthar came back to Sentinel Hill, he knew which rise the gnolls used to watch the road."
+    },
+    {
+      "questIds": [
+        106
+      ],
+      "text": "Maybell spoke Tommy Joe's name more softly than anything else she said. Xuthar walked between two farms whose owners would have considered the distance quite insurmountable."
+    },
+    {
+      "questIds": [
+        107
+      ],
+      "text": "There was room at the bottom of the note for a longer explanation. Gramma had left it empty. William Pestle, it seemed, knew both the families concerned."
+    },
+    {
+      "questIds": [
+        109
+      ],
+      "text": "Gryan Stoutmantle received travellers on a hill with too few guards. Xuthar arrived carrying a recommendation from Elwynn. Before the talk had finished he could see where he was needed."
+    },
+    {
+      "questIds": [
+        111
+      ],
+      "text": "Tommy Joe trusted his grandmother with a difficulty the two families between them could scarcely name. Xuthar found her a chair before telling her the whole business."
+    },
+    {
+      "questIds": [
+        112
+      ],
+      "text": "Crystal kelp felt slippery even through a glove. By the water Xuthar smiled at the unlikely path by which a young couple's courtship had turned him into a collector of weeds."
+    },
+    {
+      "questIds": [
+        114
+      ],
+      "text": "Maybell took the liquor with both hands. Xuthar turned away to give her a little privacy, which seemed only courteous when one had just delivered the means of becoming invisible."
+    },
+    {
+      "questIds": [
+        115
+      ],
+      "text": "The shadowcasters' orbs lay cold together in the bag. Xuthar could feel them answer one another as he walked. By the lakeside fire he finally heard ordinary conversation over their whisper."
+    },
+    {
+      "questIds": [
+        116
+      ],
+      "text": "The innkeeper's empty shelves sent a priest on an ambitious errand. By the time the drinks reached Lakeshire, Xuthar had a new respect for the distance concealed in a well-stocked bar."
+    },
+    {
+      "questIds": [
+        118
+      ],
+      "text": "A worn pair of shoes said rather more about the price of leather than the price chalked on a counter. Xuthar took Verner's troubles down the road in search of an answer."
+    },
+    {
+      "questIds": [
+        119
+      ],
+      "text": "Verner examined the parcel with the quick, measuring eye of his trade. Somewhere a customer would soon walk a little further before feeling the stones."
+    },
+    {
+      "questIds": [
+        120,
+        121
+      ],
+      "text": "Solomon sealed his request to Stormwind. The wax survived the journey both ways better than the hope in which he had written it. Xuthar stood by while he opened the reply."
+    },
+    {
+      "questIds": [
+        122
+      ],
+      "text": "The dragon whelps' soft underbelly scales were quite another thing from their armoured backs. Xuthar wrapped them separately, having taken considerable trouble to get them intact."
+    },
+    {
+      "questIds": [
+        123
+      ],
+      "text": "The schedule was creased beside particular days and hours. Somebody was getting regular gold out of the mines. Xuthar carried the paper flat so the writing could speak for itself."
+    },
+    {
+      "questIds": [
+        124
+      ],
+      "text": "The gnolls called from different heights above the town. Xuthar learned to turn towards the answer as well as the first cry. The hills were much less empty than they looked."
+    },
+    {
+      "questIds": [
+        125
+      ],
+      "text": "Below Lake Everstill, tools had settled handle-first into the mud. Xuthar brought them up heavy with water. Their owner took one and tested the familiar grip before saying a word."
+    },
+    {
+      "questIds": [
+        126
+      ],
+      "text": "One voice carried above all the other howls. Xuthar followed it through the hills. When the chorus started up again that night, the people of Lakeshire could hear the difference."
+    },
+    {
+      "questIds": [
+        127
+      ],
+      "text": "A fish changes value remarkably quickly once it leaves the lake. The priest did his part for the trade by keeping the catch cool and letting the people buying it do the talking."
+    },
+    {
+      "questIds": [
+        128
+      ],
+      "text": "The Blackrock bounty brought him back among men who spoke of the invasion in acres and lost oxen. He kept those precise household losses in mind on the road to the orcs."
+    },
+    {
+      "questIds": [
+        129
+      ],
+      "text": "Guard Parker took the lunch as if he had forgotten what hour it was. Watching the road and unwrapping a meal proved possible with just two hands and considerable practice."
+    },
+    {
+      "questIds": [
+        130
+      ],
+      "text": "Parker wanted flowers sent back to Darcy. Xuthar consulted the herbalist with the seriousness of a man entrusted with a matter on which no amount of swordsmanship would help."
+    },
+    {
+      "questIds": [
+        131
+      ],
+      "text": "Darcy turned the daffodils so every stem got water. Xuthar carried her expression away with him. Parker would ask, and deserved an accurate account."
+    },
+    {
+      "questIds": [
+        143,
+        144
+      ],
+      "text": "Westfall knew exactly what Redridge was asking. The thin line of men at Sentinel Hill explained the answer before the letter was folded for the return trip."
+    },
+    {
+      "questIds": [
+        145,
+        146
+      ],
+      "text": "He bore Solomon's appeal to Darkshire and Ebonlocke's answer home. Two towns could understand each other's danger perfectly well and still have no soldiers to spare."
+    },
+    {
+      "questIds": [
+        147
+      ],
+      "text": "By the time the hunt for the Collector ended, a useful little trail of names ran across Xuthar's page. He looked at the ring in his palm. The smallest piece of evidence weighed the most."
+    },
+    {
+      "questIds": [
+        148
+      ],
+      "text": "The hermit's list curled up at the corners from so much handling. Xuthar carried it into Darkshire, wondering when buying ordinary supplies had first become an undertaking an old man could no longer face."
+    },
+    {
+      "questIds": [
+        149
+      ],
+      "text": "Blind Mary knew the comb by touch. Xuthar waited while her fingers found the missing tooth and the strand caught beside it. For a moment the old farmhouse felt occupied again."
+    },
+    {
+      "questIds": [
+        150
+      ],
+      "text": "A stretch of Lake Everstill had gone too quiet for the fishermen's liking. After the poachers were dealt with, an old fellow ventured onto the bank with a single line. Xuthar stayed to watch the first cast."
+    },
+    {
+      "questIds": [
+        151
+      ],
+      "text": "Blanchy leaned into the oats so hard that Xuthar had to brace the feed sack against his knee. Westfall had employment for heroes with a perfectly uneventful pair of hands."
+    },
+    {
+      "questIds": [
+        153
+      ],
+      "text": "Leather held its shape where linen folded. Even after the red bandanas were stacked for inspection, Xuthar could see the bend where each had once been tied."
+    },
+    {
+      "questIds": [
+        154
+      ],
+      "text": "Mary pushed the comb away. He wrapped it before he turned for the door, so she would never have to hear its hard teeth strike the wood."
+    },
+    {
+      "questIds": [
+        157
+      ],
+      "text": "A tailor knows how to test thread between two fingers. With Mary's ghostly strand, Xuthar left the test undone. It had already borne the weight of being parted from her."
+    },
+    {
+      "questIds": [
+        158
+      ],
+      "text": "Smitts knew exactly which liquor the hermit wanted. He set down the glass he had been polishing and turned it upside down before they talked ingredients."
+    },
+    {
+      "questIds": [
+        163
+      ],
+      "text": "A shutter in Raven Hill kept tapping its frame. Xuthar counted the irregular strokes until he was sure they came from the wind. Then a floorboard answered from inside the house."
+    },
+    {
+      "questIds": [
+        164
+      ],
+      "text": "Sven's camp came into view just as the strap of the supply bundle began cutting through Xuthar's glove. Someone at the fire ran to take the other end. It was the first news of the camp's good health."
+    },
+    {
+      "questIds": [
+        165
+      ],
+      "text": "Darkshire remembered how often the old man used to come shopping. Everyone could say it had been a long while. Xuthar walked out to find the man himself."
+    },
+    {
+      "questIds": [
+        166
+      ],
+      "text": "Beneath Moonbrook, Carro and Xuthar found room for a ship where neither would have expected room for daylight. They took VanCleef's head and came back knowing exactly whose hands had built that impossible place."
+    },
+    {
+      "questIds": [
+        167
+      ],
+      "text": "The missing brother had been swallowed by a mine that seemed capable of swallowing a kingdom. Xuthar went looking for one man in all that darkness. It mattered that someone did."
+    },
+    {
+      "questIds": [
+        168
+      ],
+      "text": "Some things from a cave-in could be carried out in a single bag. The absence waiting for them above could fill a house. Xuthar put the miners' keepsakes down gently."
+    },
+    {
+      "questIds": [
+        169
+      ],
+      "text": "He had left Stonewatch once with Gath'Ilzogg still standing. Going back with Carro meant walking through the memory of that failure before either of them reached the gate. This time the story had an ending."
+    },
+    {
+      "questIds": [
+        176
+      ],
+      "text": "On the wanted notice Hogger fitted inside a narrow rectangle of paper. On the ground the gnoll was an entirely different proposition. Xuthar gave the next traveller very generous directions around that clearing."
+    },
+    {
+      "questIds": [
+        178
+      ],
+      "text": "The voice of Theocritus issuing from a pendant startled Xuthar into nearly dropping it. He finished the mage's errand with the curious feeling of carrying an observant employer against his chest."
+    },
+    {
+      "questIds": [
+        180
+      ],
+      "text": "Fangore's name was known on both sides of the lake. Once the lieutenant was brought down, Xuthar listened to the change in the way people pronounced it."
+    },
+    {
+      "questIds": [
+        214
+      ],
+      "text": "Deadmines officers wore finer cloth than the men outside. The silk moved through Xuthar's fingers like water. He wished the evidence of their rank had been as easy to wash away."
+    },
+    {
+      "questIds": [
+        219
+      ],
+      "text": "Keeshan came out of the cave at a living man's pace. Xuthar and Carro matched it. All the other accomplishments of that day could wait behind the sound of a third pair of boots."
+    },
+    {
+      "questIds": [
+        226
+      ],
+      "text": "He found wolf tracks laid over the prints of yesterday's patrol. By dusk the trail to Sven's fire was quiet enough for the cook to go out and fetch his own wood."
+    },
+    {
+      "questIds": [
+        239
+      ],
+      "text": "He found Westbrook short of men and exceptionally rich in things requiring immediate attention. A guard finished giving directions while buckling on his sword. Xuthar followed at his best speed."
+    },
+    {
+      "questIds": [
+        240
+      ],
+      "text": "Jitters took a cake in both hands and ate half before remembering to offer the priest a seat. Xuthar decided he had never received a more eloquent thank-you."
+    },
+    {
+      "questIds": [
+        244
+      ],
+      "text": "From the patrol road the gnoll fires could be mistaken for the lamps of distant farms. Xuthar went close enough to give the guard an answer he could trust."
+    },
+    {
+      "questIds": [
+        246
+      ],
+      "text": "The town could spare no men for a search, so Xuthar went out to assess the camps himself. On his return he turned the guard's map around and pointed to the ground they both knew."
+    },
+    {
+      "questIds": [
+        248
+      ],
+      "text": "Through Theocritus's magic the quarrel between Morganth and Stonewatch became visible. Xuthar looked away from the distant towers and checked the route a man would actually have to walk between them."
+    },
+    {
+      "questIds": [
+        249
+      ],
+      "text": "The Tower of Ilgalar made a poor place to confront a mage who knew every stair. Once outside again, Xuthar stood quite still for the pleasure of having no ceiling above him."
+    },
+    {
+      "questIds": [
+        332
+      ],
+      "text": "The Gallina advertisement made a confident promise about wine. He delivered it with his most solemn priestly expression. The reader asked whether he had tasted a drop, and caught him smiling."
+    },
+    {
+      "questIds": [
+        333
+      ],
+      "text": "Harlan's busy shop had nearly emptied its shelves. Xuthar went out for supplies while the next customer was still trying on a coat. A city ran on errands that happened just in time."
+    },
+    {
+      "questIds": [
+        334
+      ],
+      "text": "Thurman had left without his package. Delivering it, Xuthar watched an apprentice suddenly remember the exact moment he had put it down."
+    },
+    {
+      "questIds": [
+        343
+      ],
+      "text": "Kristoff wanted to speak well about fortitude and needed a particular book. Xuthar thought it promising when a man preparing a speech admitted there was still something he had to read."
+    },
+    {
+      "questIds": [
+        344
+      ],
+      "text": "Paxton knew the mining book the instant he heard the title. The conversation moved quite naturally from theology to iron. Xuthar drew up a stool."
+    },
+    {
+      "questIds": [
+        345
+      ],
+      "text": "A copyist could have good light, steady hands and all the wisdom in Azeroth, then run out of ink. Xuthar carried the request for supplies away with the utmost respect for the bottle."
+    },
+    {
+      "questIds": [
+        346
+      ],
+      "text": "Kristoff received the original volume at last. He opened to the passage he had been waiting for. The little trail of errands behind that one page would never appear in his speech."
+    },
+    {
+      "questIds": [
+        347
+      ],
+      "text": "Rethban ore took colour beautifully when worked for ink. A few grains on Xuthar's thumb made a mark as dark as a letter. Here was a mine capable of furnishing a library."
+    },
+    {
+      "questIds": [
+        350
+      ],
+      "text": "A name spoken quietly in Stormwind could take a man further than a summons read aloud. Xuthar sought the old friend with the feeling that several windows along his route had eyes."
+    },
+    {
+      "questIds": [
+        353
+      ],
+      "text": "A delivery for a Stormpike carried a reputation for workmanship with it. The priest arrived wondering which the recipient would examine first, the contents or the seams."
+    },
+    {
+      "questIds": [
+        373
+      ],
+      "text": "VanCleef had died with a letter still unsent. Xuthar carried it out of the Deadmines carefully enough to preserve the fold. There was more of the man to reckon with than his bounty."
+    },
+    {
+      "questIds": [
+        386
+      ],
+      "text": "Targorr's work as executioner had been remembered far beyond the prison. In the Stockade, Xuthar and Carro followed that memory to the cell where its author could finally be called to account."
+    },
+    {
+      "questIds": [
+        387
+      ],
+      "text": "The noise of the uprising came up through Stormwind's stones. Coming out again, Xuthar heard a vendor hawking fruit overhead. The people who bought it might never know how close the trouble had been."
+    },
+    {
+      "questIds": [
+        388
+      ],
+      "text": "Somebody had once called a boy named Mac in for supper. That was the thought Xuthar carried among the red bandanas, long after the colour of the cloth had ceased to surprise him."
+    },
+    {
+      "questIds": [
+        389
+      ],
+      "text": "Bazil Thredd's part in the story joined the stonemasons' past to the prison under Stormwind. Xuthar went below with Carro, carrying questions that a gaoler's keys had never answered."
+    },
+    {
+      "questIds": [
+        391
+      ],
+      "text": "The warden hardly trusted the man offering help. Xuthar went in all the same. When he came back from the prison floor there was considerably less argument about his intentions."
+    },
+    {
+      "questIds": [
+        392
+      ],
+      "text": "A name in a record of prison visitors looked small beside a riot. The more Xuthar considered the timing of that visit, the less small it became."
+    },
+    {
+      "questIds": [
+        393
+      ],
+      "text": "The enquiry led from one old acquaintance to another. Xuthar learnt to distinguish the pauses of people trying to remember from the pauses of those who had remembered perfectly."
+    },
+    {
+      "questIds": [
+        394
+      ],
+      "text": "He went to Shaw in Old Town with the news of Lescovar. It was a short walk for a report that would travel through the kingdom long after its bearer had gone home."
+    },
+    {
+      "questIds": [
+        395
+      ],
+      "text": "Alexston had asked to see him. Of all the faces touched by the Brotherhood's fall, this was one before whom Xuthar felt quite able to put away his official voice."
+    },
+    {
+      "questIds": [
+        396
+      ],
+      "text": "The Seal of Wrynn rested in the palm of a man who still had prison grit under his nails. He curled his fingers around it and thought of Carro down in the dark beside him."
+    },
+    {
+      "questIds": [
+        399
+      ],
+      "text": "A man could build a life in Stormwind and still remember one object left on a farm in Westfall. Xuthar made room in his bag for the part of a childhood that could still be brought home."
+    },
+    {
+      "questIds": [
+        434
+      ],
+      "text": "Spybot went forward in disguise while Xuthar waited where he could hear. In the pause before the attack he became intensely aware of how loudly a buckle could knock against stone."
+    },
+    {
+      "questIds": [
+        783
+      ],
+      "text": "At Northshire a stranger in the King's colours asked for help. The answer was a single word. It took Xuthar an unexpectedly long road to discover how much he had agreed to."
+    },
+    {
+      "questIds": [
+        1097
+      ],
+      "text": "Grimand Elmore's name took him through the lanes to a smithy. By the time Xuthar found it he could tell he was close simply by the change in pitch of the hammers."
+    },
+    {
+      "questIds": [
+        2040
+      ],
+      "text": "A piece of machinery from beneath Westfall might help the displaced gnomes recover their home. Before he had ever seen Gnomeregan, Xuthar was already carrying a little of its future in his pack."
+    },
+    {
+      "questIds": [
+        2158
+      ],
+      "text": "The Lion's Pride had a real bed. After days of thinking about spells and roads, Xuthar found its most remarkable feature was the complete absence of a stone underneath his hip."
+    },
+    {
+      "questIds": [
+        2745
+      ],
+      "text": "The castle had guards at every obvious entrance. The people helping Xuthar had thought carefully about the unobvious ones. He followed their directions without stopping to admire the architecture."
+    },
+    {
+      "questIds": [
+        2746
+      ],
+      "text": "A remarkable scheme depended on several thoroughly unremarkable items. He gathered the pieces for the disguise and reflected on the homely origins of most good conspiracies."
+    },
+    {
+      "questIds": [
+        3103
+      ],
+      "text": "The hallowed letter had reached him in Northshire with a crease exactly the width of his thumb. Xuthar smoothed it before going to meet the person who thought he might become a priest."
+    },
+    {
+      "questIds": [
+        3741
+      ],
+      "text": "Hilary's necklace looked smaller in a child's hand than it had beneath the lake. Xuthar waited while she fastened it herself. That last part of the adventure belonged to her."
+    },
+    {
+      "questIds": [
+        3903
+      ],
+      "text": "Milly had purple stains on both cuffs. When she spoke of her vineyard Xuthar realised the year's work could be carried off by thieves in one afternoon."
+    },
+    {
+      "questIds": [
+        3904
+      ],
+      "text": "Bunches of grapes bruised wherever the baskets knocked together. Xuthar slowed down even with the Defias behind him. Milly deserved her harvest in a condition she could actually sell."
+    },
+    {
+      "questIds": [
+        3905
+      ],
+      "text": "Brother Neals held the grape manifest up to the abbey light. Xuthar saw the faint print of Milly's thumb beside the tally. Her work had followed the paper all the way to him."
+    },
+    {
+      "questIds": [
+        5261
+      ],
+      "text": "Eagan Peltskinner rolled up his sleeve before explaining the wolf problem. Xuthar had heard plenty of men give directions. This one knew the exact height at which teeth reached a shepherd."
+    },
+    {
+      "questIds": [
+        5545
+      ],
+      "text": "A bundle of timber looks compact until a man tries to carry it between trees. Xuthar arrived sideways through the last gap, to the evident amusement of the Eastvale workers."
+    },
+    {
+      "questIds": [
+        5623
+      ],
+      "text": "A teacher of the Light sent Xuthar on his way with an address and a little faith in his abilities. The address went in his pocket. He needed rather longer to find a place for the faith."
+    },
+    {
+      "questIds": [
+        5624
+      ],
+      "text": "A guard's clothing told Xuthar where the wound was before the man would admit to being hurt. His first lessons in healing began with paying close attention to another person's sleeve."
+    },
+    {
+      "questIds": [
+        5676,
+        5677,
+        5678
+      ],
+      "text": "The first time he felt arcane power answer an attack, the sensation ran right to his teeth. He finished the exercise listening more closely to the part of a spell that travelled back."
+    },
+    {
+      "questIds": [
+        6181
+      ],
+      "text": "Lewis folded the message small enough to fit beneath a gryphon strap. Xuthar carried it to the flight master with the strange responsibility of holding one end of Westfall's supply line."
+    },
+    {
+      "questIds": [
+        6261
+      ],
+      "text": "The crate was already packed when Dungar saw him. A gryphon leaned out to smell the rope. Xuthar thought it sensible that somebody who would carry the freight should inspect it."
+    },
+    {
+      "questIds": [
+        6281
+      ],
+      "text": "Stormwind grew from a grey mark into towers beneath the gryphon's wings. He kept his hand over Lewis's note until the landing, as though the wind might have business with it too."
+    },
+    {
+      "questIds": [
+        6285
+      ],
+      "text": "Lewis checked the contents before he cut the rope into salvageable lengths. On Sentinel Hill even the string that held the supplies together had a second job waiting."
+    },
+    {
+      "questIds": [
+        78142
+      ],
+      "text": "Putting Bewitchments and Glamours into a collection required Xuthar to let another pair of hands take the volume. He read its title one last time while the librarian found a place for it."
+    },
+    {
+      "questIds": [
+        79008
+      ],
+      "text": "A half-burnt note outlived the fire that should have consumed it. Xuthar copied its riddle at the edge of the page, leaving room for the person he would be when he understood it."
+    },
+    {
+      "questIds": [
+        79092
+      ],
+      "text": "Theocritus's research journal had the familiar weight of a man's unfinished thoughts. Xuthar handed it over with a new tenderness for the mess of crossings-out in his own ledger."
+    },
+    {
+      "questIds": [
+        79093
+      ],
+      "text": "The breadth of Rumi's collected works astonished him. Before ever setting foot in Gnomeregan he had known it as a place where someone could spend a lifetime finding words worth saving."
+    },
+    {
+      "questIds": [
+        79192
+      ],
+      "text": "A note about deliveries and apparent accidents sent Xuthar searching for the writer's private meaning. He read the directions again at each stone, allowing the next safe step to reveal the next line."
+    },
+    {
+      "questIds": [
+        79974
+      ],
+      "text": "A cache described as useful in a hurried escape was predictably awkward to reach at leisure. Xuthar came away with a damp sleeve and a lively respect for the author's habits."
+    },
+    {
+      "questIds": [
+        79975
+      ],
+      "text": "From the place described in the note, the drop beside the dam was very clear indeed. Whoever had imagined launching a glider there had viewed the world at an angle all their own."
+    },
+    {
+      "questIds": [
+        79976
+      ],
+      "text": "Along Thoradin's Wall the last clue led his thoughts underground. Reading somebody's hiding instructions backward felt curiously like following a stranger home."
+    },
+    {
+      "questIds": [
+        79980
+      ],
+      "text": "The writer instructed him to count a hundred paces north. Xuthar lost count once and went all the way back. The second time he used ten pebbles and the system never failed him."
+    },
+    {
+      "questIds": [
+        91723,
+        91724
+      ],
+      "text": "A perfectly still needle twitched when magic surged beyond the trees. Holding the instrument level taught Xuthar more about the disturbance than the noise it made."
+    },
+    {
+      "questIds": [
+        91725
+      ],
+      "text": "One of the stolen supplies had rolled half out of its wrapping. Xuthar packed it again before returning the bundle. The enchanter would have work enough without having to guess which part had gone missing."
+    },
+    {
+      "questIds": [
+        91732
+      ],
+      "text": "The pick head had a polish on the underside made by years in the same pair of hands. A miner taking it back from Xuthar recognised his own before he checked the mark."
+    },
+    {
+      "questIds": [
+        91733
+      ],
+      "text": "The river returned the overturned wagon's cargo one piece at a time. Xuthar set the soaked supplies out to drain. A tidy row slowly grew on the bank."
+    },
+    {
+      "questIds": [
+        91741
+      ],
+      "text": "A little semicircle of missing paper interrupted a sentence. Xuthar turned the nibbled book gently. He could feel quite differently about a mouse when it had been eating the only copy."
+    },
+    {
+      "questIds": [
+        91743
+      ],
+      "text": "Little scallops had been bitten out of the pages. Northshire's book thieves were using their teeth to edit the library. The priest took the matter rather personally."
+    },
+    {
+      "questIds": [
+        91745
+      ],
+      "text": "Kelsey Fargo knew which mine entrance the kobolds used because somebody had to clear their spoil from the path. Xuthar shut his notebook and let the apprentice finish."
+    },
+    {
+      "questIds": [
+        91752
+      ],
+      "text": "A picture intended for Narf passed through hands that could scarcely agree on what it showed. Xuthar turned it towards the daylight. Whatever the kobolds meant by it, they had gone to some trouble to carry it."
+    },
+    {
+      "questIds": [
+        91753
+      ],
+      "text": "An enchanting lesson began with something a kobold had carried. Xuthar held it up in the light and, for the first time, considered what a workman's least remarkable possession might become."
+    },
+    {
+      "questIds": [
+        91758
+      ],
+      "text": "A large sack had dragged in the dust behind the fleeing kobold. The trail looked as if somebody had underlined one set of footprints. Even Xuthar could read that."
+    },
+    {
+      "questIds": [
+        91772
+      ],
+      "text": "The tracking kit was considerably smaller than the instruction that accompanied it. When the marks began to make sense on the ground, Xuthar understood why the hunter had asked for silence."
+    },
+    {
+      "questIds": [
+        91775
+      ],
+      "text": "Paxton's books had fared badly in Fargodeep. Xuthar saved the loose pages separately. There was a particular satisfaction in carrying words back into daylight."
+    },
+    {
+      "questIds": [
+        91777
+      ],
+      "text": "The last two titles on Paxton's list were much harder to find than the first shelf had been. When Xuthar brought them home the librarian finally drew a line through the bottom of the page."
+    },
+    {
+      "questIds": [
+        92124
+      ],
+      "text": "He thought counting books would be a restful assignment. By the end of the shelf an absent volume had become as conspicuous as an empty bed at morning roll call."
+    },
+    {
+      "questIds": [
+        92742
+      ],
+      "text": "The wells looked good from above. Xuthar marked each sample separately. Whoever depended on that water would need a better answer than a traveller's opinion of its colour."
+    },
+    {
+      "questIds": [
+        92744
+      ],
+      "text": "At the coast he opened a murloc gill under the light. Whatever had moved through the wells might have found its way out here. Salt caught at the scratch on his thumb."
+    },
+    {
+      "questIds": [
+        92745
+      ],
+      "text": "He took the question underground with him. By the time he came up from the mines he had worn out a torch and ruled out an easy answer. That too was a result."
+    },
+    {
+      "questIds": [
+        92747
+      ],
+      "text": "Moonbrook's abandoned walls gave him excellent cover. Xuthar's attention went to the supplies. A village might keep a secret, but an operation that large still had to eat."
+    },
+    {
+      "questIds": [
+        92748,
+        92752
+      ],
+      "text": "The engineer stopped smiling when Xuthar described the scale of the operation. Then he cleared half his bench. Judging by the size of the cleared space, it would be a long consultation."
+    },
+    {
+      "questIds": [
+        92749
+      ],
+      "text": "The saboteurs talked about dynamite while the priest took particular care where he put his elbows. For all their professional differences they agreed on one thing. Westfall needed its water back."
+    },
+    {
+      "questIds": [
+        92750,
+        92751
+      ],
+      "text": "Xuthar found the words “at a distance” the most attractive part of the entire engineering proposal. He gave the detonator the same careful carrying space he usually reserved for a full bowl of soup."
+    },
+    {
+      "questIds": [
+        92753
+      ],
+      "text": "Inside the Deadmines the metal forge gave the poisoned wells a source at last. Carro watched the approach while Xuthar took stock of the vast working thing they had come to stop."
+    },
+    {
+      "questIds": [
+        92819
+      ],
+      "text": "When the signal came, Xuthar thought of the well rope sliding through a farmer's hands. The underground forge shook. Up above there were fields that might finally get a chance to grow again."
+    },
+    {
+      "questIds": [
+        92909
+      ],
+      "text": "Farm machines leave wonderfully orderly tracks. Hunting the harvesters taught Xuthar to step off those tracks before kneeling to inspect a part. Back at the hill he could at last put the recovered pieces down."
+    },
+    {
+      "questIds": [
+        94773,
+        94774,
+        94775,
+        94776,
+        94777,
+        94778,
+        94779
+      ],
+      "text": "Grace arrived as a succession of small adjustments to his practice. Long afterwards he could still remember the first time his hand had moved at the proper instant without being told."
+    },
+    {
+      "questIds": [
+        95065
+      ],
+      "text": "An old fisherman with a fine view had got down to his last bait. Xuthar understood why he was reluctant to give up his spot. They kept an eye on the line while they spoke."
+    },
+    {
+      "questIds": [
+        95772
+      ],
+      "text": "The name Songblade gave the Wetlands search a particular weight. Down in the excavation, finding a missing dwarf meant thinking of the brother waiting for news up on the lakeshore."
+    },
+    {
+      "questIds": [
+        95810
+      ],
+      "text": "Carrying the relic changed Xuthar's stride. Carro adjusted his pace without comment. Thus an object left by an ancient people reached the next pair of living hands."
+    },
+    {
+      "questIds": [
+        95998,
+        96101,
+        96604,
+        96605,
+        96606,
+        96607,
+        96608
+      ],
+      "text": "The first sound he came to recognise at camp was another traveller shaking out a bedroll. It meant there would be company at the fire, and perhaps someone else's version of the road."
+    },
+    {
+      "questIds": [
+        95999
+      ],
+      "text": "Gar'im's fire blackened the ground in sharp patches. On the way home Xuthar found a little soot on the inside of his cuff, the last mark the Incinerator would leave on him."
+    },
+    {
+      "questIds": [
+        96047,
+        97903,
+        97919,
+        97931,
+        97942,
+        97955,
+        97965
+      ],
+      "text": "He practised wrapping a bandage by firelight. Only when he tried to fasten it with one hand did he understand why the instructor had insisted on leaving a longer end."
+    },
+    {
+      "questIds": [
+        96050,
+        97904,
+        97920,
+        97932,
+        97943,
+        97956,
+        97967
+      ],
+      "text": "At camp, a fishing line gave the oldest traveller and the newest something to stand quietly beside. When the float finally moved, both reached out at once and laughed."
+    },
+    {
+      "questIds": [
+        96057,
+        96102,
+        97925,
+        97937,
+        97950,
+        97961,
+        97972,
+        97973
+      ],
+      "text": "Xuthar turned the seam away from the sleeper's shoulder when he laid out the cloth. Tailoring at camp had one unusually reliable critic. A badly placed stitch would wake its maker."
+    },
+    {
+      "questIds": [
+        96059,
+        97901,
+        97917,
+        97929,
+        97940,
+        97953,
+        98284,
+        98286
+      ],
+      "text": "An enchanted lute joined the ever-growing purposes to which Xuthar could put a campfire. While he listened for the right note, a weary traveller on the far side of the flames stopped packing up."
+    },
+    {
+      "questIds": [
+        96139
+      ],
+      "text": "Xuthar tried the Valor name aloud before he put it in his ledger. In Darkshire, a family could keep a place in the town simply because somebody kept telling its story."
+    },
+    {
+      "questIds": [
+        96626,
+        96629,
+        96634,
+        96646,
+        96655,
+        96658,
+        96661
+      ],
+      "text": "Cooking at camp began with the discovery that the ground sloped. Xuthar steadied the pot with a flat stone. Supper went considerably better once it agreed to stay in the middle of the fire."
+    },
+    {
+      "questIds": [
+        96627,
+        96628,
+        96630,
+        96638,
+        96652,
+        96656,
+        96659
+      ],
+      "text": "The name adventurer suited someone going out in polished boots. At the end of the camp instructor's business, Xuthar looked down at his own and decided they had earned the word as they were."
+    },
+    {
+      "questIds": [
+        97234
+      ],
+      "text": "Among stories held in the same room, a title on a spine could be a surprisingly poor guide to what lay inside. Xuthar came out of his errand with more questions than he had taken in."
+    },
+    {
+      "questIds": [
+        97237
+      ],
+      "text": "The books on Mr. Lewells's list were in stock. Xuthar found a satisfaction usually reserved for a successful hunt in locating each one exactly where the catalogue said it ought to be."
+    },
+    {
+      "questIds": [
+        98372
+      ],
+      "text": "In his notebook Xuthar left a line beneath the words An Unfortunate End. He found the official title uncomfortably small for the business of a life ending. The empty space let him sit with it a while."
+    },
+    {
+      "questIds": [
+        98386
+      ],
+      "text": "The tarantulas at Alther's Mill had run silk over wood intended for the bridge. Xuthar cut the last threads clear. Underneath lay the straight grain that Oslow's men had come for."
+    },
+    {
+      "questIds": [
+        98387
+      ],
+      "text": "The Blackrock position depended on supplies reaching it. Studying the orcs' arrangements, Xuthar began to see how much work even a formidable enemy needed simply to stay formidable."
+    },
+    {
+      "questIds": [
+        98407
+      ],
+      "text": "The gnoll camp had crept close enough for people to see it from their houses. Xuthar took the warning out beyond the last fence. That evening someone left a shutter open again."
+    },
+    {
+      "questIds": [
+        99127
+      ],
+      "text": "The empty net had come back wet, heavy, and entirely innocent of fish. Xuthar let the fisherman spread it out. The pattern of the trouble was easier to see against the bank."
+    },
+    {
+      "questIds": [
+        99128
+      ],
+      "text": "Across the lake the murlocs had been busy. The priest followed the slime marks and came back with an explanation more solid than a bad run of luck."
+    },
+    {
+      "questIds": [
+        99129
+      ],
+      "text": "Remy heard the word murloc and put aside what he was doing. Xuthar realised he had found a man with rather more to say about the subject than would fit in the walk home."
+    },
+    {
+      "questIds": [
+        99130
+      ],
+      "text": "Remy had an idea that might solve two people's difficulties at once. Xuthar waited through the first part of the proposal. Experience had taught him the smelliest ingredient came last."
+    },
+    {
+      "questIds": [
+        99131
+      ],
+      "text": "Mathers was to collect the bait later. Delivering that short message left Xuthar's pack lighter and his hands smelling far better than he had expected."
+    },
+    {
+      "questIds": [
+        99143
+      ],
+      "text": "Among the murloc odds and ends a bottle flashed like a fish turning under water. Xuthar picked it up. For the first time the fisherman's theory about shiny bait seemed entirely reasonable."
     }
   ]
 }

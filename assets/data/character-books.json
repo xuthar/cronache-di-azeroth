@@ -9,7 +9,7 @@
       "subtitle": "The Book of Forgotten Names",
       "name": "Xuthar Morvayne",
       "class": "Human · Shadow Priest",
-      "status": "living-novel-duskwood-level26-player-confirmed",
+      "status": "living-novel-gnomeregan-level27",
       "priority": "main",
       "dossier": "xuthar.html",
       "cover": "assets/images/gallery/stormwind-midnight.jpg",
@@ -4581,6 +4581,504 @@
           "editorialNote": "Original roleplay inspired by the 28 November screenshot and player-reported level 26. Exact route and level-up moment are not established."
         },
         {
+          "id": "x-nov28-bones-at-the-gate",
+          "chapter": "Chapter 208 · The Gate That Would Not Latch",
+          "title": "The Gate That Would Not Latch",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Duskwood · Tranquil Gardens",
+          "paragraphs": [
+            "Commander Althea Ebonlocke showed him the notch in the gatepost. Every night a watcher shut the gate. Every morning the notch was a little deeper. Something on the cemetery side had learned where the latch went.",
+            "In Tranquil Gardens the skeletons still had the habits of soldiers. The warriors came straight down the path. The mages stood behind headstones and let the stone take the first blow. Xuthar used the low wall for cover until the last blue spark went out. Eight warriors and six mages had answered the Watch that day. He found himself counting a second time on the walk back.",
+            "Althea sent a man to test the gate. He lifted the latch, let it drop, and lifted it again for the sheer pleasure of hearing it work. There was another sheet of orders on her desk. Xuthar allowed himself the length of that small, ordinary sound before he looked at it."
+          ],
+          "questIds": [
+            56
+          ]
+        },
+        {
+          "id": "x-nov28-svens-stump",
+          "chapter": "Chapter 209 · Where the Barn Cast Its Shadow",
+          "title": "Where the Barn Cast Its Shadow",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Duskwood · the Yorgen farmstead",
+          "paragraphs": [
+            "Sven remembered exactly where the barn shadow fell at noon. He could still describe the old stump by the door and the splinter that caught a man's sleeve as he passed. Of the thing buried there he knew only what he had seen from hiding. Xuthar took directions from a farmer who had already visited that spot a hundred times in his sleep.",
+            "At the stump he set his pack down well clear of a bed once planted with kitchen herbs. A scrap of iron served as a trowel. Under the first layer of earth lay a second, packed hard by somebody in a hurry. Here was the place Sven had meant. Somebody else had stood on this little patch of ground while the house still smelled of the people who lived there.",
+            "On his way out Xuthar eased his sleeve free of a splinter. He left it in the wood. Sven had got even that right."
+          ],
+          "questIds": [
+            95
+          ]
+        },
+        {
+          "id": "x-nov28-rot-blossoms",
+          "chapter": "Chapter 210 · Flowers for the Cellar",
+          "title": "Flowers for the Cellar",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Duskwood · the graveyard and the tavern",
+          "paragraphs": [
+            "Smitts set a shallow bowl on the counter so Xuthar would know how gently to carry a rot blossom. The flowers he wanted grew in the hollows of the walking dead. In the tavern he handled the bowl with the care of a man discussing pears.",
+            "The first pale stalk bent under Xuthar's thumb before he could free it from the skull. After that he loosened each root with the point of his sewing needle. It took patience to work with his face so near the empty sockets. By the time he had enough, his knuckles were powdered white.",
+            "The whole bowlful made a small sound when Smitts tipped it into the pot. The flowers had cost a walk through a cemetery. The thing the priest remembered was having to wash his needle before he could mend the hole in his cuff."
+          ],
+          "questIds": [
+            156
+          ]
+        },
+        {
+          "id": "x-nov28-bottle-for-the-hermit",
+          "chapter": "Chapter 211 · Three Turns of Twine",
+          "title": "Three Turns of Twine",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Duskwood · Abercrombie’s shack",
+          "paragraphs": [
+            "Smitts lashed the stopper down with three turns of twine. Xuthar had seen less ceremony over a keg on a moving cart. He carried the Zombie Juice upright. After a mile, the knocking of the glass against his belt buckle started to sound like a second traveller keeping him company.",
+            "Abercrombie opened the door the width of a hand. His eyes went to the bottle. When the old man took it, his wrist was perfectly steady. Xuthar had rehearsed a question all the way from the tavern. There was a coppery smell in the room behind the hermit and the question took on an urgency that made it harder to ask.",
+            "The latch fell. Xuthar stood on the step with the loose end of the twine between his fingers. He folded it into his pocket. A closed door could keep a priest thinking for a very long walk."
+          ],
+          "questIds": [
+            159
+          ]
+        },
+        {
+          "id": "x-nov28-iras-knife",
+          "chapter": "Chapter 212 · A Ranger’s Share of the Road",
+          "title": "A Ranger’s Share of the Road",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Duskwood · Ira’s patrol",
+          "paragraphs": [
+            "The haft of Ira's dagger was worn smooth on the side where a thumb would rest. A hand had gone there at every unexpected sound in the woods. Xuthar understood the shape of that little hollow better after he had walked her road.",
+            "The young black ravagers tried him in twos. The full-grown ones stayed where a traveller had to step over a fallen trunk and give up the use of both hands. He worked his way along the track until ten of the young and seven of the older beasts lay behind him. A man pushing a handcart went through the bend with both eyes on a squeaky wheel.",
+            "In Darkshire, Sirra Von'Indi listened to the name before she examined the blade. Xuthar told her about the man and the handcart. It was the closest he had come to meeting Ira."
+          ],
+          "questIds": [
+            96137
+          ]
+        },
+        {
+          "id": "x-nov28-empty-school",
+          "chapter": "Chapter 213 · A Schoolroom in Moonbrook",
+          "title": "A Schoolroom in Moonbrook",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Westfall · the Moonbrook schoolhouse",
+          "paragraphs": [
+            "A subtraction sum survived on the schoolroom wall. A child had borrowed one from the wrong column and rubbed the mistake with a sleeve. A long grey smear ran across the slate. In a town gutted by the Defias, there had still been a morning on which this mattered very much to somebody.",
+            "Clerk Daltry's register had led Xuthar here in search of Stalvan. A teacher could vanish from a town more easily than the marks of his trade. The priest knelt beside the old footlocker. When he raised its lid, flakes of paint came away under his nails. There was a letter inside.",
+            "He left the sum where it was. He had come looking for a grown man's history. Whoever had stood on tiptoe at that slate deserved to keep a small part of their own."
+          ],
+          "questIds": [
+            67
+          ]
+        },
+        {
+          "id": "x-nov28-unsent-letter",
+          "chapter": "Chapter 214 · A Space in the Register",
+          "title": "A Space in the Register",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Darkshire · Clerk Daltry’s desk",
+          "paragraphs": [
+            "Daltry put a stone on each corner of the dusty letter. The paper had spent so long folded that it kept trying to shut itself. Across the table, Xuthar watched a dead interval in the town register acquire the shape of a person's handwriting.",
+            "The clerk sharpened his pen. Moonbrook could be entered with confidence now. What Stalvan had wished to say, why he had stopped before posting the letter, and what would become of the person to whom it was addressed took up no space in the official column.",
+            "When Daltry had finished, he blew gently on the ink. Xuthar folded his own notes along the same creases as the letter. The entry following this one would take him further along Stalvan's trail. Tonight one small piece of the trail could stand the weight of a foot."
+          ],
+          "questIds": [
+            68
+          ]
+        },
+        {
+          "id": "x-nov28-bronze-tube",
+          "chapter": "Chapter 215 · A Window No Wider Than a Thumb",
+          "title": "A Window No Wider Than a Thumb",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Darkshire · Viktori’s workshop",
+          "paragraphs": [
+            "The bronze tube rolled the length of Viktori Prism'Antras's worktable and would have fallen off if Xuthar had not caught it against his hip. The astronomer laughed. For all the grandeur of the heavens, his instrument had so far been defeated by a sloping floor.",
+            "They laid the tube on Cog's drawing. It fitted between the two inked lines so exactly that Xuthar rolled it away and back to see the little trick again. He had spent the morning looking at what stirred underneath the ground. Viktori put the empty piece of bronze to his eye and let him look through it next.",
+            "There were rafters at the far end. Soon, with the right pieces, there might be stars. It did a priest good to meet a man who could look through the roof of his own house that way."
+          ],
+          "questIds": [
+            174
+          ]
+        },
+        {
+          "id": "x-nov28-looking-glass",
+          "chapter": "Chapter 216 · What Mary Remembered of Light",
+          "title": "What Mary Remembered of Light",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Duskwood · Blind Mary’s house",
+          "paragraphs": [
+            "Xuthar knocked as he had the first time he came for the comb. Blind Mary knew his tread on the loose board before he introduced himself. He explained about the telescope and the missing reflective surface. In a house that had gone grey from sill to ceiling it felt a cruel thing to ask for.",
+            "Mary remembered her looking glass by its weight. She held up one hand and crooked two fingers around a handle that was no longer there. Once she had caught a little patch of spring sunlight with it and walked the bright spot all the way around the room. She could still show him the route.",
+            "The priest left with a lead to follow. The mirror itself was still beyond his reach. Long after the door had shut, he could see the bright spot pass from board to board like the footfall of a very light animal."
+          ],
+          "questIds": [
+            175
+          ]
+        },
+        {
+          "id": "x-nov28-old-history",
+          "chapter": "Chapter 217 · The Mud on Stormwind’s History",
+          "title": "The Mud on Stormwind’s History",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Stormwind · the Royal Library",
+          "paragraphs": [
+            "There was mud worked into the lettering on the cover. Xuthar could make out the word Stormwind where somebody had rubbed at it with a thumb. He resisted the urge to finish the work. He had lost enough writing to a wet cloth in his own ledger.",
+            "At the Royal Library, Milton Sheaf slid a sheet of clean linen under the book before opening it. Pages that had travelled through Duskwood were going to need the patient attention of hands trained for this. Xuthar watched the librarian lift a corner no farther than the binding would permit.",
+            "“Can you save it?” he asked. Milton was already making room on a shelf. It was as good an answer as any he might have put into words."
+          ],
+          "questIds": [
+            337
+          ]
+        },
+        {
+          "id": "x-nov28-southshore",
+          "chapter": "Chapter 218 · Directions Written in a Library Hand",
+          "title": "Directions Written in a Library Hand",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Hillsbrad · Southshore",
+          "paragraphs": [
+            "Milton's directions to Southshore were unusually clear. Xuthar suspected a librarian of having learnt from bitter experience what became of things sent out without a proper address. The name at the bottom was Loremaster Dibbs.",
+            "Salt had whitened the edges of the woodwork where Dibbs received him. The two men spoke of Alterac and the books a fallen kingdom had left behind. Dibbs could describe the country around the ruins with a forefinger on the table. Xuthar watched him go around a chip in the grain as if it were a familiar hill.",
+            "He put away the directions with a much better sense of their real scale. To stand in Southshore and hear where the books might be found was already a long way from Milton's desk. The shelves of Alterac belonged to another journey."
+          ],
+          "questIds": [
+            538
+          ]
+        },
+        {
+          "id": "x-nov28-antonidas",
+          "chapter": "Chapter 219 · The Width of a Life",
+          "title": "The Width of a Life",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Stormwind · the mages’ collection",
+          "paragraphs": [
+            "Garion Wendell held out both hands when he saw the size of Antonidas's unabridged autobiography. Until that moment Xuthar had considered the word unabridged a promise about the contents. His shoulders had formed a more practical opinion.",
+            "At the reading desk the volume fell open somewhere in the middle, as fat books will. A reader had once pressed the crease there carefully. Xuthar wondered which sentence had mattered enough to be found again. No one who wrote a life could know in advance where a stranger would choose to linger.",
+            "When Garion took the volume for the collection, the priest unbuckled the strap that had held it. A broad pale line ran across the leather of his pack. For a few days he would be carrying the outline of a book through Azeroth."
+          ],
+          "questIds": [
+            79091
+          ]
+        },
+        {
+          "id": "x-nov28-dorins-brother",
+          "chapter": "Chapter 220 · The Second Place at the Forge",
+          "title": "The Second Place at the Forge",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Lakeshire · Dorin Songblade",
+          "paragraphs": [
+            "Dorin looked behind Xuthar when the priest entered. It lasted only a moment, but it took all the words out of the speech Xuthar had prepared. At the Wetlands excavation he had drawn a cloak over Daewyn Songblade. Here was a brother who still expected Daewyn to come through a door.",
+            "He told Dorin where he had found him and what he had done about the cloak. When Dorin asked about the ground, the priest described it. When he asked about the light, Xuthar described that too. The dwarf kept one palm flat on the bench as though testing the steadiness of the building.",
+            "There was smithwork put aside for Daewyn. Neither of them touched it. Xuthar stayed until the fire wanted tending. Then he worked the bellows at the pace Dorin signalled with his hand, and for a little while the room held two men breathing in time."
+          ],
+          "questIds": [
+            95795
+          ]
+        },
+        {
+          "id": "x-nov28-prehistoric-prism",
+          "chapter": "Chapter 221 · A Line That Crossed the Glass",
+          "title": "A Line That Crossed the Glass",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Ironforge · Hall of Explorers",
+          "paragraphs": [
+            "High Explorer Magellas cleared his desk with one sweep of an elbow. The titan relic from the Wetlands lay on a square of plain cloth. Light crossed one polished facet and picked out a line too regular to be a flaw in the stone.",
+            "Magellas turned the prism a fraction. The line continued on the next face. Xuthar had seen those markings in a place of mud and enormous bones, with Carro standing close enough to take his elbow if the footing gave way. Under the steady lamps of Ironforge he could at last see how one incision answered another.",
+            "He traced their course in the air above the desk. A stone older than the kingdom had survived a journey in his pack. Down the corridor someone was asking for help with a much younger city, and one with rather worse odds of survival."
+          ],
+          "questIds": [
+            98824
+          ]
+        },
+        {
+          "id": "x-nov28-tinkmasters-bench",
+          "chapter": "Chapter 222 · A Place Set for Techbot",
+          "title": "A Place Set for Techbot",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Ironforge · Tinker Town",
+          "paragraphs": [
+            "Brother Sarno had said a machine was in trouble. In Xuthar's experience that usually meant a delayed shipment or cold water in a bathhouse. Tinkmaster Overspark had put a stool beside his bench at exactly the right height for somebody considerably shorter than a gnome.",
+            "That, he explained, was where Techbot used to stand when a visitor needed directions. In a city of clever people happy to give you four incompatible answers, Techbot had generally known the right one. Then Gnomeregan fell and something went wrong inside the machine.",
+            "Overspark smoothed a wrinkle in the cloth on the empty stool. Xuthar asked what part of Techbot he could bring back. That was when the tinker's hands finally stopped moving."
+          ],
+          "questIds": [
+            2923
+          ]
+        },
+        {
+          "id": "x-nov28-day-after",
+          "chapter": "Chapter 223 · A Hat on the Peg in Kharanos",
+          "title": "A Hat on the Peg in Kharanos",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Dun Morogh · Kharanos",
+          "paragraphs": [
+            "Gnoarn passed a hand over his bare head as he spoke of the radiation. A man could tell the story of a disaster by counting its dead, or he could remember the morning he first had to buy a hat. It was the latter that sent Xuthar looking for Ozzie Togglevolt.",
+            "In Kharanos, Ozzie had something of the physician's habit of finishing one task while listening to another. By the time Xuthar had delivered Gnoarn's message, three little vessels stood in a row with their mouths covered. Ozzie and Razzle still believed the damage could be studied. Outside, the snow had thickened on the window ledge.",
+            "Xuthar left them to their work. He had delivered the message. Ozzie's next requirements would take another expedition of their own."
+          ],
+          "questIds": [
+            2927
+          ]
+        },
+        {
+          "id": "x-nov28-the-descent",
+          "chapter": "Chapter 224 · The Last Lift Down",
+          "title": "The Last Lift Down",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Dun Morogh · the gates of Gnomeregan",
+          "paragraphs": [
+            "From the gryphon's back, Dun Morogh had looked white and quiet enough to be a blank page. On the road west it acquired bootprints, lampglow and the smell of somebody burning a slightly damp log. At the gates Carro Steelcave was waiting with Broken Tooth. The great cat had a ridge of snow down the length of his spine. One shake deposited most of it on Carro.",
+            "The lift had a brass rail worn bright at two heights. Gnomes had held the lower one. Xuthar was still considering the upper when Carro wrapped a gloved hand around it. For generations dwarves must have come down here to visit, carrying presents, tools and news from the surface. The priest put his hand beside his friend's.",
+            "A chain took up the strain. The last square of snow vanished overhead. In the rail beneath their palms they felt the whole city start to hum."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_211154.jpg",
+          "caption": "21:11:54 · Beside Xuthar and Carro, Broken Tooth stands on the iron lift inside a bright brass rail."
+        },
+        {
+          "id": "x-nov28-techbots-brain",
+          "chapter": "Chapter 225 · The Way Home, Stored in Copper",
+          "title": "The Way Home, Stored in Copper",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · outer workshops",
+          "paragraphs": [
+            "In its working days Techbot could have told a stranger how to reach any workshop in the city. Now its movements came in jerks, each furious little correction carrying it further from where it ought to be. Broken Tooth put his ears back at the noise.",
+            "When they could reach the housing, Carro steadied it and Xuthar eased out the memory core. There was surprising warmth in the palm of his glove. Somewhere in this piece of metal were all the directions a busy city had once needed. Somewhere might be the turn for that stool at Overspark's bench.",
+            "They wrapped the intact core in a fold of cloth. For the rest of the descent, every time Xuthar felt lost, he was deeply conscious of the small, silent expert travelling in his pocket."
+          ],
+          "questIds": [
+            2922
+          ]
+        },
+        {
+          "id": "x-nov28-grubbis",
+          "chapter": "Chapter 226 · When Emi Called the Count",
+          "title": "When Emi Called the Count",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the blasting tunnels",
+          "paragraphs": [
+            "Emi Shortfuse put them where she wanted them with the brisk authority of a woman who knew precisely which way a ceiling would fall. Carro waited at the mouth of the passage. Broken Tooth crouched beside him. From the second tunnel came a scraping so deep that Xuthar could feel it behind his eyes.",
+            "The troggs poured out ahead of Grubbis. His basilisk Chomper came through low, underneath the priest's first sweep of shadow. Carro pivoted and the cat met it from the side. Dust struck the floor like hard rain. Xuthar caught sight of his friend's gauntlet between two heaving shoulders and cast his shield at that patch of worn leather. In the next instant Carro was on his feet.",
+            "When Grubbis and Chomper lay still, Emi bent to listen at the rubble. Everybody else listened to her listening. Then she straightened up, brushed the dust from her lashes, and gave them back the use of their voices."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_212058.jpg",
+          "caption": "21:20:58 · The names of Grubbis and Chomper hang over their fallen forms among the troggs. Broken Tooth stands to the right."
+        },
+        {
+          "id": "x-nov28-three-silver",
+          "chapter": "Chapter 227 · Three Silver in the Clean Room",
+          "title": "Three Silver in the Clean Room",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the Sparklematic",
+          "paragraphs": [
+            "A table, a handful of stools and a machine offering to clean things. Of all the rooms in Gnomeregan, this was the one that troubled Xuthar most. He could picture a mechanic coming in at the change of shift and setting down a lunch tin without looking. The little conveniences of the place had survived their owners.",
+            "Carro turned a grime-encrusted object over in his hand. The Sparklematic wanted payment. “Three silver,” he said, looking at the surroundings, “and the end of the world hasn't persuaded it to lower the price.”",
+            "Xuthar fed in the coins. He felt a faint catch under the last one where the rim had worn thin from use. Inside, brushes started up. For a handful of seconds they stood in a working city again, listening to a small ordinary job being done properly."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_212346.jpg",
+          "caption": "21:23:46 · In the furnished room, Xuthar faces a cylindrical machine beside a round table and stools.",
+          "questIds": [
+            2951,
+            4601,
+            4602
+          ]
+        },
+        {
+          "id": "x-nov28-bow-on-the-box",
+          "chapter": "Chapter 228 · Whoever Taught It to Tie a Bow",
+          "title": "Whoever Taught It to Tie a Bow",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the Sparklematic’s return tray",
+          "paragraphs": [
+            "The bell made Broken Tooth look under the table. A hatch opened. In the tray sat a parcel with a bow on top, loops of exactly equal size. Xuthar had expected a lump of clean metal. The bow undid him.",
+            "Somebody had once sat down to design that extra movement. Long after the part could be cleaned, dried and presented, a gnome had spent another afternoon making a machine tie ribbon. In the shafts outside the room the air was sour enough to taste. The little bow looked outrageously cheerful in Carro's gauntlet.",
+            "Xuthar asked to keep the ribbon. He tied it around his ledger for want of a better place. One loop came out twice the size of the other. Carro inspected his work. “Well,” the dwarf said, “there's a job here you'll never take from a machine.”"
+          ],
+          "questIds": [
+            2952,
+            4605,
+            4606
+          ]
+        },
+        {
+          "id": "x-nov28-essential-artificials",
+          "chapter": "Chapter 229 · Twelve Small Reasons to Rebuild",
+          "title": "Twelve Small Reasons to Rebuild",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · abandoned supply cases",
+          "paragraphs": [
+            "Klockmort Spannerspan had drawn the essential artificial on a scrap of paper. It looked so exceedingly ordinary that Xuthar folded the drawing twice and hoped he would recognise one when he saw it. The first waited in a case at knee height, in a part of the city where a child might once have run errands.",
+            "They worked through the cases with a cloth laid on the floor. Carro passed each component over. Xuthar checked it against the drawing and wrapped it clear of its neighbour. The parts fitted an extraordinary variety of tools. Twelve of them, Klockmort had reckoned, were worth going into Gnomeregan for.",
+            "By the twelfth, Xuthar could have sorted them in the dark. Someone in Ironforge would open a bundle and have the beginnings of a workshop. He packed it high, above the water line on his coat."
+          ],
+          "questIds": [
+            2924
+          ]
+        },
+        {
+          "id": "x-nov28-green-water",
+          "chapter": "Chapter 230 · What the Hall Was Made to Hold",
+          "title": "What the Hall Was Made to Hold",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · Hall of Gears",
+          "paragraphs": [
+            "On the lower floor a green light moved independently of the lamps. It swelled around the teeth of a broken gear, gathered itself and rose. Viscous Fallout left a print on the stone wherever a piece of it fell. Xuthar looked once at the print and kept his boots well clear.",
+            "Carro took the creature's attention before it could fill the narrow approach. There was no face to read, no shoulder to warn where the next blow would come. The priest learned to watch the reflection instead. When the green on the wall broadened, he called to Carro. The dwarf moved. Broken Tooth came out of the vapour and took up his place again.",
+            "Afterwards the sickly colour hung about the pipes. What Mekkatorque had released to save his people was still finding shapes down here. The three travellers went on with great care where they put their feet."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_212929.jpg",
+          "caption": "21:29:29 · Viscous Fallout’s name has turned grey. On the far side of the broken machinery, green vapour hangs over the companions."
+        },
+        {
+          "id": "x-nov28-kernobee",
+          "chapter": "Chapter 231 · Walking at Kernobee’s Pace",
+          "title": "Walking at Kernobee’s Pace",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the Dormitory",
+          "paragraphs": [
+            "The first thing Kernobee did was try to stand too quickly. Xuthar put a hand under his elbow and felt the whole of the gnome's weight come down on two fingers. In the doorway Carro turned his back on them. He was watching the approaches, and perhaps allowing a frightened stranger a little privacy.",
+            "The way to the entrance looked entirely different at Kernobee's pace. A lip of metal the dwarf could step over became an obstacle. At each turn Xuthar picked out one fixed thing ahead, a rivet, a stripe of paint, the edge of a lamp. “Just that far,” he said. Then they did it again.",
+            "Near the exit the alarms made lingering a bad idea. Carro brought them through. Much later the account reached Scooty in Booty Bay. Any clerk might have written “escort” in a ledger. Xuthar would remember how the pressure on his two fingers gradually grew lighter."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_213431.jpg",
+          "caption": "21:34:31 · Kernobee is upright by the wall. His speech bubble asks to be taken out as the party gathers near him.",
+          "questIds": [
+            2904
+          ]
+        },
+        {
+          "id": "x-nov28-electrocutioner",
+          "chapter": "Chapter 232 · The Narrow Way to Six Thousand",
+          "title": "The Narrow Way to Six Thousand",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the Launch Bay",
+          "paragraphs": [
+            "A short bridge joined the Launch Bay to a platform hanging in a space big enough to swallow a cathedral. Electrocutioner 6000 stood waiting at the far end. Between them there was room for one very bad decision at a time.",
+            "A blue discharge crawled down the guardrail. Carro motioned the priest to keep his distance. It was an unpleasant thing to do at first. On all their harder roads Xuthar had kept a friend within reach of his hand. Here each yard of empty space made it harder for a bolt to jump from one body to the next.",
+            "At the height of the fight the light went white. He could see Carro only when he closed his eyes, a dark image burnt against his lids. He sent his next spell to where he had last seen him. Through the fading crackle came a familiar whistle for Broken Tooth. It was the finest thing Xuthar heard in the Launch Bay."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_214605.jpg",
+          "caption": "21:46:05 · A narrow metal bridge leads to Electrocutioner 6000, whose red nameplate hangs over the raised platform."
+        },
+        {
+          "id": "x-nov28-data-rescue",
+          "chapter": "Chapter 233 · A City the Size of a Card",
+          "title": "A City the Size of a Card",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · four punch terminals",
+          "paragraphs": [
+            "At the first punch terminal a white card went in and a yellow one came out. The machine took so little time about it that Xuthar felt faintly cheated. Somewhere inside was the beginning of the data Master Mechanic Castpipe had asked them to save.",
+            "The second terminal, down towards the Dormitory, gave them blue. High in the Launch Bay the third gave them red. Xuthar guarded that flimsy thing more jealously than the coins in his purse. Deep in the Engineering Labs the fourth machine made its last row of holes and slid a prismatic card into his waiting hand.",
+            "Held to the light, the holes looked like stars. He thought of Viktori, peering through his bronze tube in Darkshire. Two gnomish ideas a continent's road apart, both depending on somebody willing to look closely enough at a little light passing through."
+          ],
+          "questIds": [
+            2930
+          ]
+        },
+        {
+          "id": "x-nov28-shonis-drills",
+          "chapter": "Chapter 234 · A Bag That Rattled in Twenty-Four Places",
+          "title": "A Bag That Rattled in Twenty-Four Places",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the machine shops",
+          "paragraphs": [
+            "Shoni the Shilent had explained her excavationators by taking a deep breath and drawing a series of increasingly improbable circles in the air. The machines would be splendid. The difficulty lay in getting enough of their insides into the same place.",
+            "Now Carro lifted a panel while Xuthar reached into the tangle underneath. Robo-mechanical guts came out reluctantly. Some parts were small and wonderfully finished on sides that no owner would ever see. The priest turned one of them over. A maker had filed off a sharp corner simply to spare the fingers of the next person to repair it.",
+            "Twenty-four sets made an abominable racket in his pack. Halfway along a passage Carro glanced over his shoulder. “If anything asks,” he whispered, “we're a marching band.” Xuthar tucked cloth between two pieces and managed to reduce the ensemble to a trio."
+          ],
+          "questIds": [
+            2928
+          ]
+        },
+        {
+          "id": "x-nov28-crowd-pummeler",
+          "chapter": "Chapter 235 · Nine-Sixty’s Last Stroke",
+          "title": "Nine-Sixty’s Last Stroke",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · Engineering Labs",
+          "paragraphs": [
+            "Crowd Pummeler 9-60 came at them with the even, patient stroke of a machine built to do one job for ever. It was the drop beyond the platform that frightened Xuthar. One good shove would do what the hammer could not.",
+            "Carro chose a line with iron at his back. The first impact rang down the wall and came out under the priest's feet. Broken Tooth slipped past a descending arm. Xuthar had one hand braced against the casing of a cold lamp and felt the vibration change half a beat before the next stroke. He called the change. This time Carro was ready for it.",
+            "They found themselves looking down at a tangle of yellow metal under the pipes. One joint clicked twice after all the others had stopped. In the sudden quiet, the priest could hear Carro rubbing feeling back into the fingers of his shooting hand."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_215408.jpg",
+          "caption": "21:54:08 · Crowd Pummeler 9-60 lies motionless beneath the overhead pipes with its grey name visible beyond Xuthar."
+        },
+        {
+          "id": "x-nov28-grand-betrayal",
+          "chapter": "Chapter 236 · The Last Bell of Gnomeregan",
+          "title": "The Last Bell of Gnomeregan",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · Tinkers’ Court",
+          "paragraphs": [
+            "The faces around Tinkers' Court were cast with their mouths open. Xuthar had taken them for the sort of grand civic ornament a council regretted a generation later. Then a mouth lit up and something on little feet dropped out of it.",
+            "Carro fired. The blast rolled over the floor. Across the court Mekgineer Thermaplugg swung his machine round with him, while Xuthar ran for the button beside the lit dispenser. It took the heel of his hand to drive it home. He turned. Carro was already pointing to the next face. For a while their entire friendship consisted of gestures small enough to miss and the absolute assurance that the other man would see them.",
+            "The great rig folded on the central dais. A plate struck the grating, spun, and settled. The priest stood beside Thermaplugg. Farther back he saw Carro bend to Broken Tooth and run his hand down the cat's flank. Of all the things Xuthar might have said to High Tinker Mekkatorque, the one he wanted to say first was that his friend was alive.",
+            "Above them the iron mouths hung open. For the first time since they had entered, every one of them was quiet."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_220605.jpg",
+          "caption": "22:06:05 · Xuthar stands beside the fallen Thermaplugg. Carro Steelcave and Broken Tooth remain at the right beneath the great metal faces.",
+          "questIds": [
+            2929
+          ]
+        },
+        {
+          "id": "x-nov28-two-beside-the-flier",
+          "chapter": "Chapter 237 · Two Travellers and an Unlikely Aircraft",
+          "title": "Two Travellers and an Unlikely Aircraft",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Gnomeregan · the return road",
+          "paragraphs": [
+            "They stood by the little aircraft because it was the first ridiculous thing either of them had seen since the fight. It had metal teeth painted on its nose. Carro studied the wings with the grave expression he usually reserved for a boot offered at an unreasonable price.",
+            "“Would you get into that?” he asked. Xuthar considered his answer. “How many stairs are there to the surface?” For the better part of a minute neither man was fit to speak. Broken Tooth settled at their feet, evidently resigned to the limited dignity of his companions.",
+            "On the open road much later, the sky stretched from one edge of their sight to the other. They paused by a fire with other travellers. Xuthar passed the warmth to his fingers one at a time. Level twenty-seven would find its way into the ledgers. This was the measure he kept for himself. His friend's laugh still sounded exactly as it had before the lift went down."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112826_222504.jpg",
+          "caption": "22:25:04 · Xuthar and Carro stand side by side beside a toothed, propeller-driven aircraft, with Broken Tooth at the edge of the frame."
+        },
+        {
+          "id": "x-nov28-darkshire-bed",
+          "chapter": "Chapter 238 · A Room at the Scarlet Raven",
+          "title": "A Room at the Scarlet Raven",
+          "kind": "fiction",
+          "sessionDate": "2026-11-28",
+          "place": "Darkshire · the Scarlet Raven Tavern",
+          "paragraphs": [
+            "At the Scarlet Raven Tavern the keeper put the room key on the counter while Xuthar was still fishing for his purse. He looked that tired. A bowl of stew arrived with a piece of bread thick enough to stand in it. The priest meant to eat slowly. Three spoonfuls later he was scraping the bottom.",
+            "Upstairs he set his staff within reach and his boots outside the door. Something metallic struck the floor as he took off his coat. It was only a loose button from his own cuff. He left it for morning. From the window he could see one of the Watch pass beneath a lantern, warm her hands for an instant, and turn towards the next pool of light.",
+            "He opened his ledger to the page with the lopsided ribbon. Under the names of the dead and the people who had entrusted him with their work he left a little space. There he wrote Carro Steelcave, and beside it, came home. By the time the ink dried, Xuthar Morvayne was asleep in Darkshire."
+          ]
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -4594,7 +5092,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-nov28-where-rain-keeps-watch"
+      "latestChapterId": "x-nov28-darkshire-bed"
     },
     {
       "id": "thorgar",
@@ -4749,5 +5247,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "28 November 2026 · Duskwood · Chapters 200–207 · Level 26 (player confirmed)"
+  "lastEditorialUpdate": "28 November 2026 · Gnomeregan and the homeward road · Chapters 208–238 · Level 27"
 }

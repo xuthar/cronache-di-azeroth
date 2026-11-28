@@ -1,74 +1,18 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-11-22",
-  "location": "Duskwood · Raven Hill (last photographed at 12:06:01)",
-  "source": "Verified Blizzard Forever EU public profile; player level-25 report; 17 original screenshots from 21–22 November",
-  "scope": "Nine newly verified completions since the published 21 November arrival snapshot. The interval spans late 21 November and 22 November; individual hand-in dates, times and objective counters are not returned. The photos document five late-evening frames on 21 November and twelve morning frames on 22 November. Level 25 is confirmed by player and official profile.",
+  "recordedAt": "2026-11-28",
+  "location": "Darkshire · Scarlet Raven Tavern, Duskwood",
+  "source": "Official Blizzard Forever EU profile, player report and 30 original expedition photographs",
+  "scope": "28 new completed IDs between the 03:43 and 23:51 Europe/Rome snapshots. Times are observations of the profile.",
   "readyForTurnIn": [],
   "active": [
     {
-      "id": 96137,
-      "name": "Ira's Dagger",
-      "status": "active",
-      "objective": "Defeat ten Young Black Ravagers and seven Black Ravagers, then speak to Sirra Von’Indi.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=96137/iras-dagger",
-      "objectiveProgress": null
-    },
-    {
-      "id": 174,
-      "name": "Look to the Stars",
-      "status": "active",
-      "objective": "Bring Viktori one Bronze Tube for his stargazing device.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=174/look-to-the-stars",
-      "objectiveProgress": null
-    },
-    {
-      "id": 101,
-      "name": "The Totem of Infliction",
-      "status": "active",
-      "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=101/the-totem-of-infliction",
-      "objectiveProgress": null
-    },
-    {
-      "id": 149,
-      "name": "Ghost Hair Thread",
-      "status": "active",
-      "objective": "Take the Spectral Comb to Blind Mary south of Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=149/ghost-hair-thread",
-      "objectiveProgress": null
-    },
-    {
-      "id": 173,
-      "name": "Worgen in the Woods",
-      "status": "active",
-      "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=173/worgen-in-the-woods",
-      "objectiveProgress": null
-    },
-    {
-      "id": 3765,
-      "name": "The Corruption Abroad",
+      "id": 133,
+      "name": "Ghoulish Effigy",
       "status": "active",
       "objective": null,
-      "sourceUrl": null,
-      "objectiveProgress": null
-    },
-    {
-      "id": 95772,
-      "name": "Songblade Search",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": null,
-      "objectiveProgress": null
-    },
-    {
-      "id": 56,
-      "name": "The Night Watch",
-      "status": "active",
-      "objective": "Defeat 8 Skeletal Warriors and 6 Skeletal Mages at Tranquil Gardens, south of Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=56/the-night-watch",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=133",
       "objectiveProgress": null
     },
     {
@@ -76,63 +20,119 @@
       "name": "Crime and Punishment",
       "status": "active",
       "objective": "Obtain the Hand of Dextren Ward in the Stormwind Stockade for Millstipe.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=377/crime-and-punishment",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=377",
       "objectiveProgress": null
     },
     {
-      "id": 2928,
-      "name": "Gyrodrillmatic Excavationators",
+      "id": 173,
+      "name": "Worgen in the Woods",
+      "status": "active",
+      "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=173",
+      "objectiveProgress": null
+    },
+    {
+      "id": 230,
+      "name": "Sven's Camp",
       "status": "active",
       "objective": null,
-      "sourceUrl": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=230",
       "objectiveProgress": null
     },
     {
-      "id": 95,
-      "name": "Sven's Revenge",
-      "status": "active",
-      "objective": "Search behind the old stump at Sven’s former farm for the buried object.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=95/svens-revenge",
-      "objectiveProgress": null
-    },
-    {
-      "id": 2923,
-      "name": "Tinkmaster Overspark",
+      "id": 57,
+      "name": "The Night Watch",
       "status": "active",
       "objective": null,
-      "sourceUrl": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=57",
       "objectiveProgress": null
     },
     {
-      "id": 240,
-      "name": "Return to Jitters",
-      "status": "active",
-      "objective": "Take the prepared Dusky Crab Cakes back to Jitters in Raven Hill.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=240/return-to-jitters",
-      "objectiveProgress": null
-    },
-    {
-      "id": 97894,
-      "name": "Business in Auberdine",
+      "id": 971,
+      "name": "Knowledge in the Deeps",
       "status": "active",
       "objective": null,
-      "sourceUrl": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=971",
+      "objectiveProgress": null
+    },
+    {
+      "id": 69,
+      "name": "The Legend of Stalvan",
+      "status": "active",
+      "objective": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=69",
+      "objectiveProgress": null
+    },
+    {
+      "id": 92489,
+      "name": "Power Overwhelming",
+      "status": "active",
+      "objective": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=92489",
+      "objectiveProgress": null
+    },
+    {
+      "id": 245,
+      "name": "Eight-Legged Menaces",
+      "status": "active",
+      "objective": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=245",
+      "objectiveProgress": null
+    },
+    {
+      "id": 2926,
+      "name": "Gnogaine",
+      "status": "active",
+      "objective": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2926",
+      "objectiveProgress": null
+    },
+    {
+      "id": 3765,
+      "name": "The Corruption Abroad",
+      "status": "active",
+      "objective": "Answer Argos Nightwhisper’s request to contact Gershala Nightwhisper in Auberdine.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=3765",
       "objectiveProgress": null
     },
     {
       "id": 1078,
       "name": "Retrieval for Mauren",
       "status": "active",
-      "objective": null,
-      "sourceUrl": null,
+      "objective": "Collect eight Crystalized Scales for Collin Mauren in Stormwind.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1078",
       "objectiveProgress": null
     },
     {
-      "id": 67,
-      "name": "The Legend of Stalvan",
+      "id": 177,
+      "name": "Look to the Stars",
       "status": "active",
-      "objective": "Investigate the Moonbrook Schoolhouse for information about Stalvan.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=67/the-legend-of-stalvan",
+      "objective": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=177",
+      "objectiveProgress": null
+    },
+    {
+      "id": 97894,
+      "name": "Business in Auberdine",
+      "status": "active",
+      "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=97894",
+      "objectiveProgress": null
+    },
+    {
+      "id": 101,
+      "name": "The Totem of Infliction",
+      "status": "active",
+      "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=101",
+      "objectiveProgress": null
+    },
+    {
+      "id": 94241,
+      "name": "Craftsman's Writ: Dark Leather Tunic",
+      "status": "active",
+      "objective": null,
+      "sourceUrl": "https://www.wowhead.com/forever/quest=94241",
       "objectiveProgress": null
     }
   ],
@@ -243,7 +243,7 @@
       "note": "Its subsequent hand-in is not independently confirmed."
     }
   ],
-  "snapshotId": "duskwood-20261122-level25",
+  "snapshotId": "gnomeregan-20261128-level27",
   "previousSnapshot": {
     "snapshotId": "elwynn-20261105-camping-101",
     "location": "Elwynn Forest · 43.1, 65.0 (coordinates visible in screenshot)",
@@ -301,9 +301,9 @@
       }
     ]
   },
-  "characterLevel": 25,
-  "characterLevelSource": "BlizzardOfficialAPI and explicit player report",
-  "characterLevelRecordedAt": "2026-11-22",
+  "characterLevel": 27,
+  "characterLevelSource": "Player report and BlizzardOfficialAPI",
+  "characterLevelRecordedAt": "2026-11-28",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -395,9 +395,11 @@
       "date": "2026-11-17",
       "confirmationType": "completed-by-user-convention",
       "countedAsDelivered": true,
-      "officialApiVerified": false,
+      "officialApiVerified": true,
       "evidence": "Quest Complete! · supplied 17 November tracker",
-      "bookChapterId": "x-nov17-ledger-living"
+      "bookChapterId": "x-nov28-tinkmasters-bench",
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null
     },
     {
       "id": 92,
@@ -651,6 +653,339 @@
       "observedIntervalStart": 1795297431,
       "dateOfHandIn": null,
       "evidence": "Official completedQuestIds newly present since the 21 November arrival snapshot; exact hand-in time is unavailable."
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 56,
+      "name": "The Night Watch",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T17:13:28+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-bones-at-the-gate"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 67,
+      "name": "The Legend of Stalvan",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-empty-school"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 68,
+      "name": "The Legend of Stalvan",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-unsent-letter"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 95,
+      "name": "Sven's Revenge",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T17:13:28+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-svens-stump"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 149,
+      "name": "Ghost Hair Thread",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 154,
+      "name": "Return the Comb",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 156,
+      "name": "Gather Rot Blossoms",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T17:13:28+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-rot-blossoms"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 157,
+      "name": "Deliver the Thread",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 158,
+      "name": "Zombie Juice",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 159,
+      "name": "Juice Delivery",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T17:13:28+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-bottle-for-the-hermit"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 174,
+      "name": "Look to the Stars",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-bronze-tube"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 175,
+      "name": "Look to the Stars",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-looking-glass"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 240,
+      "name": "Return to Jitters",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 337,
+      "name": "An Old History Book",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-old-history"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 538,
+      "name": "Southshore",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-southshore"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2904,
+      "name": "A Fine Mess",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-kernobee"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2922,
+      "name": "Save Techbot's Brain!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-techbots-brain"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2924,
+      "name": "Essential Artificials",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-essential-artificials"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2927,
+      "name": "The Day After",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-day-after"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2928,
+      "name": "Gyrodrillmatic Excavationators",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-shonis-drills"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2929,
+      "name": "The Grand Betrayal",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-grand-betrayal"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2930,
+      "name": "Data Rescue",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-data-rescue"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2951,
+      "name": "The Sparklematic 5200!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-three-silver"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 2952,
+      "name": "The Sparklematic 5200!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-bow-on-the-box"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 4601,
+      "name": "The Sparklematic 5200!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-three-silver"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 4602,
+      "name": "The Sparklematic 5200!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-three-silver"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 4605,
+      "name": "The Sparklematic 5200!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-bow-on-the-box"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 4606,
+      "name": "The Sparklematic 5200!",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-bow-on-the-box"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 79091,
+      "name": "Archmage Antonidas: The Unabridged Autobiography",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-antonidas"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 95772,
+      "name": "Songblade Search",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 95795,
+      "name": "Fallen in the Fen",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-dorins-brother"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 95810,
+      "name": "Lost Relic Carry",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T03:43:49+01:00",
+      "dateOfHandIn": null
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 96137,
+      "name": "Ira's Dagger",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T17:13:28+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-iras-knife"
+    },
+    {
+      "confirmationType": "BlizzardOfficialAPI",
+      "id": 98824,
+      "name": "Prehistoric Prism",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-28T23:51:41+01:00",
+      "dateOfHandIn": null,
+      "bookChapterId": "x-nov28-prehistoric-prism"
     }
   ],
   "travelMilestones": [
@@ -1119,7 +1454,7 @@
       "publishedOnSite": false
     }
   ],
-  "latestReportAt": "2026-11-22",
+  "latestReportAt": "2026-11-28",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -1351,15 +1686,12 @@
     }
   ],
   "rest": {
-    "place": "Lion's Pride Inn, Goldshire",
-    "date": "2026-11-05",
-    "approxTime": "21:34",
-    "lyingInBedConfirmed": true,
-    "outsideWeather": "rain",
-    "overnightIntention": "player reported stopping for the night",
-    "restedXpUnverified": true,
-    "asleep": false,
-    "status": "Adventuring with Carro · latest 17 November report"
+    "date": "2026-11-28",
+    "place": "Darkshire · Scarlet Raven Tavern, Duskwood",
+    "asleep": true,
+    "source": "Player report",
+    "approxTime": null,
+    "restedXpUnverified": true
   },
   "sessions": [
     {
@@ -1432,12 +1764,12 @@
       "apiMilestone": "At level 10, public Armory eligibility; successful API fetch still unverified. Workflow OFF pending credentials and verification."
     }
   ],
-  "currentSessionId": "duskwood-20261122-roads",
-  "currentSessionStatus": "progress-reported",
-  "currentChronicleDate": "2026-11-22",
+  "currentSessionId": "gnomeregan-20261128",
+  "currentSessionStatus": "resting",
+  "currentChronicleDate": "2026-11-28",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "day02-20261106-enticing-offer-153654",
-  "lastConfirmedLocation": "Duskwood · Raven Hill (photographed 22 November, 12:06:01)",
+  "lastConfirmedLocation": "Scarlet Raven Tavern, Darkshire · player report",
   "currentQuestTrackerLocation": "Zone not shown in tracker; Stockade expedition confirmed by player",
   "previousQuestSnapshot": {
     "snapshotId": "day02-20261106-enticing-offer-153654",
@@ -2148,8 +2480,8 @@
       "snapshotId": "duskwood-20261121-official-arrival"
     }
   ],
-  "previousConfirmedLevel": 23,
-  "characterLevelConfirmation": "player-confirmed-official-snapshot-not-updated",
+  "previousConfirmedLevel": 26,
+  "characterLevelConfirmation": "player-and-official-api-confirmed",
   "levelMilestonesReported": [
     {
       "level": 9,
@@ -2235,6 +2567,18 @@
       "level": 24,
       "date": "2026-11-18",
       "source": "Explicit player report"
+    },
+    {
+      "level": 26,
+      "date": "2026-11-28",
+      "source": "Player report and official profile",
+      "levelUpTime": null
+    },
+    {
+      "level": 27,
+      "date": "2026-11-28",
+      "source": "Player report and official profile",
+      "levelUpTime": null
     }
   ],
   "officialArmoryCheck": {
@@ -3701,11 +4045,11 @@
   "latestPhotographedZone": "Duskwood · Raven Hill",
   "latestPhotographedAt": "2026-11-22 12:06:01",
   "currentJourney": {
-    "date": "2026-11-22",
+    "date": "2026-11-28",
     "zone": "Duskwood",
-    "location": "Raven Hill · last supplied photograph",
-    "activity": "Level 25 · The Roads Beyond Darkshire",
-    "bookAnchor": "x-nov22-raven-hill-gates"
+    "location": "Darkshire · Scarlet Raven Tavern, Duskwood",
+    "activity": "Sleeping after Gnomeregan with Carro Steelcave",
+    "bookAnchor": "x-nov28-darkshire-bed"
   },
   "currentEquipmentReports": [
     {
@@ -6625,9 +6969,9 @@
   "latestQuestTrackerSnapshotId": "2026-11-18-stockade-finale-questie",
   "latestQuestTrackerLocation": "Stormwind · The Stockade",
   "lastLevelMilestone": {
-    "level": 24,
-    "date": "2026-11-18",
-    "source": "Explicit player report"
+    "level": 27,
+    "date": "2026-11-28",
+    "source": "Player and BlizzardOfficialAPI"
   },
   "plannedItinerary": [
     {
@@ -7837,94 +8181,138 @@
     }
   },
   "previousRootSnapshot": {
-    "recordedAt": "2026-11-17",
-    "location": "Elwynn Forest · Guard Thomas vicinity (map coordinates 73.9, 72.2, from level-10 screenshot).",
-    "source": "WoWScrnShot_110626_205922.jpg · complete level-10 screenshot showing Elwynn Forest, Guard Thomas, quest completion and the visible active objective list. Earlier tracker: image(20261106-184152).png. Other new screenshots: WoWScrnShot_110626_203303.jpg (Jasperlode ready), 182020, 182938, 183644 (Stormwind canals), 203305 (Jasperlode interior), 233045 (dark wooded stream).",
-    "scope": "Latest readable full objective list at 20:59 shows seven active missions and the level-ten milestone. Further Concerns is explicitly completed in chat beside Guard Thomas, awarding 420 XP and 50 Stormwind reputation. At 20:33, The Jasperlode Mine is ready for turn-in, but the 20:59 tracker does not independently show a turn-in. Rare Books: Arcane Explainer 1/1; Geomancy 0/1. New visible concerns include Riverpaw Gnoll Bounty and WANTED: Hogger (Elite). The absence of older tasks from this full-screen list cannot be used alone to infer completed or abandoned quests.",
+    "recordedAt": "2026-11-22",
+    "location": "Duskwood · Raven Hill (last photographed at 12:06:01)",
+    "source": "Verified Blizzard Forever EU public profile; player level-25 report; 17 original screenshots from 21–22 November",
+    "scope": "Nine newly verified completions since the published 21 November arrival snapshot. The interval spans late 21 November and 22 November; individual hand-in dates, times and objective counters are not returned. The photos document five late-evening frames on 21 November and twelve morning frames on 22 November. Level 25 is confirmed by player and official profile.",
     "active": [
       {
-        "id": "riverpaw-gnoll-bounty",
-        "name": "Riverpaw Gnoll Bounty",
-        "level": "10",
+        "id": 96137,
+        "name": "Ira's Dagger",
         "status": "active",
-        "progress": "0/8 Painted Gnoll Armband",
-        "objective": "Collect eight Painted Gnoll Armbands.",
-        "objectives": [
-          {
-            "name": "Painted Gnoll Armband",
-            "current": 0,
-            "total": 8
-          }
-        ]
+        "objective": "Defeat ten Young Black Ravagers and seven Black Ravagers, then speak to Sirra Von’Indi.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=96137/iras-dagger",
+        "objectiveProgress": null
       },
       {
-        "id": "wanted-hogger",
-        "name": "WANTED: \"Hogger\" (Elite)",
-        "level": "11+",
+        "id": 174,
+        "name": "Look to the Stars",
         "status": "active",
-        "progress": "0/1 Huge Gnoll Claw",
-        "objective": "Obtain a Huge Gnoll Claw.",
-        "objectives": [
-          {
-            "name": "Huge Gnoll Claw",
-            "current": 0,
-            "total": 1
-          }
-        ]
+        "objective": "Bring Viktori one Bronze Tube for his stargazing device.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=174/look-to-the-stars",
+        "objectiveProgress": null
       },
       {
-        "id": "stormpikes-delivery",
-        "name": "Stormpike's Delivery",
-        "level": "15",
+        "id": 101,
+        "name": "The Totem of Infliction",
         "status": "active",
-        "progress": "Deliver the package for Stormpike in Loch Modan",
-        "objective": "Deliver Stormpike's package to Mountaineer Stormpike in Loch Modan."
+        "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=101/the-totem-of-infliction",
+        "objectiveProgress": null
       },
       {
-        "id": "report-to-gryan-stoutmantle",
-        "name": "Report to Gryan Stoutmantle",
-        "level": "10",
+        "id": 149,
+        "name": "Ghost Hair Thread",
         "status": "active",
-        "progress": "Talk to Gryan Stoutmantle at Sentinel Hill in Westfall",
-        "objective": "Speak with Gryan Stoutmantle at Sentinel Hill in Westfall. The destination does not confirm travel to Westfall."
+        "objective": "Take the Spectral Comb to Blind Mary south of Darkshire.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=149/ghost-hair-thread",
+        "objectiveProgress": null
       },
       {
-        "id": "camping-101-enchanting",
-        "name": "Camping 101: Enchanting",
-        "level": "6",
+        "id": 173,
+        "name": "Worgen in the Woods",
         "status": "active",
-        "progress": "Raise Enchanting skill to 20",
-        "objective": "Raise your Enchanting skill to 20.",
-        "targetSkill": 20
+        "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=173/worgen-in-the-woods",
+        "objectiveProgress": null
       },
       {
-        "id": "camping-101-tailoring",
-        "name": "Camping 101: Tailoring",
-        "level": "6",
+        "id": 3765,
+        "name": "The Corruption Abroad",
         "status": "active",
-        "progress": "Raise Tailoring skill to 20",
-        "objective": "Raise your Tailoring skill to 20.",
-        "targetSkill": 20
+        "objective": null,
+        "sourceUrl": null,
+        "objectiveProgress": null
       },
       {
-        "id": "rare-books-elite",
-        "name": "Rare Books (Elite)",
-        "level": "7+",
+        "id": 95772,
+        "name": "Songblade Search",
         "status": "active",
-        "progress": "0/1 Geomancy for Curious Young Wizards; 1/1 Arcane Explainer: Magical Stuff in Simple Words",
-        "objective": "Collect Geomancy for Curious Young Wizards and Arcane Explainer: Magical Stuff in Simple Words.",
-        "objectives": [
-          {
-            "name": "Geomancy for Curious Young Wizards",
-            "current": 0,
-            "total": 1
-          },
-          {
-            "name": "Arcane Explainer: Magical Stuff in Simple Words",
-            "current": 1,
-            "total": 1
-          }
-        ]
+        "objective": null,
+        "sourceUrl": null,
+        "objectiveProgress": null
+      },
+      {
+        "id": 56,
+        "name": "The Night Watch",
+        "status": "active",
+        "objective": "Defeat 8 Skeletal Warriors and 6 Skeletal Mages at Tranquil Gardens, south of Darkshire.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=56/the-night-watch",
+        "objectiveProgress": null
+      },
+      {
+        "id": 377,
+        "name": "Crime and Punishment",
+        "status": "active",
+        "objective": "Obtain the Hand of Dextren Ward in the Stormwind Stockade for Millstipe.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=377/crime-and-punishment",
+        "objectiveProgress": null
+      },
+      {
+        "id": 2928,
+        "name": "Gyrodrillmatic Excavationators",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": null,
+        "objectiveProgress": null
+      },
+      {
+        "id": 95,
+        "name": "Sven's Revenge",
+        "status": "active",
+        "objective": "Search behind the old stump at Sven’s former farm for the buried object.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=95/svens-revenge",
+        "objectiveProgress": null
+      },
+      {
+        "id": 2923,
+        "name": "Tinkmaster Overspark",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": null,
+        "objectiveProgress": null
+      },
+      {
+        "id": 240,
+        "name": "Return to Jitters",
+        "status": "active",
+        "objective": "Take the prepared Dusky Crab Cakes back to Jitters in Raven Hill.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=240/return-to-jitters",
+        "objectiveProgress": null
+      },
+      {
+        "id": 97894,
+        "name": "Business in Auberdine",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": null,
+        "objectiveProgress": null
+      },
+      {
+        "id": 1078,
+        "name": "Retrieval for Mauren",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": null,
+        "objectiveProgress": null
+      },
+      {
+        "id": 67,
+        "name": "The Legend of Stalvan",
+        "status": "active",
+        "objective": "Investigate the Moonbrook Schoolhouse for information about Stalvan.",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=67/the-legend-of-stalvan",
+        "objectiveProgress": null
       }
     ]
   },
@@ -8348,78 +8736,78 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1795356698,
-    "level": 25,
-    "completedCount": 257,
+    "checkedAt": 1795906301,
+    "level": 27,
+    "completedCount": 292,
     "activeCount": 16,
     "active": [
       {
-        "id": 96137,
-        "name": "Ira's Dagger"
-      },
-      {
-        "id": 174,
-        "name": "Look to the Stars"
-      },
-      {
-        "id": 101,
-        "name": "The Totem of Infliction"
-      },
-      {
-        "id": 149,
-        "name": "Ghost Hair Thread"
-      },
-      {
-        "id": 173,
-        "name": "Worgen in the Woods"
-      },
-      {
-        "id": 3765,
-        "name": "The Corruption Abroad"
-      },
-      {
-        "id": 95772,
-        "name": "Songblade Search"
-      },
-      {
-        "id": 56,
-        "name": "The Night Watch"
+        "id": 133,
+        "name": "Ghoulish Effigy"
       },
       {
         "id": 377,
         "name": "Crime and Punishment"
       },
       {
-        "id": 2928,
-        "name": "Gyrodrillmatic Excavationators"
+        "id": 173,
+        "name": "Worgen in the Woods"
       },
       {
-        "id": 95,
-        "name": "Sven's Revenge"
+        "id": 230,
+        "name": "Sven's Camp"
       },
       {
-        "id": 2923,
-        "name": "Tinkmaster Overspark"
+        "id": 57,
+        "name": "The Night Watch"
       },
       {
-        "id": 240,
-        "name": "Return to Jitters"
+        "id": 971,
+        "name": "Knowledge in the Deeps"
       },
       {
-        "id": 97894,
-        "name": "Business in Auberdine"
+        "id": 69,
+        "name": "The Legend of Stalvan"
+      },
+      {
+        "id": 92489,
+        "name": "Power Overwhelming"
+      },
+      {
+        "id": 245,
+        "name": "Eight-Legged Menaces"
+      },
+      {
+        "id": 2926,
+        "name": "Gnogaine"
+      },
+      {
+        "id": 3765,
+        "name": "The Corruption Abroad"
       },
       {
         "id": 1078,
         "name": "Retrieval for Mauren"
       },
       {
-        "id": 67,
-        "name": "The Legend of Stalvan"
+        "id": 177,
+        "name": "Look to the Stars"
+      },
+      {
+        "id": 97894,
+        "name": "Business in Auberdine"
+      },
+      {
+        "id": 101,
+        "name": "The Totem of Infliction"
+      },
+      {
+        "id": 94241,
+        "name": "Craftsman's Writ: Dark Leather Tunic"
       }
     ]
   },
-  "lastEditorialUpdate": "22 November 2026 · Level 25 · 257 completed IDs · 16 active · 17 original Full HD photographs",
+  "lastEditorialUpdate": "28 November 2026 · Gnomeregan · Level 27 · 292 completed IDs and 16 active quests.",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -8887,5 +9275,58 @@
       "x-nov22-gruals-kitchen",
       "x-nov22-twenty-fifth-threshold"
     ]
+  },
+  "officialQuestAuditNov28": {
+    "baseline": {
+      "checkedAt": 1795833829,
+      "level": 25,
+      "completedCount": 264,
+      "activeCount": 17
+    },
+    "afternoon": {
+      "checkedAt": 1795882408,
+      "level": 26,
+      "completedCount": 269,
+      "activeCount": 18,
+      "newCompletedIds": [
+        56,
+        95,
+        156,
+        159,
+        96137
+      ]
+    },
+    "evening": {
+      "checkedAt": 1795906301,
+      "level": 27,
+      "completedCount": 292,
+      "activeCount": 16,
+      "newCompletedIds": [
+        67,
+        68,
+        174,
+        175,
+        337,
+        538,
+        2904,
+        2922,
+        2923,
+        2924,
+        2927,
+        2928,
+        2929,
+        2930,
+        2951,
+        2952,
+        4601,
+        4602,
+        4605,
+        4606,
+        79091,
+        95795,
+        98824
+      ]
+    },
+    "earlierLedgerSnapshotAt": 1795356698
   }
 }

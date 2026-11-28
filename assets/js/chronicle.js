@@ -123,7 +123,15 @@
   function renderTimeline(data) {
     if (!timeline) return;
     timeline.replaceChildren();
-    const journal=(window.CHRONICLE_JOURNAL_DAYS||[]).flatMap(day=>{const entry={characterId:'xuthar',type:'note',date:day.date,title:day.title,zone:day.place,summary:day.summary,editorial:true,reportUrl:day.reportUrl};return day.reportUrl?[entry,...day.stops.map(stop=>({...entry,title:stop.title+' · '+stop.time,summary:stop.description,reportUrl:day.reportUrl}))]:[entry];});
+    const journal = (window.CHRONICLE_JOURNAL_DAYS || []).flatMap(day => {
+      const entry = {characterId:'xuthar', type:'note', date:day.date, title:day.title,
+        zone:day.place, summary:day.summary, editorial:true, reportUrl:day.reportUrl};
+      if (!day.reportUrl) return [entry];
+      const latestFirst = [...(day.stops || [])].reverse();
+      return [entry, ...latestFirst.map(stop => ({
+        ...entry, title:stop.title + ' · ' + stop.time, summary:stop.description
+      }))];
+    });
     const events=[...data.events,...journal].filter(e=>e&&cast.some(c=>c.id===e.characterId)&&['quest','level','exploration','note'].includes(e.type))
       .sort((a,b)=>(b.date?Date.parse(b.date):safeNumber(b.at)*1000)-(a.date?Date.parse(a.date):safeNumber(a.at)*1000)).slice(0,24);
     if(!events.length) {

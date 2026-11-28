@@ -232,10 +232,19 @@
     current=target;
     render(direction,i);
   }
+  function linkedLeafIndex(){
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return -1; }
+    return leaves.findIndex(leaf => leaf.id === id);
+  }
+  window.addEventListener('hashchange', () => {
+    const index = linkedLeafIndex();
+    if (index < 0) return;
+    goto(index);
+    document.querySelector('.book-reader-section')?.scrollIntoView({block:'start'});
+  });
   function currentFromHash(){
-    let id='';
-    try{id=decodeURIComponent(location.hash.slice(1));}catch{}
-    const idx=leaves.findIndex(x=>x.id===id);
+    const idx = linkedLeafIndex();
     if(idx>=0)return idx;
     try{
       const previousId=localStorage.getItem('azeroth-book-'+volume.id);

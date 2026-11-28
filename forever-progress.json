@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1795833829,
+  "exportedAt": 1795882408,
   "characters": [
     {
       "id": "xuthar",
@@ -12,91 +12,95 @@
       "ruleset": "Roleplay",
       "race": "Human",
       "className": "Priest",
-      "level": 25,
+      "level": 26,
       "zone": "",
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 264,
+      "questsCompleted": 269,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1795833829,
+      "checkedAt": 1795882408,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1795833829,
-          "inProgressCount": 17,
-          "completedCount": 264,
+          "snapshotAt": 1795882408,
+          "inProgressCount": 18,
+          "completedCount": 269,
           "inProgress": [
             {
-              "id": 173,
-              "name": "Worgen in the Woods"
+              "id": 174,
+              "name": "Look to the Stars"
             },
             {
-              "id": 56,
-              "name": "The Night Watch"
-            },
-            {
-              "id": 67,
-              "name": "The Legend of Stalvan"
+              "id": 133,
+              "name": "Ghoulish Effigy"
             },
             {
               "id": 377,
               "name": "Crime and Punishment"
             },
             {
-              "id": 94241,
-              "name": "Craftsman's Writ: Dark Leather Tunic"
+              "id": 98824,
+              "name": "Prehistoric Prism"
             },
             {
-              "id": 1078,
-              "name": "Retrieval for Mauren"
+              "id": 173,
+              "name": "Worgen in the Woods"
             },
             {
-              "id": 3765,
-              "name": "The Corruption Abroad"
-            },
-            {
-              "id": 156,
-              "name": "Gather Rot Blossoms"
-            },
-            {
-              "id": 174,
-              "name": "Look to the Stars"
-            },
-            {
-              "id": 96137,
-              "name": "Ira's Dagger"
-            },
-            {
-              "id": 95,
-              "name": "Sven's Revenge"
-            },
-            {
-              "id": 101,
-              "name": "The Totem of Infliction"
-            },
-            {
-              "id": 2928,
-              "name": "Gyrodrillmatic Excavationators"
-            },
-            {
-              "id": 2923,
-              "name": "Tinkmaster Overspark"
-            },
-            {
-              "id": 97894,
-              "name": "Business in Auberdine"
+              "id": 230,
+              "name": "Sven's Camp"
             },
             {
               "id": 95795,
               "name": "Fallen in the Fen"
             },
             {
-              "id": 98824,
-              "name": "Prehistoric Prism"
+              "id": 57,
+              "name": "The Night Watch"
+            },
+            {
+              "id": 337,
+              "name": "An Old History Book"
+            },
+            {
+              "id": 2923,
+              "name": "Tinkmaster Overspark"
+            },
+            {
+              "id": 245,
+              "name": "Eight-Legged Menaces"
+            },
+            {
+              "id": 67,
+              "name": "The Legend of Stalvan"
+            },
+            {
+              "id": 2928,
+              "name": "Gyrodrillmatic Excavationators"
+            },
+            {
+              "id": 3765,
+              "name": "The Corruption Abroad"
+            },
+            {
+              "id": 1078,
+              "name": "Retrieval for Mauren"
+            },
+            {
+              "id": 97894,
+              "name": "Business in Auberdine"
+            },
+            {
+              "id": 101,
+              "name": "The Totem of Infliction"
+            },
+            {
+              "id": 94241,
+              "name": "Craftsman's Writ: Dark Leather Tunic"
             }
           ],
           "completedQuestIds": [
@@ -127,6 +131,7 @@
             47,
             52,
             54,
+            56,
             59,
             60,
             61,
@@ -148,6 +153,7 @@
             92,
             93,
             94,
+            95,
             102,
             106,
             107,
@@ -187,8 +193,10 @@
             153,
             154,
             155,
+            156,
             157,
             158,
+            159,
             163,
             164,
             165,
@@ -307,6 +315,7 @@
             96059,
             96101,
             96102,
+            96137,
             96139,
             96604,
             96605,
@@ -610,6 +619,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 56,
+              "title": "The Night Watch",
+              "area": "Duskwood",
+              "briefing": "As Commander of The Night Watch it is my sworn duty to protect the citizens of Darkshire. Stormwind has retracted their commissioned guards from…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 59,
               "title": "Cloth and Leather Armor",
               "area": "Elwynn Forest",
@@ -797,6 +815,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 95,
+              "title": "Sven's Revenge",
+              "area": "Duskwood",
+              "briefing": "I used to work one of the farms to the southeast...until Dark Riders from Deadwind Pass descended upon my farm and slaughtered my family…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 102,
@@ -1150,6 +1177,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 156,
+              "title": "Gather Rot Blossoms",
+              "area": "Duskwood",
+              "briefing": "If you bring me some rot blossoms then I can brew you up a batch of zombie juice. Rot blossoms grow in strange places.…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 157,
               "title": "Deliver the Thread",
               "area": "Duskwood",
@@ -1166,6 +1202,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 159,
+              "title": "Juice Delivery",
+              "area": "Duskwood",
+              "briefing": "Here's your Zombie Juice... ...and be careful with this stuff. It's strong enough to raise the dead!",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 163,
@@ -2230,6 +2275,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 96137,
+              "title": "Ira's Dagger",
+              "area": "Duskwood",
+              "briefing": "A small dagger belonging to the self-appointed ranger, Ira, who kept the forests safe by preventing the beasts within from attacking travelers. With Ira's…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 96139,
               "title": "The Valor Family",
               "area": "Duskwood",
@@ -2743,8 +2797,14 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1795800564,
+          "newlyObservedCompletedIds": [
+            56,
+            95,
+            156,
+            159,
+            96137
+          ],
+          "comparedWithSnapshotAt": 1795833829,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -2760,7 +2820,7 @@
         "achievements": {
           "trackedCount": 21
         },
-        "profileCheckedAt": 1795833829
+        "profileCheckedAt": 1795882408
       }
     }
   ],

@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1795882408,
+  "exportedAt": 1795906301,
   "characters": [
     {
       "id": "xuthar",
@@ -12,28 +12,24 @@
       "ruleset": "Roleplay",
       "race": "Human",
       "className": "Priest",
-      "level": 26,
+      "level": 27,
       "zone": "",
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 269,
+      "questsCompleted": 292,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1795882408,
+      "checkedAt": 1795906301,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1795882408,
-          "inProgressCount": 18,
-          "completedCount": 269,
+          "snapshotAt": 1795906301,
+          "inProgressCount": 16,
+          "completedCount": 292,
           "inProgress": [
-            {
-              "id": 174,
-              "name": "Look to the Stars"
-            },
             {
               "id": 133,
               "name": "Ghoulish Effigy"
@@ -41,10 +37,6 @@
             {
               "id": 377,
               "name": "Crime and Punishment"
-            },
-            {
-              "id": 98824,
-              "name": "Prehistoric Prism"
             },
             {
               "id": 173,
@@ -55,32 +47,28 @@
               "name": "Sven's Camp"
             },
             {
-              "id": 95795,
-              "name": "Fallen in the Fen"
-            },
-            {
               "id": 57,
               "name": "The Night Watch"
             },
             {
-              "id": 337,
-              "name": "An Old History Book"
+              "id": 971,
+              "name": "Knowledge in the Deeps"
             },
             {
-              "id": 2923,
-              "name": "Tinkmaster Overspark"
+              "id": 69,
+              "name": "The Legend of Stalvan"
+            },
+            {
+              "id": 92489,
+              "name": "Power Overwhelming"
             },
             {
               "id": 245,
               "name": "Eight-Legged Menaces"
             },
             {
-              "id": 67,
-              "name": "The Legend of Stalvan"
-            },
-            {
-              "id": 2928,
-              "name": "Gyrodrillmatic Excavationators"
+              "id": 2926,
+              "name": "Gnogaine"
             },
             {
               "id": 3765,
@@ -89,6 +77,10 @@
             {
               "id": 1078,
               "name": "Retrieval for Mauren"
+            },
+            {
+              "id": 177,
+              "name": "Look to the Stars"
             },
             {
               "id": 97894,
@@ -139,6 +131,8 @@
             64,
             65,
             66,
+            67,
+            68,
             71,
             76,
             83,
@@ -204,6 +198,8 @@
             167,
             168,
             169,
+            174,
+            175,
             176,
             178,
             180,
@@ -219,6 +215,7 @@
             332,
             333,
             334,
+            337,
             343,
             344,
             345,
@@ -239,17 +236,32 @@
             396,
             399,
             434,
+            538,
             783,
             1097,
             2040,
             2158,
             2745,
             2746,
+            2904,
+            2922,
+            2923,
+            2924,
+            2927,
+            2928,
+            2929,
+            2930,
+            2951,
+            2952,
             3103,
             3741,
             3903,
             3904,
             3905,
+            4601,
+            4602,
+            4605,
+            4606,
             5261,
             5545,
             5623,
@@ -263,6 +275,7 @@
             6285,
             78142,
             79008,
+            79091,
             79092,
             79093,
             79192,
@@ -306,6 +319,7 @@
             94779,
             95065,
             95772,
+            95795,
             95810,
             95998,
             95999,
@@ -367,6 +381,7 @@
             98386,
             98387,
             98407,
+            98824,
             99127,
             99128,
             99129,
@@ -625,7 +640,7 @@
               "briefing": "As Commander of The Night Watch it is my sworn duty to protect the citizens of Darkshire. Stormwind has retracted their commissioned guards from…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 59,
@@ -689,6 +704,24 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 67,
+              "title": "The Legend of Stalvan",
+              "area": "Duskwood",
+              "briefing": "Stalvan, eh? Let me check the town registry. Stalvan. . .Stalvan. . .let's see. Ah, here we go! I have a record of a…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 68,
+              "title": "The Legend of Stalvan",
+              "area": "Duskwood",
+              "briefing": "You find a Dusty Unsent Letter in the old footlocker.",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 71,
@@ -823,7 +856,7 @@
               "briefing": "I used to work one of the farms to the southeast...until Dark Riders from Deadwind Pass descended upon my farm and slaughtered my family…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 102,
@@ -1183,7 +1216,7 @@
               "briefing": "If you bring me some rot blossoms then I can brew you up a batch of zombie juice. Rot blossoms grow in strange places.…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 157,
@@ -1210,7 +1243,7 @@
               "briefing": "Here's your Zombie Juice... ...and be careful with this stuff. It's strong enough to raise the dead!",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 163,
@@ -1274,6 +1307,24 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 174,
+              "title": "Look to the Stars",
+              "area": "Duskwood",
+              "briefing": "My Gnomish friend, Cog, has promised to help me build a device which will let me peer towards the stars. A truth exists, beyond…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 175,
+              "title": "Look to the Stars",
+              "area": "Duskwood",
+              "briefing": "According to Cog's blueprint, what I need now is a way to reflect light. I remember a woman by the name of Mary who…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 176,
@@ -1409,6 +1460,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 337,
+              "title": "An Old History Book",
+              "area": "Duskwood",
+              "briefing": "Although the cover of this book is marred by scratches and caked with mud, the words \"The History of Stormwind\" can still be read…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 343,
@@ -1591,6 +1651,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 538,
+              "title": "Southshore",
+              "area": "Stormwind City",
+              "briefing": "Xuthar. If you don't mind a long journey then I have a task for you, to again help Stormwind fill its library. The old…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 783,
               "title": "A Threat Within",
               "area": "Northshire Valley",
@@ -1645,6 +1714,96 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 2904,
+              "title": "A Fine Mess",
+              "area": "Gnomeregan",
+              "briefing": "Wha.. What happened? The last thing I remember is being captured by a group of dark iron dwarves, beaten to within an inch of…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2922,
+              "title": "Save Techbot's Brain!",
+              "area": "Gnomeregan",
+              "briefing": "When our beloved city Gnomeregan fell, a rogue spark must have jolted my poor creation, Techbot. It once aided me and my associates with…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2923,
+              "title": "Tinkmaster Overspark",
+              "area": "Gnomeregan",
+              "briefing": "Tinkmaster Overspark is very upset with the fate of his mechanical creation, Techbot. I remember Techbot as a kind and helpful tool for the…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2924,
+              "title": "Essential Artificials",
+              "area": "Gnomeregan",
+              "briefing": "A nigh-universal mechanical component--the essential artificial--was of great use to the tinkers and smiths of Gnomeregan. But during the frantic exodus from our city,…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2927,
+              "title": "The Day After",
+              "area": "Gnomeregan",
+              "briefing": "You don't think I was always bald, do you? No sir! It was the radiation leak in Gnomeregan that caused this tragic hair loss.…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2928,
+              "title": "Gyrodrillmatic Excavationators",
+              "area": "Gnomeregan",
+              "briefing": "It's terrible, Xuthar. We are not going to have enough parts to get our fleet of gyrodrillmatic excavationators to Dun Morogh. What we need…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2929,
+              "title": "The Grand Betrayal",
+              "area": "Gnomeregan",
+              "briefing": "I trusted Thermaplugg, {race}. Never did I expect that he would betray me and the entire gnomish people. And for what? Power? Wealth? All…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2930,
+              "title": "Data Rescue",
+              "area": "Gnomeregan",
+              "briefing": "When we fled Gnomeregan, we left so much data behind! Vitally important data! I need the data on a prismatic punch card, from a…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2951,
+              "title": "The Sparklematic 5200!",
+              "area": "Gnomeregan",
+              "briefing": "This contraption stands out amongst the gnomes holding out against the madness outside the room. A small plaque on the device reads \"The Sparklematic…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 2952,
+              "title": "The Sparklematic 5200!",
+              "area": "Gnomeregan",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 3103,
               "title": "Hallowed Letter",
               "area": "Priest",
@@ -1688,6 +1847,42 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 4601,
+              "title": "The Sparklematic 5200!",
+              "area": "Gnomeregan",
+              "briefing": "This contraption stands out amongst the gnomes holding out against the madness outside the room. A small plaque on the device reads \"The Sparklematic…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 4602,
+              "title": "The Sparklematic 5200!",
+              "area": "Gnomeregan",
+              "briefing": "This contraption stands out amongst the gnomes holding out against the madness outside the room. A small plaque on the device reads \"The Sparklematic…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 4605,
+              "title": "The Sparklematic 5200!",
+              "area": "Gnomeregan",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 4606,
+              "title": "The Sparklematic 5200!",
+              "area": "Gnomeregan",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 5261,
@@ -1805,6 +2000,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 79091,
+              "title": "Archmage Antonidas: The Unabridged Autobiography",
+              "area": "Special",
+              "briefing": "Have you brought something to add to our collection?",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 79092,
@@ -2194,6 +2398,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 95795,
+              "title": "Fallen in the Fen",
+              "area": "Excavation Site: Wetlands",
+              "briefing": "Travel to Lakeshire and personally inform Dorin Songblade what became of his brother within the Excavation Sites.",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 95810,
               "title": "Lost Relic Carry",
               "area": "Excavation Site: Wetlands",
@@ -2281,7 +2494,7 @@
               "briefing": "A small dagger belonging to the self-appointed ranger, Ira, who kept the forests safe by preventing the beasts within from attacking travelers. With Ira's…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 96139,
@@ -2743,6 +2956,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 98824,
+              "title": "Prehistoric Prism",
+              "area": "Excavation Site: Wetlands",
+              "briefing": "With titan-like inscriptions like that on its facets, nothing less than Ironforge's Hall of Explorers is the right place to bring it. I'd like…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 99127,
               "title": "A Net Disaster",
               "area": "Elwynn Forest",
@@ -2798,13 +3020,31 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            56,
-            95,
-            156,
-            159,
-            96137
+            67,
+            68,
+            174,
+            175,
+            337,
+            538,
+            2904,
+            2922,
+            2923,
+            2924,
+            2927,
+            2928,
+            2929,
+            2930,
+            2951,
+            2952,
+            4601,
+            4602,
+            4605,
+            4606,
+            79091,
+            95795,
+            98824
           ],
-          "comparedWithSnapshotAt": 1795833829,
+          "comparedWithSnapshotAt": 1795882408,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -2815,12 +3055,12 @@
           "equippedCount": 13
         },
         "reputations": {
-          "trackedCount": 4
+          "trackedCount": 5
         },
         "achievements": {
-          "trackedCount": 21
+          "trackedCount": 22
         },
-        "profileCheckedAt": 1795882408
+        "profileCheckedAt": 1795906301
       }
     }
   ],

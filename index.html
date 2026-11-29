@@ -9,9 +9,65 @@
 <script src="assets/js/home-editorial.js?v=20261120-darkshire" defer></script>
 <script src="assets/js/xuthar-presence.js?v=20261129-stalvan" defer></script>
 <script src="assets/js/realm-clocks.js?v=20261004-clocks" defer></script>
-<link rel="stylesheet" href="assets/css/redridge-triumph.css?v=20261117"><link rel="stylesheet" href="/cronache-di-azeroth/assets/css/site-shell.css?v=20261123-winter-veil">
+<link rel="stylesheet" href="assets/css/redridge-triumph.css?v=20261117"><link rel="stylesheet" href="/cronache-di-azeroth/assets/css/site-shell.css?v=20261129-compact">
 <script defer src="/cronache-di-azeroth/assets/js/site-shell.js?v=20261123-winter-veil"></script>
-<link rel="icon" type="image/png" href="/cronache-di-azeroth/assets/images/chronicles-icon.png"><link rel="stylesheet" href="assets/css/duskwood.css?v=20261122-duskwood-roads"><link rel="stylesheet" href="assets/css/excavation-site.css?v=20261122-excavation"><link rel="stylesheet" href="assets/css/gnomeregan.css?v=20261128"><link rel="stylesheet" href="assets/css/stalvan.css?v=20261129"></head><body data-site-shell="unified" data-site-season="winter-veil" data-site-section="home" data-page="home-editorial">
+<link rel="icon" type="image/png" href="/cronache-di-azeroth/assets/images/chronicles-icon.png"><link rel="stylesheet" href="assets/css/duskwood.css?v=20261122-duskwood-roads"><link rel="stylesheet" href="assets/css/excavation-site.css?v=20261122-excavation"><link rel="stylesheet" href="assets/css/gnomeregan.css?v=20261128"><link rel="stylesheet" href="assets/css/stalvan.css?v=20261129"><style id="home-feature-balance">
+/* A compact editorial lead, with the original uncropped screenshot on the right. */
+@media screen {
+  body[data-page="home-editorial"] #stalvan-victory {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    min-height: 0;
+    background: linear-gradient(110deg, #102126, #101c20 60%);
+  }
+  body[data-page="home-editorial"] #stalvan-victory .gn-cover-image {
+    grid-area: 1 / 1;
+    justify-self: end;
+    width: 58%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    min-width: 0;
+  }
+  body[data-page="home-editorial"] #stalvan-victory::before {
+    background: linear-gradient(90deg, #102126 0%, #102126 40%, #102126b0 44%, transparent 52%);
+  }
+  body[data-page="home-editorial"] #stalvan-victory .gn-cover-copy {
+    grid-area: 1 / 1;
+    width: 47%;
+    max-width: none;
+    min-width: 0;
+    padding: clamp(22px, 3vw, 42px);
+    align-self: center;
+  }
+  body[data-page="home-editorial"] #stalvan-victory h1 {
+    font-size: clamp(2.4rem, 3.7vw, 3.65rem);
+    line-height: 1.07;
+    margin: .35em 0 .45em;
+    text-wrap: balance;
+  }
+  body[data-page="home-editorial"] #stalvan-victory .gn-cover-copy > p:not(.eyebrow) {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    max-width: 48ch;
+    margin: .75rem 0 1rem;
+    color: #f7f3e8;
+  }
+  body[data-page="home-editorial"] #stalvan-victory .eyebrow { font-size: .9375rem; }
+  body[data-page="home-editorial"] #stalvan-victory .ex-actions { font-size: .9375rem; gap: .7rem 1rem; }
+  body[data-page="home-editorial"] #stalvan-victory .ex-actions .button { font-size: .9375rem; white-space: normal; }
+  @media (max-width: 960px) {
+    body[data-page="home-editorial"] #stalvan-victory { display: flex; flex-direction: column; align-items: stretch; }
+    body[data-page="home-editorial"] #stalvan-victory::before { display: none; }
+    body[data-page="home-editorial"] #stalvan-victory .gn-cover-image { width: 100%; max-height: 340px; }
+    body[data-page="home-editorial"] #stalvan-victory .gn-cover-copy { width: 100%; padding: clamp(20px, 4vw, 32px); }
+    body[data-page="home-editorial"] #stalvan-victory h1 { font-size: clamp(2rem, 5vw, 3rem); }
+    body[data-page="home-editorial"] #stalvan-victory .gn-cover-copy > p:not(.eyebrow) { font-size: 1.0625rem; }
+  }
+}
+</style>
+</head><body data-site-shell="unified" data-site-season="winter-veil" data-site-section="home" data-page="home-editorial">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="site-bar">

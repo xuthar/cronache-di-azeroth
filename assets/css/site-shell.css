@@ -402,3 +402,197 @@ body[data-site-season="winter-veil"] .site-footer::before { content: ''; positio
     body[data-site-shell] .cj-day .cj-dispatches > section { width: 100%; }
   }
 }
+
+
+/* 2026-11-29 — consistent screenshot-led editorial covers.
+   Image remains uncropped; the copy sets its own height. Galleries and book leaves are excluded. */
+@media screen {
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero,#stockades-announcement) {
+    --cover-ink: #102126;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    grid-template-rows: auto;
+    align-items: center;
+    min-height: 0;
+    height: auto;
+    max-width: none;
+    padding: 0;
+    border: 1px solid #bba47555;
+    border-radius: 12px;
+    background: var(--cover-ink);
+    text-align: left;
+  }
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero,#stockades-announcement)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, var(--cover-ink) 0%, var(--cover-ink) 40%, #102126b0 44%, transparent 52%);
+    pointer-events: none;
+  }
+  body[data-site-shell] main .expedition-hero::after { display: none; }
+  body[data-site-shell] main .gn-cover > .gn-cover-image,
+  body[data-site-shell] main :is(.ex-hero,.ex-dispatch) > .ex-backdrop,
+  body[data-site-shell] main .expedition-hero > img,
+  body[data-site-shell] main .duskwood-hero > .hero-backdrop {
+    grid-area: 1 / 1;
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    justify-self: end;
+    align-self: center;
+    display: block;
+    width: 58%;
+    height: auto;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+    margin: 0;
+    border-radius: 0;
+  }
+  body[data-site-shell] main .duskwood-hero .hero-photo {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+  }
+  body[data-site-shell] main .duskwood-hero > .hero-shade { display: none; }
+  body[data-site-shell] main .gn-cover > .gn-cover-copy,
+  body[data-site-shell] main .ex-hero > .ex-hero-copy,
+  body[data-site-shell] main .ex-dispatch > .ex-dispatch-copy,
+  body[data-site-shell] main .duskwood-hero > .hero-copy,
+  body[data-site-shell] main .expedition-hero > div,
+  body[data-site-shell] main #stockades-announcement > div {
+    position: relative;
+    grid-area: 1 / 1;
+    z-index: 2;
+    justify-self: start;
+    align-self: center;
+    min-width: 0;
+    width: 47%;
+    max-width: none;
+    padding: clamp(22px,3vw,42px);
+    margin: 0;
+    text-align: left;
+  }
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.duskwood-hero,.expedition-hero) h1,
+  body[data-site-shell] main #stockades-announcement h2 {
+    font: 400 clamp(2.05rem,3.4vw,3.65rem)/1.1 Georgia,serif;
+    max-width: none;
+    margin: .35em 0 .45em;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+    color: #fff0d4;
+  }
+  body[data-site-shell] main .ex-dispatch h2 {
+    font-size: clamp(1.65rem,2.4vw,2.45rem);
+    line-height: 1.18;
+    margin: .35em 0 .5em;
+    text-wrap: balance;
+  }
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero) :is(.gn-cover-copy,.ex-hero-copy,.ex-dispatch-copy,.hero-copy) > p:not(.eyebrow),
+  body[data-site-shell] main .expedition-hero > div > p:not(.eyebrow),
+  body[data-site-shell] main #stockades-announcement > div > p {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    max-width: 48ch;
+    margin: .65rem 0 1rem;
+    color: #f7f3e8;
+  }
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero) .eyebrow {
+    font-size: .9375rem;
+    line-height: 1.5;
+    margin: 0 0 .6rem;
+  }
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero) :is(.ex-actions,.hero-actions) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .7rem 1rem;
+    margin-top: 1rem;
+    font-size: .9375rem;
+  }
+  body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero) :is(.ex-actions,.hero-actions) a {
+    font-size: .9375rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  body[data-site-shell] main :is(.ex-hero,.duskwood-hero) :is(.ex-hero-caption,.hero-caption) {
+    grid-area: 2 / 1;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    margin: 0;
+    z-index: 2;
+    padding: 12px 20px;
+    font-size: .875rem;
+    line-height: 1.5;
+    background: #0c1920;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+  }
+  body[data-site-shell] main .duskwood-hero .hero-caption span:last-child { max-width: none; }
+  body[data-site-shell] main :is(.ex-hero,.duskwood-hero) :is(.ex-hero-stats,.dw-stats) { margin-block: 12px; gap: 10px 18px; }
+  /* Older Stockade dispatch embeds the photograph in an inline background. */
+  body[data-site-shell] main #stockades-announcement { background: var(--cover-ink) !important; padding: 0 !important; }
+  body[data-site-shell] main #stockades-announcement::after {
+    content: "";
+    grid-area: 1 / 1;
+    justify-self: end;
+    align-self: center;
+    z-index: 0;
+    display: block;
+    width: 58%;
+    aspect-ratio: 16 / 9;
+    background: url('../images/screenshots/WoWScrnShot_111426_190123.jpg') center / contain no-repeat;
+  }
+  body[data-site-shell] main #stockades-announcement h2 { font-size: clamp(2.05rem,3.4vw,3.65rem) !important; line-height: 1.1 !important; }
+  body[data-site-shell] main #stockades-announcement > div { max-width: none !important; margin: 0 !important; }
+  body[data-site-shell] main #stockades-announcement > div > p { line-height: 1.6 !important; }
+  /* Character covers have separate portrait art; keep that art, compact the backdrop. */
+  body[data-site-shell] main :is(.xu-hero,.cd-hero) { min-height: 0; }
+  body[data-site-shell] main :is(.xu-hero-inner,.cd-hero-grid) { padding-block: clamp(28px,4vw,52px); }
+  body[data-site-shell] main :is(.xu-hero,.cd-hero) h1 { font-size: clamp(2.35rem,4.2vw,4rem); line-height: 1.1; }
+  body[data-site-shell] main :is(.xu-hero-copy,.cd-hero-copy) > p:not(.eyebrow) { font-size: 1.0625rem; line-height: 1.6; }
+  @media (max-width: 960px) {
+    body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero,#stockades-announcement) {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+    }
+    body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero,#stockades-announcement)::before { display: none; }
+    body[data-site-shell] main .gn-cover > .gn-cover-image,
+    body[data-site-shell] main :is(.ex-hero,.ex-dispatch) > .ex-backdrop,
+    body[data-site-shell] main .expedition-hero > img,
+    body[data-site-shell] main .duskwood-hero > .hero-backdrop,
+    body[data-site-shell] main #stockades-announcement::after {
+      order: -1;
+      width: 100%;
+      max-height: 340px;
+      align-self: stretch;
+    }
+    body[data-site-shell] main .duskwood-hero > .hero-backdrop { height: auto; overflow: hidden; }
+    body[data-site-shell] main .duskwood-hero .hero-photo { max-height: 340px; }
+    body[data-site-shell] main .gn-cover > .gn-cover-copy,
+    body[data-site-shell] main .ex-hero > .ex-hero-copy,
+    body[data-site-shell] main .ex-dispatch > .ex-dispatch-copy,
+    body[data-site-shell] main .duskwood-hero > .hero-copy,
+    body[data-site-shell] main .expedition-hero > div,
+    body[data-site-shell] main #stockades-announcement > div { width: 100%; padding: clamp(20px,4vw,32px); }
+    body[data-site-shell] main :is(.gn-cover,.ex-hero,.duskwood-hero,.expedition-hero) h1 { font-size: clamp(2rem,5vw,3rem); }
+    body[data-site-shell] main :is(.gn-cover,.ex-hero,.ex-dispatch,.duskwood-hero,.expedition-hero) :is(.gn-cover-copy,.ex-hero-copy,.ex-dispatch-copy,.hero-copy) > p:not(.eyebrow),
+    body[data-site-shell] main .expedition-hero > div > p:not(.eyebrow),
+    body[data-site-shell] main #stockades-announcement > div > p { font-size: 1.0625rem; }
+  }
+}

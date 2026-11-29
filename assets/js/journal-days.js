@@ -593,5 +593,56 @@ plans.push({
     }
   ]
 });
+plans.push({
+  "date": "2026-11-29",
+  "day": "Sunday, 29 November",
+  "title": "A Ring for Madame Eva",
+  "place": "Goldshire · Stormwind canals · Eastvale · Darkshire · Manor Mistmantle",
+  "level": "Level 28 · The Legend of Stalvan complete",
+  "summary": "A second address sends Xuthar out of Darkshire. He returns with the writings of a tutor, the names of two children, and enough evidence for Althea Ebonlocke to act. The family ring closes a thirteen-part investigation.",
+  "reportUrl": "chronicle.html#stalvan-2026-11-29",
+  "reportLabel": "Live Chronicle · the closed investigation",
+  "bookUrl": "book.html?character=xuthar#x-nov29-death-card",
+  "bookLabel": "The Last Witness · Chapters 239–252",
+  "photo": "assets/images/screenshots/WoWScrnShot_112926_164450.webp",
+  "photoCaption": "16:44:50 · Manor Mistmantle, Duskwood. A bare tree shades the cottage in Duskwood. Hangrod Hunter and Bearminator stand near the fence. A figure by the doorway says “ty”.",
+  "stops": [
+    {
+      "time": "Earlier clues · 21 and 28 November",
+      "title": "The name, the school and the letter",
+      "description": "Madame Eva sent Xuthar to the registry in Darkshire. The letters from Moonbrook closed the first three stages before the final day."
+    },
+    {
+      "time": "29 November · Goldshire",
+      "title": "The messenger who left his boots",
+      "description": "Daltry’s second address led to Farley. In the chest upstairs lay a job application with a trail into Stormwind."
+    },
+    {
+      "time": "Stormwind canals and Eastvale",
+      "title": "A family put up for auction",
+      "description": "Folsom opened the way to the Flintridge belongings. A torn page under a vase took Xuthar to Haggard, whose upstairs chest held the entry about Tilloa’s scarlet flower."
+    },
+    {
+      "time": "Darkshire · the statements",
+      "title": "Ink against ink",
+      "description": "Smitts handed over his muddy pages, Althea entrusted Xuthar with a bloodstained one, and Daltry matched the writing. Xuthar carried the result back to the commander."
+    },
+    {
+      "time": "Related errand · time unrecorded",
+      "title": "Mary’s looking glass",
+      "description": "Xuthar recovered the mirror in Tranquil Gardens Cemetery for Viktori. The exact order relative to the Stalvan investigation is unrecorded."
+    },
+    {
+      "time": "16:44:50 · photograph",
+      "title": "The cottage at Manor Mistmantle",
+      "description": "Hangrod Hunter and Bearminator are visible by the tree. A small “ty” hangs over the clearing. Xuthar reports completing the chain, which ends with the family ring shown to Madame Eva."
+    },
+    {
+      "time": "16:59 · official EU check",
+      "title": "Level 28 and the closed case",
+      "description": "All thirteen Stalvan flags are complete. Ten are new since the last edition. Look to the Stars #177 is the eleventh addition. The new total is 303 completed IDs and 15 active."
+    }
+  ]
+});
 return plans;
 })();

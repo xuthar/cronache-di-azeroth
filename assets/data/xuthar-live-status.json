@@ -2,14 +2,15 @@
   "version": 1,
   "character": "Xuthar Morvayne",
   "realm": "Forever EU · RP PvE",
-  "status": "resting",
+  "status": "finished",
   "statusConfirmed": true,
   "zone": "Duskwood",
-  "location": "Scarlet Raven Tavern, Darkshire",
+  "location": "Manor Mistmantle · Darkshire",
   "coordinates": null,
-  "activity": "Level 27 · Sleeping after the victory in Gnomeregan with Carro Steelcave",
-  "reportedOn": "2026-11-28",
-  "updatedAt": "2026-11-28T23:51:41+01:00",
-  "note": "The player reports returning to sleep at the inn. The EU profile confirms level and quest totals.",
-  "level": 27
+  "activity": "Level 28 · Stalvan defeated and the Mistmantle family ring returned to Madame Eva",
+  "reportedOn": "2026-11-29",
+  "updatedAt": "2026-11-29T16:59:53+01:00",
+  "note": "Player-confirmed completion and original cottage photograph. The EU profile verifies all thirteen stages and level 28.",
+  "level": 28,
+  "statusLabel": "INVESTIGATION COMPLETE"
 }

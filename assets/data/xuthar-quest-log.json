@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-11-28",
-  "location": "Darkshire · Scarlet Raven Tavern, Duskwood",
-  "source": "Official Blizzard Forever EU profile, player report and 30 original expedition photographs",
-  "scope": "28 new completed IDs between the 03:43 and 23:51 Europe/Rome snapshots. Times are observations of the profile.",
+  "recordedAt": "2026-11-29",
+  "location": "Duskwood · Manor Mistmantle and Darkshire",
+  "source": "Official EU Forever profile, player completion report and original Duskwood screenshot",
+  "scope": "Eleven newly recorded completions since the previous edition, including the final ten Stalvan steps. Three earlier stages were already complete.",
   "readyForTurnIn": [],
   "active": [
     {
@@ -12,7 +12,7 @@
       "name": "Ghoulish Effigy",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=133",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/133",
       "objectiveProgress": null
     },
     {
@@ -20,7 +20,7 @@
       "name": "Crime and Punishment",
       "status": "active",
       "objective": "Obtain the Hand of Dextren Ward in the Stormwind Stockade for Millstipe.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=377",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/377",
       "objectiveProgress": null
     },
     {
@@ -28,7 +28,7 @@
       "name": "Worgen in the Woods",
       "status": "active",
       "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=173",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/173",
       "objectiveProgress": null
     },
     {
@@ -36,7 +36,7 @@
       "name": "Sven's Camp",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=230",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/230",
       "objectiveProgress": null
     },
     {
@@ -44,7 +44,15 @@
       "name": "The Night Watch",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=57",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/57",
+      "objectiveProgress": null
+    },
+    {
+      "id": 181,
+      "name": "Look to the Stars",
+      "status": "active",
+      "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/181",
       "objectiveProgress": null
     },
     {
@@ -52,15 +60,7 @@
       "name": "Knowledge in the Deeps",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=971",
-      "objectiveProgress": null
-    },
-    {
-      "id": 69,
-      "name": "The Legend of Stalvan",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=69",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/971",
       "objectiveProgress": null
     },
     {
@@ -68,7 +68,7 @@
       "name": "Power Overwhelming",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=92489",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/92489",
       "objectiveProgress": null
     },
     {
@@ -76,7 +76,7 @@
       "name": "Eight-Legged Menaces",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=245",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/245",
       "objectiveProgress": null
     },
     {
@@ -84,7 +84,7 @@
       "name": "Gnogaine",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=2926",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/2926",
       "objectiveProgress": null
     },
     {
@@ -92,7 +92,7 @@
       "name": "The Corruption Abroad",
       "status": "active",
       "objective": "Answer Argos Nightwhisper’s request to contact Gershala Nightwhisper in Auberdine.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=3765",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/3765",
       "objectiveProgress": null
     },
     {
@@ -100,15 +100,7 @@
       "name": "Retrieval for Mauren",
       "status": "active",
       "objective": "Collect eight Crystalized Scales for Collin Mauren in Stormwind.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=1078",
-      "objectiveProgress": null
-    },
-    {
-      "id": 177,
-      "name": "Look to the Stars",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=177",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/1078",
       "objectiveProgress": null
     },
     {
@@ -116,7 +108,7 @@
       "name": "Business in Auberdine",
       "status": "active",
       "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=97894",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/97894",
       "objectiveProgress": null
     },
     {
@@ -124,7 +116,7 @@
       "name": "The Totem of Infliction",
       "status": "active",
       "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=101",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/101",
       "objectiveProgress": null
     },
     {
@@ -132,7 +124,7 @@
       "name": "Craftsman's Writ: Dark Leather Tunic",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://www.wowhead.com/forever/quest=94241",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/94241",
       "objectiveProgress": null
     }
   ],
@@ -243,7 +235,7 @@
       "note": "Its subsequent hand-in is not independently confirmed."
     }
   ],
-  "snapshotId": "gnomeregan-20261128-level27",
+  "snapshotId": "stalvan-20261129-level28",
   "previousSnapshot": {
     "snapshotId": "elwynn-20261105-camping-101",
     "location": "Elwynn Forest · 43.1, 65.0 (coordinates visible in screenshot)",
@@ -301,9 +293,9 @@
       }
     ]
   },
-  "characterLevel": 27,
-  "characterLevelSource": "Player report and BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-11-28",
+  "characterLevel": 28,
+  "characterLevelSource": "Player and BlizzardOfficialAPI",
+  "characterLevelRecordedAt": "2026-11-29",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -986,6 +978,138 @@
       "observedCompletedAt": "2026-11-28T23:51:41+01:00",
       "dateOfHandIn": null,
       "bookChapterId": "x-nov28-prehistoric-prism"
+    },
+    {
+      "id": 69,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Follow the partly erased address in Daltry’s registry and ask Innkeeper Farley about Stalvan at the Lion’s Pride Inn.",
+      "bookChapterId": "x-nov29-scratched-address"
+    },
+    {
+      "id": 70,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Recover An Undelivered Letter from the chest upstairs at the Lion’s Pride and take it to Caretaker Folsom in Stormwind.",
+      "bookChapterId": "x-nov29-messengers-chest"
+    },
+    {
+      "id": 72,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "With Folsom’s permission, search the packed family belongings and open the Sealed Crate beside him.",
+      "bookChapterId": "x-nov29-auction-crate"
+    },
+    {
+      "id": 74,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Read the Torn Journal Page beneath the vase in the crate and bring its Eastvale lead to Marshal Haggard in eastern Elwynn.",
+      "bookChapterId": "x-nov29-eastvale-page"
+    },
+    {
+      "id": 75,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Find the Faded Journal Page in the upstairs chest at Haggard’s home and bring it down to him.",
+      "bookChapterId": "x-nov29-begonia"
+    },
+    {
+      "id": 78,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Carry Haggard’s faded page to Tavernkeep Smitts at the Scarlet Raven Tavern in Darkshire.",
+      "bookChapterId": "x-nov29-old-comrades"
+    },
+    {
+      "id": 79,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Bring the Muddy Journal Pages from Smitts to Commander Althea Ebonlocke.",
+      "bookChapterId": "x-nov29-muddy-pages"
+    },
+    {
+      "id": 80,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Take Althea’s Bloodstained Journal Page to Daltry and ask him to compare the writing with Stalvan’s registry entry.",
+      "bookChapterId": "x-nov29-ink-comparison"
+    },
+    {
+      "id": 97,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Return to Commander Althea Ebonlocke with Daltry’s confirmation that the handwriting matches.",
+      "bookChapterId": "x-nov29-verdict"
+    },
+    {
+      "id": 98,
+      "name": "The Legend of Stalvan",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Defeat Stalvan at his cottage north of Darkshire, take the Mistmantle Family Ring and show it to Madame Eva.",
+      "bookChapterId": "x-nov29-family-ring"
+    },
+    {
+      "id": 177,
+      "name": "Look to the Stars",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-11-29T16:59:53+01:00",
+      "dateOfHandIn": null,
+      "objective": "Recover Mary’s Looking Glass from the Insane Ghoul at Tranquil Gardens Cemetery and deliver it to Viktori Prism’Antras.",
+      "bookChapterId": "x-nov29-marys-mirror"
     }
   ],
   "travelMilestones": [
@@ -1072,6 +1196,11 @@
     {
       "place": "Westfall entry · first golden fields",
       "observation": "Screenshot of Xuthar already on the cobbled road in Westfall beyond the lion-flanked Alliance bridge; first farmland, small wagon and windmill visible. Gryan Stoutmantle and Sentinel Hill not confirmed."
+    },
+    {
+      "date": "2026-11-29",
+      "place": "Manor Mistmantle · Duskwood",
+      "observation": "Original 16:44:50 frame outside the cottage. The final quest and return of the ring are confirmed in the EU record."
     }
   ],
   "innVisit": {
@@ -1452,9 +1581,18 @@
       "date": "2026-11-08",
       "uploadedByPlayer": true,
       "publishedOnSite": false
+    },
+    {
+      "filename": "WoWScrnShot_112926_164450.webp",
+      "path": "assets/images/screenshots/WoWScrnShot_112926_164450.webp",
+      "description": "A bare tree shades the cottage in Duskwood. Hangrod Hunter and Bearminator stand near the fence. A figure by the doorway says “ty”.",
+      "date": "2026-11-29",
+      "time": "16:44:50",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
     }
   ],
-  "latestReportAt": "2026-11-28",
+  "latestReportAt": "2026-11-29",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -1762,14 +1900,38 @@
       "levelNineSource": "Direct player correction on 6 Nov; location and exact level-up time not established",
       "levelTenSource": "Player direct statement, 6 November evening. Location and precise level-up time unverified.",
       "apiMilestone": "At level 10, public Armory eligibility; successful API fetch still unverified. Workflow OFF pending credentials and verification."
+    },
+    {
+      "id": "stalvan-20261129",
+      "title": "The Legend of Stalvan",
+      "date": "2026-11-29",
+      "status": "investigation-complete",
+      "characterLevelLatest": 28,
+      "newQuestCompletions": [
+        69,
+        70,
+        72,
+        74,
+        75,
+        78,
+        79,
+        80,
+        97,
+        98,
+        177
+      ],
+      "source": "Player report, screenshot and BlizzardOfficialAPI",
+      "screenshotEvidence": [
+        "WoWScrnShot_112926_164450.webp"
+      ]
     }
   ],
-  "currentSessionId": "gnomeregan-20261128",
-  "currentSessionStatus": "resting",
-  "currentChronicleDate": "2026-11-28",
+  "currentSessionId": "stalvan-20261129",
+  "currentSessionStatus": "investigation-complete",
+  "currentChronicleDate": "2026-11-29",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
-  "previousQuestSnapshotId": "day02-20261106-enticing-offer-153654",
-  "lastConfirmedLocation": "Scarlet Raven Tavern, Darkshire · player report",
+  "previousQuestSnapshotId": "gnomeregan-20261128-level27",
+  "lastConfirmedLocation": "Duskwood · outside the Mistmantle cottage in the 16:44:50 photograph",
   "currentQuestTrackerLocation": "Zone not shown in tracker; Stockade expedition confirmed by player",
   "previousQuestSnapshot": {
     "snapshotId": "day02-20261106-enticing-offer-153654",
@@ -2480,7 +2642,7 @@
       "snapshotId": "duskwood-20261121-official-arrival"
     }
   ],
-  "previousConfirmedLevel": 26,
+  "previousConfirmedLevel": 27,
   "characterLevelConfirmation": "player-and-official-api-confirmed",
   "levelMilestonesReported": [
     {
@@ -2577,6 +2739,12 @@
     {
       "level": 27,
       "date": "2026-11-28",
+      "source": "Player report and official profile",
+      "levelUpTime": null
+    },
+    {
+      "level": 28,
+      "date": "2026-11-29",
       "source": "Player report and official profile",
       "levelUpTime": null
     }
@@ -4042,14 +4210,14 @@
       "narrativeContinuity": "Xuthar has travelled to the western edge of the forest following the Riverpaw hunt; the next full chapter can begin after his entry into Westfall."
     }
   ],
-  "latestPhotographedZone": "Duskwood · Raven Hill",
-  "latestPhotographedAt": "2026-11-22 12:06:01",
+  "latestPhotographedZone": "Duskwood · Manor Mistmantle",
+  "latestPhotographedAt": "2026-11-29 16:44:50",
   "currentJourney": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "zone": "Duskwood",
-    "location": "Darkshire · Scarlet Raven Tavern, Duskwood",
-    "activity": "Sleeping after Gnomeregan with Carro Steelcave",
-    "bookAnchor": "x-nov28-darkshire-bed"
+    "location": "Manor Mistmantle and Darkshire",
+    "activity": "Stalvan defeated and the family ring returned to Madame Eva",
+    "bookAnchor": "x-nov29-family-ring"
   },
   "currentEquipmentReports": [
     {
@@ -6969,8 +7137,8 @@
   "latestQuestTrackerSnapshotId": "2026-11-18-stockade-finale-questie",
   "latestQuestTrackerLocation": "Stormwind · The Stockade",
   "lastLevelMilestone": {
-    "level": 27,
-    "date": "2026-11-28",
+    "level": 28,
+    "date": "2026-11-29",
     "source": "Player and BlizzardOfficialAPI"
   },
   "plannedItinerary": [
@@ -8736,10 +8904,10 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1795906301,
-    "level": 27,
-    "completedCount": 292,
-    "activeCount": 16,
+    "checkedAt": 1795967993,
+    "level": 28,
+    "completedCount": 303,
+    "activeCount": 15,
     "active": [
       {
         "id": 133,
@@ -8762,12 +8930,12 @@
         "name": "The Night Watch"
       },
       {
-        "id": 971,
-        "name": "Knowledge in the Deeps"
+        "id": 181,
+        "name": "Look to the Stars"
       },
       {
-        "id": 69,
-        "name": "The Legend of Stalvan"
+        "id": 971,
+        "name": "Knowledge in the Deeps"
       },
       {
         "id": 92489,
@@ -8790,10 +8958,6 @@
         "name": "Retrieval for Mauren"
       },
       {
-        "id": 177,
-        "name": "Look to the Stars"
-      },
-      {
         "id": 97894,
         "name": "Business in Auberdine"
       },
@@ -8807,7 +8971,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "28 November 2026 · Gnomeregan · Level 27 · 292 completed IDs and 16 active quests.",
+  "lastEditorialUpdate": "29 November 2026 · The Legend of Stalvan complete · level 28 · 303 completed quest IDs and 15 active.",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -9328,5 +9492,203 @@
       ]
     },
     "earlierLedgerSnapshotAt": 1795356698
+  },
+  "officialQuestAuditNov29": {
+    "previousPublished": {
+      "checkedAt": 1795906301,
+      "level": 27,
+      "completedCount": 292,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 69,
+          "name": "The Legend of Stalvan"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 177,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "priorCheck": {
+      "checkedAt": 1795915232,
+      "level": 27,
+      "completedCount": 292,
+      "activeCount": 16
+    },
+    "verified": {
+      "checkedAt": 1795967993,
+      "level": 28,
+      "completedCount": 303,
+      "activeCount": 15,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      69,
+      70,
+      72,
+      74,
+      75,
+      78,
+      79,
+      80,
+      97,
+      98,
+      177
+    ],
+    "stalvanChain": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      74,
+      75,
+      78,
+      79,
+      80,
+      97,
+      98
+    ],
+    "alreadyRecorded": [
+      66,
+      67,
+      68
+    ],
+    "newStalvanSteps": [
+      69,
+      70,
+      72,
+      74,
+      75,
+      78,
+      79,
+      80,
+      97,
+      98
+    ],
+    "otherNewCompletedIds": [
+      177
+    ],
+    "nextTelescopeQuest": 181,
+    "workflow": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/46281461901"
   }
 }

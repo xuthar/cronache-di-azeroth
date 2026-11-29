@@ -279,6 +279,7 @@
     "dateLabel": "28 Nov"
   }
 ]);
+  photos.unshift({"time": "16:44:50", "title": "Outside the Mistmantle cottage", "src": "assets/images/screenshots/WoWScrnShot_112926_164450.webp", "desc": "A bare tree shades the cottage in Duskwood. Hangrod Hunter and Bearminator stand near the fence. A figure by the doorway says “ty”.", "anchor": "stalvan-164450", "group": "stalvan", "dateLabel": "29 Nov"});
   const groups = [
     {id:"xuthar-day-one-photos",label:"DAY ONE · 5 NOVEMBER 2026",heading:"From Northshire to Stormwind and Home",kind:"day1",note:"Twenty-four original Full HD screenshots"},
     {id:"xuthar-day-two-photos",label:"DAY TWO · 6 NOVEMBER 2026",heading:"Crystal Lake, the River & the Woods",kind:"day2",note:"Seven original Full HD screenshots"},
@@ -290,6 +291,7 @@
   groups.unshift({id:"duskwood-arrival-photos",label:"21 NOVEMBER 2026 · DUSKWOOD BEGINS",heading:"Darkshire · Where the Lanterns Hold",kind:"day21",note:"Original 1920×1080 screenshot · 21:33:38 · The new adventure begins"});
   groups.unshift({id:"duskwood-roads-photos",label:"21–22 NOVEMBER 2026 · LEVEL 25",heading:"The Roads Beyond Darkshire",kind:"duskwood-roads",note:"Seventeen original 1920×1080 photographs · Late 21 November and morning 22 November"});
   groups.unshift({id:"gnomeregan-photos",label:"28 November 2026 · Dungeon victory",heading:"Gnomeregan · The last bell",kind:"gnomeregan",note:"Thirty original 1920 × 1080 photographs · 19:49:15–22:47:03 · Xuthar, Carro Steelcave and Broken Tooth"});
+  groups.unshift({id:"stalvan-photos",label:"29 November 2026 · Duskwood",heading:"The Legend of Stalvan",kind:"stalvan",note:"An original 1920 × 1080 photograph outside the Mistmantle cottage"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -305,7 +307,7 @@
   header.append(
     make("p","xg-eyebrow","CHRONICLES OF AZEROTH · XUTHAR MORVAYNE"),
     make("h1","","The Photographic Chronicle"),
-    make("p","xg-intro","Real moments, preserved in full. Every thumbnail comes from an original Full HD gameplay screenshot, never from a stretched collage. Thirty new originals follow Xuthar and Carro below Dun Morogh and out onto the road home. Open each image for the complete file.")
+    make("p","xg-intro","Real moments, preserved in full. Every thumbnail comes from an original Full HD gameplay screenshot, never from a stretched collage. The latest photograph finds Xuthar at the cottage in Duskwood. The previous collection follows the expedition to Gnomeregan. Open each image for the complete file.")
   );
   const stats=make("div","xg-summary");
   for(const [number,label] of [[photos.length,"Gameplay photographs"],[groups.length,"Travel collections"]]){
@@ -317,6 +319,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#stalvan-photos","Stalvan · 29 Nov"],
     ["#gnomeregan-photos","Gnomeregan · 28 Nov"],
     ["#duskwood-roads-photos","Duskwood Roads · 21–22 Nov"],
     ["#duskwood-arrival-photos","Duskwood Begins · 21 Nov"],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -386,8 +386,8 @@
     },
     {
       "id": 67,
-      "objective": "Follow Clerk Daltry’s record to the old schoolhouse in Moonbrook and search the footlocker for evidence of Stalvan.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=67"
+      "objective": "Follow Daltry’s first address to the abandoned Moonbrook schoolhouse and examine the Old Footlocker.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/67"
     },
     {
       "id": 96139,
@@ -436,8 +436,8 @@
     },
     {
       "id": 66,
-      "objective": "Speak to Clerk Daltry in Darkshire Town Hall about the name Stalvan, following Madame Eva’s warning.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=66/the-legend-of-stalvan"
+      "objective": "Carry Madame Eva’s warning about her granddaughter to Clerk Daltry in the Darkshire town hall.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/66"
     },
     {
       "id": 5,
@@ -506,8 +506,8 @@
     },
     {
       "id": 68,
-      "objective": "Carry the Dusty Unsent Letter from the Moonbrook footlocker back to Clerk Daltry in Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=68"
+      "objective": "Take the Dusty Unsent Letter from the footlocker back to Clerk Daltry.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/68"
     },
     {
       "id": 175,
@@ -598,6 +598,66 @@
       "id": 4606,
       "objective": "Retrieve the machine-wrapped parcel from the Sparklematic when its cleaning cycle ends.",
       "sourceUrl": "https://www.wowhead.com/forever/quest=4606"
+    },
+    {
+      "id": 69,
+      "objective": "Follow the partly erased address in Daltry’s registry and ask Innkeeper Farley about Stalvan at the Lion’s Pride Inn.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/69"
+    },
+    {
+      "id": 70,
+      "objective": "Recover An Undelivered Letter from the chest upstairs at the Lion’s Pride and take it to Caretaker Folsom in Stormwind.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/70"
+    },
+    {
+      "id": 72,
+      "objective": "With Folsom’s permission, search the packed family belongings and open the Sealed Crate beside him.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/72"
+    },
+    {
+      "id": 74,
+      "objective": "Read the Torn Journal Page beneath the vase in the crate and bring its Eastvale lead to Marshal Haggard in eastern Elwynn.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/74"
+    },
+    {
+      "id": 75,
+      "objective": "Find the Faded Journal Page in the upstairs chest at Haggard’s home and bring it down to him.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/75"
+    },
+    {
+      "id": 78,
+      "objective": "Carry Haggard’s faded page to Tavernkeep Smitts at the Scarlet Raven Tavern in Darkshire.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/78"
+    },
+    {
+      "id": 79,
+      "objective": "Bring the Muddy Journal Pages from Smitts to Commander Althea Ebonlocke.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/79"
+    },
+    {
+      "id": 80,
+      "objective": "Take Althea’s Bloodstained Journal Page to Daltry and ask him to compare the writing with Stalvan’s registry entry.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/80"
+    },
+    {
+      "id": 97,
+      "objective": "Return to Commander Althea Ebonlocke with Daltry’s confirmation that the handwriting matches.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/97"
+    },
+    {
+      "id": 98,
+      "objective": "Defeat Stalvan at his cottage north of Darkshire, take the Mistmantle Family Ring and show it to Madame Eva.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/98"
+    },
+    {
+      "id": 177,
+      "objective": "Recover Mary’s Looking Glass from the Insane Ghoul at Tranquil Gardens Cemetery and deliver it to Viktori Prism’Antras.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/177"
+    },
+    {
+      "id": 181,
+      "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
+      "sourceUrl": "https://guide.wow4ever.se/en/quests/181"
     }
   ],
   "episodes": [
@@ -1140,6 +1200,174 @@
       "bookAnchor": "x-nov28-grand-betrayal",
       "teaser": "The faces around Tinkers' Court were cast with their mouths open. Xuthar had taken them for the sort of grand civic ornament a council regretted a generation later. Then a mouth lit up and something on little feet dropped out of it.",
       "sourceNote": "Completed in the Forever EU profile by 23:51 Italy on 28 November. The chapter dramatises this assignment.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-death-card",
+      "title": "The Card Left Face Up",
+      "subtitle": "The Legend of Stalvan · 1 of 13",
+      "questIds": [
+        66
+      ],
+      "bookAnchor": "x-nov29-death-card",
+      "teaser": "Madame Eva laid a card on her table and saw Death. When she came out of her trance she had one name, Stalvan, and a grandmother’s fear for Alyssa. Xuthar took the name to Clerk Daltry. Before there was a warrant or a weapon, there was a woman waiting for someone to take her seriously.",
+      "sourceNote": "First recorded complete by 21 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-schoolroom",
+      "title": "The Children’s Side of the Desk",
+      "subtitle": "The Legend of Stalvan · 2 of 13",
+      "questIds": [
+        67
+      ],
+      "bookAnchor": "x-nov29-schoolroom",
+      "teaser": "The address in the registry took Xuthar west, to a school in a town left to the Defias. He searched the place from the height of a child at a desk. From there he could see a footlocker under the teacher’s things, its lid held fast by the damp.",
+      "sourceNote": "First recorded complete by 28 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-unsent",
+      "title": "A Letter with No Postmark",
+      "subtitle": "The Legend of Stalvan · 3 of 13",
+      "questIds": [
+        68
+      ],
+      "bookAnchor": "x-nov29-unsent",
+      "teaser": "The letter was addressed to Headmaster Crillian. In it Stalvan took pleasure in teaching farm children and in the mayor’s plans for a school. Xuthar carried those early hopes back to Darkshire. The lack of a postmark explained why the letter had survived in precisely the wrong hands for a letter to reach.",
+      "sourceNote": "First recorded complete by 28 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-scratched-address",
+      "title": "A Second Address",
+      "subtitle": "The Legend of Stalvan · 4 of 13",
+      "questIds": [
+        69
+      ],
+      "bookAnchor": "x-nov29-scratched-address",
+      "teaser": "When Daltry tilted the registry, a scratched-out line beneath Moonbrook caught the light. Goldshire still had an innkeeper who remembered his guests. Farley had forgotten the date and the stranger’s face. What stayed with him was a messenger running out of the Lion’s Pride in his nightclothes.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-messengers-chest",
+      "title": "What the Messenger Left Upstairs",
+      "subtitle": "The Legend of Stalvan · 5 of 13",
+      "questIds": [
+        70
+      ],
+      "bookAnchor": "x-nov29-messengers-chest",
+      "teaser": "Upstairs, a chest still held a letter asking for work. Stalvan had lost his school and offered to tutor a noble household’s children. Following that careful application took Xuthar to a door on the Stormwind canals, where Caretaker Folsom remembered what had become of the Flintridge estate.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-auction-crate",
+      "title": "Before the Auction",
+      "subtitle": "The Legend of Stalvan · 6 of 13",
+      "questIds": [
+        72
+      ],
+      "bookAnchor": "x-nov29-auction-crate",
+      "teaser": "Folsom’s father had cleaned the house after the killings. Now the estate’s money was gone and its possessions were going to auction. Folsom let Xuthar search the sealed crate while there was still a family collection to search. By tomorrow its pieces might have belonged to strangers all over Stormwind.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-eastvale-page",
+      "title": "The Portrait under the Lid",
+      "subtitle": "The Legend of Stalvan · 7 of 13",
+      "questIds": [
+        74
+      ],
+      "bookAnchor": "x-nov29-eastvale-page",
+      "teaser": "Under a ceramic vase lay a torn account of Stalvan’s pupils. Giles fidgeted and Tilloa learned quickly. Their tutor recorded the family’s plans to leave for its summer home near Eastvale. Xuthar took the page east, to an old marshal who needed his visitor to read it aloud.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-begonia",
+      "title": "The Scarlet Begonia",
+      "subtitle": "The Legend of Stalvan · 8 of 13",
+      "questIds": [
+        75
+      ],
+      "bookAnchor": "x-nov29-begonia",
+      "teaser": "Haggard remembered an old bundle in the chest on his upper floor. One faded sheet described a history lesson, a little boy and the scarlet begonia Tilloa offered her tutor. Her gesture occupied only an instant. What Stalvan persuaded himself it meant filled the rest of the page.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-old-comrades",
+      "title": "The Marshal’s Drinking Companion",
+      "subtitle": "The Legend of Stalvan · 9 of 13",
+      "questIds": [
+        78
+      ],
+      "bookAnchor": "x-nov29-old-comrades",
+      "teaser": "Haggard could put a name to someone who might recognise the writing. When he commanded the Stormwind Guard he used to drink with Smitts. In Darkshire, Smitts took the faded sheet from Xuthar and put a finger on the handwriting before the priest had finished giving him the marshal’s regards.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-muddy-pages",
+      "title": "The Packet Smitts Kept",
+      "subtitle": "The Legend of Stalvan · 10 of 13",
+      "questIds": [
+        79
+      ],
+      "bookAnchor": "x-nov29-muddy-pages",
+      "teaser": "Smitts and Haggard had gone out when the visiting nobles were killed. Smitts had kept the muddy pages they found. Here Tilloa introduced a young suitor. The older tutor, who had secretly made a promise out of a touch, treated that ordinary introduction as a public humiliation.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-ink-comparison",
+      "title": "The Bloodstained Hand",
+      "subtitle": "The Legend of Stalvan · 11 of 13",
+      "questIds": [
+        80
+      ],
+      "bookAnchor": "x-nov29-ink-comparison",
+      "teaser": "Althea had one more page. Where a student’s engagement ought to have ended the matter, its author wrote of betrayal and blood. Althea sent the priest back to the clerk. Daltry knew how to compare a signature against a hand that had written something the writer never meant an official to see.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-verdict",
+      "title": "The Distance across the Square",
+      "subtitle": "The Legend of Stalvan · 12 of 13",
+      "questIds": [
+        97
+      ],
+      "bookAnchor": "x-nov29-verdict",
+      "teaser": "The registry and the bloodstained journal had been written by the same man. Daltry had an answer at last. Of all the roads Xuthar took for this investigation, the walk from the clerk to the commander was the shortest. He made himself carry the news without softening it or adding anything he could not prove.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-family-ring",
+      "title": "The House beyond the Last Lantern",
+      "subtitle": "The Legend of Stalvan · 13 of 13",
+      "questIds": [
+        98
+      ],
+      "bookAnchor": "x-nov29-family-ring",
+      "teaser": "At the cottage north of Darkshire, the name in the register finally had a face. Xuthar faced Stalvan and carried the Mistmantle ring out of the clearing. In the photograph someone says “ty”. Back in town, Madame Eva took the ring, and the grandmother who had begun the search made room at her table for the names of the dead.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "nov29-marys-mirror",
+      "title": "A Piece of Sky for Blind Mary",
+      "subtitle": "Look to the Stars",
+      "questIds": [
+        177
+      ],
+      "bookAnchor": "x-nov29-marys-mirror",
+      "teaser": "Another promise in Duskwood concerned a mirror. Mary had thrown it behind the barn, and the trail led from there to the Insane Ghoul in Tranquil Gardens. When Xuthar took the recovered glass to Viktori, the gnome turned it towards the sky. His star-viewing instrument had its mirror and still needed more work.",
+      "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
       "verifiedByBlizzard": true
     }
   ],

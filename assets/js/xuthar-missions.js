@@ -7,7 +7,7 @@
   const mount=document.getElementById('quests-archive');
   if(!mount)return;
   const feed='https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json';
-  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261128-gnomeregan';
+  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261129-stalvan';
   const sourceLink='https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/xuthar-morvayne';
   const make=(tag,cls,value)=>{
     const el=document.createElement(tag);
@@ -301,12 +301,12 @@
       })
       .then(data => ({data, cached:false}))
       .catch(async () => {
-        const response = await fetch('assets/data/forever-progress.json?v=20261128-gnomeregan', {cache:'no-cache'});
+        const response = await fetch('assets/data/forever-progress.json?v=20261129-stalvan', {cache:'no-cache'});
         if (!response.ok) throw Error('Archived feed unavailable');
         return {data:await response.json(), cached:true};
       }),
     fetch(editorialPath,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch('assets/data/xuthar-quest-log.json?v=20261128-gnomeregan',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
+    fetch('assets/data/xuthar-quest-log.json?v=20261129-stalvan',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
   ]).then(([snapshot,editorial,manual])=>render(snapshot.data,editorial,manual,snapshot.cached))
     .catch(async()=>{mount.replaceChildren(
       make('p','qm-error','The verified Blizzard quest archive is temporarily unavailable. Previous manually recorded adventures remain in the Living Book.')

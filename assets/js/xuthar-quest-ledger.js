@@ -3,19 +3,20 @@
  'use strict';
  const page=document.body.dataset.page;
  if(!['xuthar','journal'].includes(page))return;
- const source='assets/data/xuthar-quest-log.json?v=20261118-stockade-finale';
+ const source='assets/data/xuthar-quest-log.json?v=20261129-stalvan';
  const officialFeed='https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json';
  const make=(tag,cls,txt)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el};
  function questCard(quest,ready){
    const card=make('article','xql-quest'+(ready?' xql-ready':' xql-active'));
    const head=make('div','xql-quest-head');
-   const lvl=make('span','xql-level','LV '+quest.level);
+   const lvl=make('span','xql-level',quest.level ? 'LV '+quest.level : '');
    const title=make('h3','',quest.name);
-   head.append(lvl,title);card.append(head);
+   if(quest.level)head.append(lvl);
+   head.append(title);card.append(head);
    const state=make('p','xql-state'+(ready?' xql-state-ready':''),ready?'✓ Completed · Chronicle convention':'● In progress');
    card.append(state);
    const objective=make('p','xql-objective',quest.objective||quest.progress);
-   card.append(objective);
+   if(quest.objective||quest.progress)card.append(objective);
    if(quest.current!==undefined&&quest.total>0){
       const progress=make('div','xql-meter');
       progress.setAttribute('role','progressbar');
@@ -27,7 +28,7 @@
       progress.append(fill);
       const meta=make('span','xql-count',quest.current+' / '+quest.total);
       card.append(progress,meta);
-   }else if(!ready){
+   }else if(!ready&&quest.progress){
       card.append(make('span','xql-count',quest.progress));
    }
    return card;
@@ -37,13 +38,13 @@
    const root=make('section','xql-section');
    root.id='xuthar-quests';root.setAttribute('aria-labelledby','xql-heading');
    const head=make('div','xql-intro');
-   const over=make('span','xql-overline','THE LIVING CHRONICLE · 15 NOVEMBER 2026 · LEVEL 22');
-    const title=make('h2','','Level 22 · The Companions of the Red Hills.');
+   const over=make('span','xql-overline','THE LIVING CHRONICLE · '+data.recordedAt);
+    const title=make('h2','','Xuthar’s quest ledger · Level '+data.characterLevel);
    title.id='xql-heading';
-   const lead=make('p','xql-lead','Latest field report: '+data.latestVisibleObjectives.day+' · Four completed entries and nine active entries readable in the partial 18/40 tracker.');
+   const lead=make('p','xql-lead',data.lastEditorialUpdate || 'Recorded journeys and earlier field reports.');
    head.append(over,title,lead);
    const metrics=make('div','xql-metrics');
-    for(const [value,label] of [[data.confirmedCompleted?.length||0,'Earlier confirmed completions'],[data.questCompletionByConvention?.count||0,'Completed by Chronicle convention'],[data.latestVisibleObjectives?.visibleQuests?.length||0,'Latest photographed quest list'],[data.active?.length||0,'Earlier quests · 6 Nov tracker']]){
+    for(const [value,label] of [[data.confirmedCompleted?.length||0,'Completions with field notes'],[data.questCompletionByConvention?.count||0,'Completed by Chronicle convention'],[data.latestVisibleObjectives?.visibleQuests?.length||0,'Latest photographed quest list'],[data.active?.length||0,'Current active quests']]){
       const stat=make('div','xql-metric');
       stat.append(make('strong','',String(value)),make('span','',label));metrics.append(stat);
    }
@@ -322,11 +323,11 @@
    const board=make('div','xql-board');
    for(const [items,label,cls,ready] of [
      [data.readyForTurnIn,'Completed · historical 6 Nov Ready list','xql-group-ready',true],
-     [data.active,'Earlier in-progress quests · 6 Nov 20:59','xql-group-active',false]
+     [data.active,'In progress · latest official profile','xql-group-active',false]
    ]){
      const group=make('div','xql-group '+cls);group.append(make('h3','xql-group-heading',label));
      const grid=make('div','xql-list');
-      if(items.length===0)grid.append(make('p','xql-empty','No quest marked ready for turn-in in this screenshot; other quest states are not verified.'));
+      if(items.length===0)grid.append(make('p','xql-empty','No entries recorded for this list.'));
      items.forEach(q=>grid.append(questCard(q,ready)));
      group.append(grid);board.append(group);
    }
@@ -378,7 +379,7 @@
  }
  const mount=document.querySelector('#main');
  if(!mount)return;
- fetch(source,{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('Quest ledger not available');return r.json()}).then(render).catch(()=>{
+ fetch(source,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Quest ledger not available');return r.json()}).then(render).catch(()=>{
    const msg=make('p','xql-error','The manual quest board is temporarily unavailable. Its field record can still be read in Xuthar’s book.');
    const target=page==='xuthar'?document.querySelector('.xu-first-night'):document.querySelector('#main .body-space');
    target?.append(msg);

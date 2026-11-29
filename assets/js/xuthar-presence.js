@@ -15,7 +15,7 @@
     valid=p&&Number.isFinite(p.x)&&Number.isFinite(p.y)&&p.x>=0&&p.x<=100&&p.y>=0&&p.y<=100;
   banner.classList.toggle("is-live",live);
   banner.classList.toggle("is-offline",!live);
-  state.textContent=data.status==="preparing"?"EXPEDITION PLANNED":data.status==="unknown"?"PRESENCE UNCONFIRMED":data.status==="resting"?"RESTING":data.status==="finished"?"EXPEDITION COMPLETE":live?"LIVE":"OFFLINE";
+  state.textContent=data.status==="preparing"?"EXPEDITION PLANNED":data.status==="unknown"?"PRESENCE UNCONFIRMED":data.status==="resting"?"RESTING":data.status==="finished"?(safe(data.statusLabel)||"EXPEDITION COMPLETE"):live?"LIVE":"OFFLINE";
   const where=[safe(data.zone),safe(data.location)].filter(Boolean).join(" · ");
   location.textContent=(data.status==="preparing"?"Planned destination · ":data.status==="offline"?"Last seen · ":"")+(where||"Location not reported")+
    (valid?" · "+p.x+", "+p.y:"");

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -9,7 +9,7 @@
       "subtitle": "The Book of Forgotten Names",
       "name": "Xuthar Morvayne",
       "class": "Human · Shadow Priest",
-      "status": "living-novel-gnomeregan-level27",
+      "status": "living-novel-stalvan-level28",
       "priority": "main",
       "dossier": "xuthar.html",
       "cover": "assets/images/gallery/stormwind-midnight.jpg",
@@ -5079,6 +5079,236 @@
           ]
         },
         {
+          "id": "x-nov29-death-card",
+          "chapter": "Chapter 239 · The Card Left Face Up",
+          "title": "The Card Left Face Up",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Darkshire · Madame Eva",
+          "questIds": [
+            66
+          ],
+          "paragraphs": [
+            "When Xuthar set down the history of the Mistmantle case, he could remember the sound of the spoon. Alyssa had been eating something out of a chipped blue bowl in the next room. A little scrape, a pause, another scrape. Madame Eva kept an ear turned towards it even while she dealt the cards. The Death card landed face up. Her hand stayed on it so long that a white crescent appeared beneath each nail.",
+            "She had heard a name in her trance. She wanted the priest to ask after it at the town hall. He had once lost a morning in that building trying to explain why a man missing from a list could still be missing from a family. He would have spared her the walk himself. He took a loose strip of paper from his book, wrote down Stalvan, and asked how she spelt her granddaughter’s name. Eva looked up at him then. He wrote Alyssa on the other side.",
+            "That first errand had taken place days before the fight at the cottage. Even afterwards, when people asked him where it had all begun, he remembered standing outside with the slip of paper in his palm, waiting for the spoon to scrape again. When it did he put the paper away and started for Daltry."
+          ],
+          "revisitedFrom": "2026-11-21"
+        },
+        {
+          "id": "x-nov29-schoolroom",
+          "chapter": "Chapter 240 · The Children’s Side of the Desk",
+          "title": "The Children’s Side of the Desk",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Westfall · Moonbrook schoolhouse",
+          "questIds": [
+            67
+          ],
+          "paragraphs": [
+            "Moonbrook came back to him first by the smell of chalk. He had gone in expecting the stink of an abandoned building, which was certainly there. Under it lingered the dry, bitter dust a pupil carries home on the heel of a hand. He brushed the sill and tasted it when he put his knuckle to his lip. For one moment he was very young and in danger of being called on to read aloud.",
+            "Stalvan had taught here. The clerk had found the address quite easily, and from Darkshire that had sounded like a considerable piece of news. Inside the school it told Xuthar very little. A tall person standing at the front of a room has a different view of it from the children obliged to sit still. He lowered himself into a seat at the back. Beneath the teacher’s desk he saw a dull corner of metal, mostly hidden by a strip of fallen wood.",
+            "The old footlocker opened reluctantly, as if some pupil had spent years kicking the hinge. Xuthar eased out a folded paper. He left the desks where they were. Somebody had carved a little fish on one, giving it the eyelashes of a fine lady. Who had that child grown up to be? In all the documents he would carry, there would be no answer to that question."
+          ],
+          "revisitedFrom": "2026-11-28"
+        },
+        {
+          "id": "x-nov29-unsent",
+          "chapter": "Chapter 241 · A Letter with No Postmark",
+          "title": "A Letter with No Postmark",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Moonbrook to Darkshire",
+          "questIds": [
+            68
+          ],
+          "paragraphs": [
+            "Halfway back from Westfall the string came off Xuthar’s bundle. He sat on a stone to tie it again and read the salutation. The writer thought very highly of Headmaster Crillian. You could tell by the space he had left beneath the name, room enough on a costly sheet to take off a hat and bow.",
+            "Stalvan had found small pupils in a farming town and a mayor prepared to give them a schoolhouse. His pride in it was almost boyish. Xuthar pictured somebody newly trusted with a set of keys, walking round the building after dark simply because he could unlock the door. He had felt that way the first time a priest had allowed him to put the chapel lamps out. It troubled him more to recognise that feeling than it would have to find a threat on the page.",
+            "Daltry spread the letter on his table. It had acquired four sharp little hills at the folds. Xuthar held the near corners while the clerk worked, and watched him set the handwriting beside the entry in the registry. They could put a man in a place now. Everything after that still had to be earned. That was as far as the written trail had gone before Xuthar took the road to Gnomeregan."
+          ],
+          "revisitedFrom": "2026-11-28"
+        },
+        {
+          "id": "x-nov29-scratched-address",
+          "chapter": "Chapter 242 · A Second Address",
+          "title": "A Second Address",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Darkshire to Goldshire",
+          "questIds": [
+            69
+          ],
+          "paragraphs": [
+            "The next time Daltry opened the register, a blade of daylight fell across it from one of the high windows. Somebody had scraped at the line below Moonbrook. Straight on it looked blank. From where Xuthar stood the ridges threw shadows small as eyelashes. He moved the candlestick. Together they coaxed the second address out of the paper.",
+            "He knew the Lion’s Pride by its cooking smells half a street away. The old pleasure of arriving there hit him unexpectedly. He had been a young priest with murloc mud up his sleeves the first time he ate at those tables. Farley still set down the clean cups with their handles turned towards the customer. This time Xuthar asked for a name before he asked for anything to drink.",
+            "Farley rubbed the mark of a wet mug into the counter. He could remember a storm and a messenger taking shelter. In the middle of the night the poor fellow had bolted out of the inn in the clothes he slept in. No saddlebag, no boots worth the name. There had been things left upstairs. Farley pushed a stub of candle across the wood. Xuthar closed his hand round it. The wax was still warm from the innkeeper’s fingers."
+          ]
+        },
+        {
+          "id": "x-nov29-messengers-chest",
+          "chapter": "Chapter 243 · What the Messenger Left Upstairs",
+          "title": "What the Messenger Left Upstairs",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Goldshire to the canals of Stormwind",
+          "questIds": [
+            70
+          ],
+          "paragraphs": [
+            "Upstairs a floorboard complained in exactly the place Xuthar remembered. The ordinary familiarity of the noise made what he was doing feel indecent. He had carried other people’s letters all over Elwynn with no more curiosity than a leather satchel. Here he was lifting a stranger’s things out of a chest by candlelight in order to read one.",
+            "It was a job application. There were no children’s names in it yet. Its author had lost his school in Westfall. From his temporary address in Goldshire he offered his services as a tutor, gave Crillian as a reference and took enormous pains with the close. Xuthar turned the sheet over to make sure he had missed nothing. One might have handed such a letter to an honest man and wished him good luck at his interview.",
+            "In Stormwind, washing hung from lines over the canal and dripped on him as he passed. His candle had left a greasy mark inside his pocket. At the Flintridge property he asked Caretaker Folsom if anybody there might remember a man who had applied to teach the children. The caretaker put down a little hammer. He had been pulling nails from an empty room. He took a look at the letter, put his spectacles away and invited Xuthar inside."
+          ]
+        },
+        {
+          "id": "x-nov29-auction-crate",
+          "chapter": "Chapter 244 · Before the Auction",
+          "title": "Before the Auction",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Stormwind · the Flintridge effects",
+          "questIds": [
+            72
+          ],
+          "paragraphs": [
+            "The labels were the cheapest kind you could buy in Stormwind. A loop of string, a scrap of card and enough room to write a number. One hung from a chair back and another from the handle of a cupboard. They caught the draught from the canal and turned together. Xuthar asked who had made the list. Folsom said he had.",
+            "Then he told the priest what his father had done in this house. He had gone down on his knees with a bucket after the family was killed. For a moment Xuthar saw the room from the level of the floor, the way the old man must have seen it, and could think of nothing kind or clever to say. Folsom seemed perfectly content with the silence. He opened a shutter. Water moved on the ceiling in long pale strips.",
+            "The money set aside for the estate had run out. The auction would pay what bills it could. Before the dealers took the goods, Xuthar could look through the crate beside them. He prized the lid up a finger’s breadth and caught a breath of air shut in there years ago. Folsom cut the loop from the lid and put its numbered tag into his pocket."
+          ]
+        },
+        {
+          "id": "x-nov29-eastvale-page",
+          "chapter": "Chapter 245 · The Portrait under the Lid",
+          "title": "The Portrait under the Lid",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Stormwind to Eastvale Logging Camp",
+          "questIds": [
+            74
+          ],
+          "paragraphs": [
+            "There was a family portrait in the crate, turned to face the boards. Xuthar set it against the wall so that for the duration of his search its painted occupants could look out of their own window. The rest of the things were wrapped in cloth grown powdery at the folds. When he lifted a ceramic vase, a piece of torn paper rose with it, clung to the base and fluttered down beside his boot.",
+            "At last the children had names. Giles found it hard to sit through a lesson. His elder sister Tilloa understood things quickly. Their father had plans for her marriage. The tutor’s attention moved away from the lessons as he wrote, lingering on one pupil until the reader wanted to turn his gaze aside. One spare practical detail gave Xuthar his next road. The family would spend the summer near the Eastvale Logging Camp.",
+            "By the time he found Marshal Haggard he could hear the sawyers from well down the road. The marshal held the torn edge between his thumb and forefinger. His sight was poor. Would the priest oblige him by reading it? Xuthar did. What had taken him moments to scan in the city took much longer spoken aloud in the presence of another man. He was glad of the distant, even stroke of the saws when he finished."
+          ]
+        },
+        {
+          "id": "x-nov29-begonia",
+          "chapter": "Chapter 246 · The Scarlet Begonia",
+          "title": "The Scarlet Begonia",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Eastvale · Haggard’s house",
+          "questIds": [
+            75
+          ],
+          "paragraphs": [
+            "Haggard knew the chest by touch. He described the latch with such precision that when Xuthar put his hand on it upstairs he might have been laying his fingers over the marshal’s. The bundle was where he said. The top papers had yellowed. A sheet folded deep among them had lost its ink in irregular patches, as if a tiny tide had washed across it.",
+            "On this day in the journal Stalvan had been giving Giles a history lesson. Tilloa had brought him a scarlet begonia. Xuthar read those lines once and then again, attending on the second reading to what she had actually done. She had come into the room. There had been a flower in her hand. She had given it to him. Everything about a secret understanding belonged to the man holding the pen.",
+            "Downstairs Haggard waited with two cups of water. Xuthar told him about the flower. On the edge of the table lay a curl of apple peel, still joined in one long ribbon. An ordinary person had stood here in an ordinary morning doing something with his hands. Tilloa had once been entitled to just such an unremarkable hour. Xuthar folded the page with a care that surprised him and left it beside the marshal’s cup."
+          ]
+        },
+        {
+          "id": "x-nov29-old-comrades",
+          "chapter": "Chapter 247 · The Marshal’s Drinking Companion",
+          "title": "The Marshal’s Drinking Companion",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Eastvale to the Scarlet Raven Tavern",
+          "questIds": [
+            78
+          ],
+          "paragraphs": [
+            "The cup had left a wet ring beside the faded paper. Haggard shifted the bundle away with the absent accuracy of the nearly blind. He had commanded the Stormwind Guard once, and in those days the man Xuthar knew as Tavernkeep Smitts had been good company over a drink. The old marshal remembered the sound of Smitts laughing so vividly that he let out a rusty little laugh himself. Take him the page, he said. See whether he remembers this too.",
+            "Xuthar went back into Duskwood by the same road that had once brought him there hungry, inexperienced and pleased to see a lamp. He knew the lamps individually now. There was one at the Scarlet Raven that smoked however often the wick was trimmed. He saw its black streak on the plaster as soon as he came in. Only last night he had come through this door from Gnomeregan, thinking he had never been so tired.",
+            "Smitts took the page in floury fingers. Halfway through the first line he left the counter and turned the little board on the street door. He pushed a bowl of potatoes out of the way to make room for the paper. Xuthar realised he had watched this man feed half of Darkshire without once wondering what else his hands had held."
+          ]
+        },
+        {
+          "id": "x-nov29-muddy-pages",
+          "chapter": "Chapter 248 · The Packet Smitts Kept",
+          "title": "The Packet Smitts Kept",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Darkshire · the Scarlet Raven and the Night Watch",
+          "questIds": [
+            79
+          ],
+          "paragraphs": [
+            "It was the mud that made the packet difficult to open. A little earth had dried between two sheets and, over the years, fastened them together. Smitts worked at the corner with the blunt edge of his thumbnail. He had been with Haggard when they investigated the murders. When other people were finished with these scraps he had kept them. Asked why, he glanced at the stubborn fold. He had thought that one day somebody might come in asking a question.",
+            "This part of the journal moved at a frightening speed. A touch in passing had made the writer certain that his affection was returned. Then Tilloa introduced the young man she meant to marry. To her Stalvan was her old tutor, a familiar figure from the household. On his page a perfectly intelligible meeting became humiliation and fraud. One could see, almost stroke by stroke, a man making an enemy for himself out of a girl who had gone on living her own life.",
+            "Smitts finally got the pages apart. A dry grain of earth rolled down the sheet and stopped against Xuthar’s cuff. He could feel the hard point of it against his wrist all the way across the square to Commander Ebonlocke. At her table he spread out the packet. Without any discussion they both moved their dirty fingers away from Tilloa’s name."
+          ]
+        },
+        {
+          "id": "x-nov29-ink-comparison",
+          "chapter": "Chapter 249 · The Bloodstained Hand",
+          "title": "The Bloodstained Hand",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Darkshire · the town hall",
+          "questIds": [
+            80
+          ],
+          "paragraphs": [
+            "Commander Althea Ebonlocke kept the last page between clean sheets. When she peeled them back, the stain was the old brown of a nail left in rain. The writing inside changed size as it ran down the page. The tutor had written of Tilloa’s engagement as if an agreement existed which she had broken. By the end he had written what he intended to do about it.",
+            "Althea had watched the man north of town for some time. She wanted to know whose hand this was. If she was to send anyone to that house it would mean an order, a name on the order and perhaps another death. She slid the paper back between the two clean sheets. Xuthar liked her very much for putting them there.",
+            "Daltry set his register beside it. He traced several letters in the air a hair’s breadth above the page. Xuthar had seen him do this over a dispute about a boundary stone and had nearly gone to sleep with impatience. Tonight the same slow movement made his heart thump. Beyond the open window the guard changed watch. A strap buckle knocked against an axe head as a woman took her place outside. Inside, a clerk moved the light by an inch and looked again."
+          ]
+        },
+        {
+          "id": "x-nov29-verdict",
+          "chapter": "Chapter 250 · The Distance across the Square",
+          "title": "The Distance across the Square",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Darkshire · Daltry to Commander Ebonlocke",
+          "questIds": [
+            97
+          ],
+          "paragraphs": [
+            "Daltry shut the book with one finger still keeping the place. Xuthar had been braced for a declaration. What he actually heard was the clerk clearing his throat and asking him to tell the commander at once. There was no doubt about the handwriting. The man who had signed into the town and the man who had put his rage on that page were one and the same.",
+            "The walk back ought to have taken no time at all. A woman was trying to steer a handcart through the door, and Xuthar stepped aside to help her over the sill. An apple jumped out, rolled almost to the gutter and was returned by a little boy with a face of tremendous solemnity. The priest waited until the cart had gone on its way. This was the town for whose protection a warrant was about to be given. He wanted very much to remember what it looked like doing its ordinary business.",
+            "When he reached Althea he gave the clerk’s answer in as few words as he could. She repeated it back to him. Then she stood up, went to the door and pointed out the road to the cottage. He had thought he might feel satisfaction when they finally had enough proof. What he felt was the weight of his staff as he picked it up."
+          ]
+        },
+        {
+          "id": "x-nov29-family-ring",
+          "chapter": "Chapter 251 · The House beyond the Last Lantern",
+          "title": "The House beyond the Last Lantern",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Manor Mistmantle to Madame Eva, Duskwood",
+          "questIds": [
+            98
+          ],
+          "paragraphs": [
+            "The last town lantern shone on an empty length of fence. Beyond it the road lost its colour. At Manor Mistmantle Xuthar could see light set well back from the cottage door, probably a lamp on a table. The roof sagged at one end. There was a tree close by, the kind people plant so they can sit in its shade when they are old. These small, domestic arrangements were the hardest things in the clearing to bear.",
+            "Stalvan came into view under the eaves. For a heartbeat Xuthar saw a schoolmaster arranging his mouth to correct a pupil. He planted his staff in the earth. The familiar prayer caught on a dry place in his throat. He drew breath and began again. Shadow answered him at the second asking, thick enough to blur the line between the ragged sleeve and the dark door behind it. Then the fight was on him, all weight and noise and the short space he had to keep between himself and the man. He missed his footing on a root, caught himself against the fence and felt a splinter enter his palm. When the clearing finally went quiet, the splinter still hurt. It was such a small pain to be left alive with.",
+            "The family ring was heavy for its size. Outside that house the world had a few words left to spare. In the photograph Hangrod Hunter and Bearminator are near the tree. Over another figure’s head hang two little letters, “ty”. Xuthar would gladly leave them there. Strangers had found a reason to thank one another at a place that had given them very little else.",
+            "Madame Eva moved the cards aside to make space for the ring. She held it a long time. Alyssa was in the next room, and this time it was her grandmother who called her in. On his way out Xuthar sat for a moment on the front step to take the splinter from his hand. Then he opened his book. In a clean space above the schoolmaster’s name he wrote two others, leaving enough room for each. Tilloa. Giles."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_112926_164450.webp",
+          "caption": "16:44:50 · Manor Mistmantle, Duskwood. A bare tree shades the cottage in Duskwood. Hangrod Hunter and Bearminator stand near the fence. A figure by the doorway says “ty”."
+        },
+        {
+          "id": "x-nov29-marys-mirror",
+          "chapter": "Chapter 252 · A Piece of Sky for Blind Mary",
+          "title": "A Piece of Sky for Blind Mary",
+          "kind": "fiction",
+          "sessionDate": "2026-11-29",
+          "place": "Tranquil Gardens Cemetery and Darkshire · a separate errand",
+          "questIds": [
+            177
+          ],
+          "paragraphs": [
+            "There is another thing in Xuthar’s notes for this day. It falls outside the Stalvan papers, on the back of a page marked with a little drawing of a star. Blind Mary once possessed a looking glass fine enough to count among her treasures. After the change that came over her, she had thrown it behind the barn. What she remembered next was a ghoul moving about there. People had seen the creature at Tranquil Gardens Cemetery.",
+            "Xuthar found the Insane Ghoul among the graves. While they struggled a hard edge caught the grey light, and after the creature fell he found the glass amongst its things. He wiped it on the inside of his sleeve. The surface showed the underside of his nose, a branch overhead and one eye opened much wider than he thought dignified. It made him laugh, here of all places. He hoped Mary had laughed at it once too.",
+            "Viktori Prism’Antras took it by the rim and tilted it up until the square of pale sky in the mirror filled the whole round frame. The gnome already had thoughts about the next piece of his instrument. There would be work enough for another day. Xuthar leaned over his shoulder for one more look. After so many hours bent over someone else’s handwriting, he had nearly forgotten how far a man could see by lifting his head."
+          ]
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -5092,7 +5322,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-nov28-darkshire-bed"
+      "latestChapterId": "x-nov29-marys-mirror"
     },
     {
       "id": "thorgar",
@@ -5247,5 +5477,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "28 November 2026 · Gnomeregan and the homeward road · Chapters 208–238 · Level 27"
+  "lastEditorialUpdate": "29 November 2026 · The Legend of Stalvan · Chapters 239–252 · Level 28"
 }

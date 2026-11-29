@@ -278,3 +278,127 @@ body[data-site-season="winter-veil"] .site-footer::before { content: ''; positio
 @media (max-width: 560px) { .wv-greeting { display: none; } .wv-ribbon-inner { justify-content: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .wv-snow { display: none; } .wv-snow i { animation: none; } .wv-snow-toggle { display: none; } }
 @media print { .wv-ribbon, .wv-snow, .wv-footer-wish { display: none !important; } }
+
+
+/* 2026-11-29 — compact editorial layout.
+   Preserve the fantasy artwork, seasonal shell, quest controls and book pagination. */
+@media screen {
+  :root { --site-width: 1360px; }
+  body[data-site-shell] { font-size: .9375rem; line-height: 1.65; }
+  body[data-site-shell] main { min-width: 0; text-align: left; }
+  body[data-site-shell] main :where(p,li,td,dd,h1,h2,h3) { overflow-wrap: break-word; }
+  body[data-site-shell] main :where(p,dd) { text-align: start; }
+  body[data-site-shell] .site-bar { min-height: 124px; }
+  body[data-site-shell] .site-crest { width: clamp(72px, 8vw, 112px); }
+  body[data-site-shell] .site-wordmark { font-size: clamp(1.75rem, 3.8vw, 3.55rem); }
+  body[data-site-shell] .site-navigation > a,
+  body[data-site-shell] .site-group > summary { padding-block: 11px; }
+  body[data-site-shell] .wv-ribbon-inner { min-height: 40px; }
+  body[data-site-shell] .wrap,
+  body[data-site-shell] .rd-wrap { width: min(var(--site-width), calc(100% - 48px)); max-width: var(--site-width); }
+  body[data-site-shell] .section { padding-block: 30px; }
+  body[data-site-shell] .page-header { padding-block: 30px 24px; margin-bottom: 22px; }
+  body[data-site-shell] .page-header h1,
+  body[data-site-shell] main:not(.book-main) > h1,
+  body[data-site-shell] .qm-page-head h1,
+  body[data-site-shell] .chronicle-hero h1,
+  body[data-site-shell] .cj-intro h1,
+  body[data-site-shell] .book-intro h1,
+  body[data-site-shell] .st-article-title h1,
+  body[data-site-shell] main .dw-feature h1,
+  body[data-site-shell] main .hero h1,
+  body[data-site-shell] main .xu-hero h1 { font-size: clamp(1.95rem, 3.35vw, 3.15rem); line-height: 1.12; }
+  body[data-site-shell] main :where(.section-head,.launcher-section-heading,.qm-section-header,.chronicle-section-heading,.cj-heading,.book-section-title,.ex-story-heading,.ex-gallery,.xql-intro,.st-act,.dw-feature) h2,
+  body[data-site-document] main h2 { font-size: clamp(1.35rem, 2.15vw, 1.95rem); line-height: 1.25; }
+  body[data-site-shell] main :where(.dw-feature,.ex-panel,.ex-chapter,.st-leaf,.gn-boss) h3 { font-size: clamp(1.1rem, 1.6vw, 1.4rem); line-height: 1.3; }
+  body[data-site-shell] .page-header p,
+  body[data-site-shell] .dw-feature p,
+  body[data-site-shell] .qm-page-head > p,
+  body[data-site-shell] .chronicle-hero p,
+  body[data-site-shell] .cj-intro p,
+  body[data-site-shell] .cj-summary,
+  body[data-site-shell] .xql-intro p { max-width: 100ch; margin-inline: 0; }
+  body[data-site-shell] .dw-feature { padding: clamp(16px, 2.1vw, 28px); margin-block: 16px; font-size: .9375rem; line-height: 1.65; }
+  body[data-site-shell] .dw-feature p { margin-block: 9px; }
+  body[data-site-shell] .dw-table th, body[data-site-shell] .dw-table td { font-size: .875rem; padding: 9px 10px; }
+  body[data-site-shell] .dw-stats { gap: 12px 24px; margin-block: 14px; }
+  body[data-site-shell] .dw-stats strong { font-size: 1.3rem; }
+  body[data-site-shell] .dw-update-card { padding: 15px; gap: 18px; margin-block: 15px; font-size: .9375rem; }
+  body[data-site-shell] .dw-update-card h2 { font-size: clamp(1.25rem, 1.8vw, 1.65rem); }
+  body[data-site-shell] .gn-cover h1,
+  body[data-site-shell] .home-hero.ex-hero h1,
+  body[data-site-shell] .duskwood-hero h1 { font-size: clamp(1.8rem, 3vw, 2.85rem); line-height: 1.12; }
+  body[data-site-shell] .gn-cover .gn-cover-copy > p:not(.eyebrow),
+  body[data-site-shell] .ex-hero-copy > p:not(.eyebrow) { font-size: .9375rem; line-height: 1.55; }
+  body[data-site-shell] .gn-cover-copy { padding: clamp(16px, 2.2vw, 30px); }
+  body[data-site-shell] .ex-dispatch { font-size: .9375rem; line-height: 1.65; margin-block: 18px; }
+  body[data-site-shell] .ex-dispatch-copy { padding: clamp(18px, 2.4vw, 32px); max-width: 940px; }
+  body[data-site-shell] .ex-dispatch h2 { font-size: clamp(1.35rem, 2.15vw, 1.95rem); }
+  body[data-site-shell] .ex-dispatch p { max-width: 88ch; }
+  /* Quest archive: denser cards, more columns on a wide monitor, intact filters. */
+  body[data-page="missions"][data-site-shell] .qm-page-head { padding: clamp(20px, 2.8vw, 36px); margin-block: 18px; }
+  body[data-page="missions"][data-site-shell] .qm-page-head h1 span { font-size: clamp(1.15rem, 2vw, 1.65rem); }
+  body[data-site-shell] .qm-stat { padding: 14px; }
+  body[data-site-shell] .qm-stat strong { font-size: clamp(1.5rem, 2.6vw, 2.15rem); }
+  body[data-site-shell] .qm-section { margin-bottom: 32px; }
+  body[data-site-shell] .qm-mission-grid, body[data-site-shell] .qm-episodes { gap: 12px; }
+  body[data-site-shell] .qm-mission-head { padding: 12px 14px 6px; gap: 8px; flex-wrap: wrap; }
+  body[data-site-shell] .qm-mission h3, body[data-site-shell] .qm-episode h3 { font-size: 1.16rem; line-height: 1.3; }
+  body[data-site-shell] .qm-mission-description { margin: 6px 14px 10px; font-size: .875rem; line-height: 1.55; }
+  body[data-site-shell] .qm-mission-goal, body[data-site-shell] .qm-mission-links,
+  body[data-site-shell] .qm-mission-id { margin-inline: 14px; }
+  body[data-site-shell] .qm-episode { padding: 15px; }
+  body[data-site-shell] .qm-field-section { padding: clamp(14px, 2vw, 24px); }
+  body[data-site-shell] .xql-section { width: min(var(--site-width), calc(100% - 48px)); padding: clamp(16px, 2.3vw, 30px); }
+  body[data-site-shell] .xql-quest { padding: 12px; }
+  /* Align journal and story text with the rest of the site, without stretching
+     continuous prose to the full width of a large monitor. */
+  body[data-site-shell] .cj-journal { padding: 24px 0 56px; }
+  body[data-site-shell] .cj-intro { padding-block: 18px 22px; }
+  body[data-site-shell] .cj-day { padding-block: 25px 20px; }
+  body[data-site-shell] .cj-summary { margin-block: 12px 18px; line-height: 1.65; }
+  body[data-site-shell] .cj-stops li { margin-bottom: 14px; }
+  body[data-site-shell] .cj-stops p { max-width: 100ch; font-size: .9375rem; line-height: 1.6; }
+  body[data-site-shell] .cj-day .cj-dispatches > section { width: 100%; max-width: none; margin-inline: 0; }
+  body[data-site-shell] .chronicle-hero { padding-block: 30px 22px; }
+  body[data-site-document] main { width: min(var(--site-width), calc(100% - 48px)); padding-block: 26px; }
+  body[data-site-document] main .lead { font-size: 1rem; max-width: 100ch; }
+  body[data-site-document] main .story-section { padding-block: 26px; }
+  body[data-site-document] main .story-section p,
+  body[data-site-document] main .story-section h2,
+  body[data-site-document] main .ex-chapter > p,
+  body[data-site-document] main .ex-chapter > h2 { max-width: 100ch; margin-inline: 0; text-align: start; }
+  body[data-site-document] main .ex-chapter,
+  body[data-site-document] main .ex-story-heading { max-width: none; margin-inline: 0; padding-block: 24px; }
+  body[data-site-document] main .ex-chapter > p:not(.eyebrow) { font-size: .9375rem; line-height: 1.7; margin-block: 14px; }
+  body[data-site-document] main .ex-chapter > .eyebrow { margin-inline: 0; }
+  body[data-site-document] main .ex-panel p { max-width: 100ch; }
+  body[data-site-document] main .ex-panel table { font-size: .875rem; }
+  body[data-site-shell] .st-reading { width: min(var(--site-width), calc(100% - 48px)); padding-block: 28px 50px; }
+  body[data-site-shell] .st-article-title,
+  body[data-site-shell] .st-act, body[data-site-shell] .st-colophon { max-width: 66rem; margin-inline: 0; }
+  body[data-site-shell] .st-article-title > p:last-child,
+  body[data-site-shell] .st-act-intro { font-size: 1.05rem; }
+  body[data-site-shell] .st-act, body[data-site-shell] .st-colophon { margin-top: 28px; }
+  body[data-site-shell] .st-leaf { padding-block: 14px; }
+  body[data-site-shell] .st-contents { justify-content: flex-start; }
+  body[data-site-shell] .book-copy h2 { font-size: clamp(1.75rem, 3.5vw, 3rem); }
+  body[data-site-shell] .book-intro { padding-block: 30px; }
+  /* Keep the actual book spreads and image aspect ratios unchanged. */
+  @media (min-width: 1180px) {
+    body[data-site-shell] .qm-mission-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    body[data-site-shell] { font-size: 1rem; }
+    body[data-site-shell] .wrap, body[data-site-shell] .rd-wrap,
+    body[data-site-shell] .xql-section, body[data-site-shell] .st-reading,
+    body[data-site-document] main { width: calc(100% - 28px); }
+    body[data-site-shell] .site-bar { min-height: 94px; }
+    body[data-site-shell] .site-crest { width: clamp(44px, 13vw, 78px); }
+    body[data-site-shell] .site-wordmark { font-size: clamp(1.18rem, 4.5vw, 2.15rem); }
+    body[data-site-shell] .dw-feature, body[data-site-shell] .ex-dispatch-copy { padding: 17px; }
+    body[data-site-shell] .qm-mission-description, body[data-site-shell] .cj-stops p { font-size: .9375rem; }
+    body[data-site-shell] .gn-cover-copy { padding: 18px; }
+    body[data-site-shell] .cj-day .cj-dispatches > section { width: 100%; }
+  }
+}

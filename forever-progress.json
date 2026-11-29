@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1795906301,
+  "exportedAt": 1795915232,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1795906301,
+      "checkedAt": 1795915232,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1795906301,
+          "snapshotAt": 1795915232,
           "inProgressCount": 16,
           "completedCount": 292,
           "inProgress": [
@@ -712,7 +712,7 @@
               "briefing": "Stalvan, eh? Let me check the town registry. Stalvan. . .Stalvan. . .let's see. Ah, here we go! I have a record of a…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 68,
@@ -721,7 +721,7 @@
               "briefing": "You find a Dusty Unsent Letter in the old footlocker.",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 71,
@@ -1315,7 +1315,7 @@
               "briefing": "My Gnomish friend, Cog, has promised to help me build a device which will let me peer towards the stars. A truth exists, beyond…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 175,
@@ -1324,7 +1324,7 @@
               "briefing": "According to Cog's blueprint, what I need now is a way to reflect light. I remember a woman by the name of Mary who…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 176,
@@ -1468,7 +1468,7 @@
               "briefing": "Although the cover of this book is marred by scratches and caked with mud, the words \"The History of Stormwind\" can still be read…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 343,
@@ -1657,7 +1657,7 @@
               "briefing": "Xuthar. If you don't mind a long journey then I have a task for you, to again help Stormwind fill its library. The old…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 783,
@@ -1720,7 +1720,7 @@
               "briefing": "Wha.. What happened? The last thing I remember is being captured by a group of dark iron dwarves, beaten to within an inch of…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2922,
@@ -1729,7 +1729,7 @@
               "briefing": "When our beloved city Gnomeregan fell, a rogue spark must have jolted my poor creation, Techbot. It once aided me and my associates with…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2923,
@@ -1738,7 +1738,7 @@
               "briefing": "Tinkmaster Overspark is very upset with the fate of his mechanical creation, Techbot. I remember Techbot as a kind and helpful tool for the…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2924,
@@ -1747,7 +1747,7 @@
               "briefing": "A nigh-universal mechanical component--the essential artificial--was of great use to the tinkers and smiths of Gnomeregan. But during the frantic exodus from our city,…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2927,
@@ -1756,7 +1756,7 @@
               "briefing": "You don't think I was always bald, do you? No sir! It was the radiation leak in Gnomeregan that caused this tragic hair loss.…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2928,
@@ -1765,7 +1765,7 @@
               "briefing": "It's terrible, Xuthar. We are not going to have enough parts to get our fleet of gyrodrillmatic excavationators to Dun Morogh. What we need…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2929,
@@ -1774,7 +1774,7 @@
               "briefing": "I trusted Thermaplugg, {race}. Never did I expect that he would betray me and the entire gnomish people. And for what? Power? Wealth? All…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2930,
@@ -1783,7 +1783,7 @@
               "briefing": "When we fled Gnomeregan, we left so much data behind! Vitally important data! I need the data on a prismatic punch card, from a…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2951,
@@ -1792,7 +1792,7 @@
               "briefing": "This contraption stands out amongst the gnomes holding out against the madness outside the room. A small plaque on the device reads \"The Sparklematic…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2952,
@@ -1801,7 +1801,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 3103,
@@ -1855,7 +1855,7 @@
               "briefing": "This contraption stands out amongst the gnomes holding out against the madness outside the room. A small plaque on the device reads \"The Sparklematic…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 4602,
@@ -1864,7 +1864,7 @@
               "briefing": "This contraption stands out amongst the gnomes holding out against the madness outside the room. A small plaque on the device reads \"The Sparklematic…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 4605,
@@ -1873,7 +1873,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 4606,
@@ -1882,7 +1882,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 5261,
@@ -2008,7 +2008,7 @@
               "briefing": "Have you brought something to add to our collection?",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 79092,
@@ -2404,7 +2404,7 @@
               "briefing": "Travel to Lakeshire and personally inform Dorin Songblade what became of his brother within the Excavation Sites.",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 95810,
@@ -2962,7 +2962,7 @@
               "briefing": "With titan-like inscriptions like that on its facets, nothing less than Ironforge's Hall of Explorers is the right place to bring it. I'd like…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 99127,
@@ -3019,32 +3019,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            67,
-            68,
-            174,
-            175,
-            337,
-            538,
-            2904,
-            2922,
-            2923,
-            2924,
-            2927,
-            2928,
-            2929,
-            2930,
-            2951,
-            2952,
-            4601,
-            4602,
-            4605,
-            4606,
-            79091,
-            95795,
-            98824
-          ],
-          "comparedWithSnapshotAt": 1795882408,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1795906301,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3060,7 +3036,7 @@
         "achievements": {
           "trackedCount": 22
         },
-        "profileCheckedAt": 1795906301
+        "profileCheckedAt": 1795915232
       }
     }
   ],

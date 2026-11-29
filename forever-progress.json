@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1795967993,
+  "exportedAt": 1795969099,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1795967993,
+      "checkedAt": 1795969099,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1795967993,
+          "snapshotAt": 1795969099,
           "inProgressCount": 15,
           "completedCount": 303,
           "inProgress": [
@@ -737,7 +737,7 @@
               "briefing": "Oh my! Must have missed this the first time. In the registry, right beneath the first address for Stalvan there's another one listed, only…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 70,
@@ -746,7 +746,7 @@
               "briefing": "The name Stalvan rings a bell. I remember now. Many years back, on a stormy night, a messenger came in, seeking refuge for the…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 71,
@@ -764,7 +764,7 @@
               "briefing": "My father was the caretaker of the estate long before I was. He had to mop the blood up after the massacre. But that's…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 74,
@@ -773,7 +773,7 @@
               "briefing": "Inside the crate you find various objects: musty heirlooms, a family portrait, a few hunting trophies and some old books. Near the bottom, underneath…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 75,
@@ -782,7 +782,7 @@
               "briefing": "There was a bundle of parchments in the chest upstairs when I moved into this place. I looked at them once when I first…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 76,
@@ -800,7 +800,7 @@
               "briefing": "I know of someone who might be able to assist you. Back when I was leading the Stormwind Guard, we used to get drinks…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 79,
@@ -809,7 +809,7 @@
               "briefing": "I followed the legend of that Stalvan character for years. When those visiting nobles were slaughtered a few years back I went with Haggard…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 80,
@@ -818,7 +818,7 @@
               "briefing": "I have had my eye on that creep, Stalvan, for quite sometime. But if this page was written by the same hand it proves…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 83,
@@ -944,7 +944,7 @@
               "briefing": "Let Commander Ebonlocke know immediately that the handwriting matched, Xuthar! Her suspicions were correct!",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98,
@@ -953,7 +953,7 @@
               "briefing": "Stalvan Mistmantle led a life of depravity. Innocent victims died by his hand. Undoubtedly he is guilty of countless crimes. Now the lunatic threatens…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 102,
@@ -1439,7 +1439,7 @@
               "briefing": "The looking glass was one of my finest treasures until. . .the incident. After that happened, I discarded it behind the barn. There was…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 178,
@@ -3125,20 +3125,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            69,
-            70,
-            72,
-            74,
-            75,
-            78,
-            79,
-            80,
-            97,
-            98,
-            177
-          ],
-          "comparedWithSnapshotAt": 1795915232,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1795967993,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3154,7 +3142,7 @@
         "achievements": {
           "trackedCount": 22
         },
-        "profileCheckedAt": 1795967993
+        "profileCheckedAt": 1795969099
       }
     }
   ],

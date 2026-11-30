@@ -1,0 +1,60 @@
+/* Type and columns for the Wailing Caverns field guide. */
+.wc-guide .wc-route {
+  display: grid;
+  gap: .85rem;
+  padding-inline-start: 1.65rem;
+  line-height: 1.65;
+}
+.wc-route li::marker { color: #ebcb93; }
+.wc-route strong, .wc-quests dt { color: #f2d8ab; }
+.wc-guide .wc-quests {
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) minmax(0, 68ch);
+  gap: 0 1.5rem;
+  margin-block: 1rem 0;
+}
+.wc-quests dt, .wc-quests dd {
+  margin: 0;
+  padding-block: .9rem;
+  border-top: 1px solid #8e9b833d;
+}
+.wc-quests dt { font-weight: 650; }
+.wc-quests dd { line-height: 1.65; }
+.wc-guide .gn-boss h3 { margin-bottom: .15rem; }
+.wc-guide .gn-boss .wc-place { margin-top: 0; color: #c3d3c3; font-size: .875rem; }
+.wc-guide .wc-note { margin-top: 1.5rem; }
+.wc-guide .ex-chapter > h3 { margin-top: 0; font-size: clamp(1.35rem, 2.1vw, 1.8rem); }
+.wc-guide .ex-chapter > .ex-photo { margin-top: 1.15rem; }
+.wc-guide .ex-photo figcaption { line-height: 1.5; }
+body[data-site-document] .wc-guide .ex-panel > p,
+body[data-site-document] .wc-guide .ex-chapter > p { max-width: 77ch; font-size: 1rem; line-height: 1.7; }
+@media (min-width: 68rem) {
+  body[data-site-document] .wc-guide .ex-chapter:has(> .ex-photo) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 0 clamp(1.5rem, 3.5vw, 3rem);
+    align-content: start;
+  }
+  .wc-guide .ex-chapter:has(> .ex-photo) > :is(h3, p) { grid-column: 1; }
+  .wc-guide .ex-chapter > .ex-photo { grid-area: 1 / 2 / span 3; align-self: center; margin: 0; }
+}
+@media (max-width: 43rem) {
+  .wc-guide .wc-quests { display: block; }
+  .wc-quests dt { padding-bottom: .25rem; }
+  .wc-quests dd { padding-top: 0; border-top: 0; }
+}
+
+body[data-site-document] main .wc-index-card {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  min-height: 0;
+  background: linear-gradient(110deg, #1d312c, #111e25);
+}
+.wc-index-card::after { display: none; }
+.wc-index-card img { display: block; width: 100%; height: auto; border-radius: .4rem; }
+@media (max-width: 46rem) {
+  body[data-site-document] main .wc-index-card { grid-template-columns: minmax(0, 1fr); }
+  .wc-index-card > a { grid-row: 1; }
+}

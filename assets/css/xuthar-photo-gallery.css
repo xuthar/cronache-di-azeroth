@@ -48,3 +48,29 @@ body[data-page="gallery"] .xg-main{min-height:60vh}
  .xg-tabs a{flex:1;text-align:center}
  .xg-photo-details>p{min-height:0}
 }
+
+/* Each chapter of an expedition is an ordered set of complete frames. */
+.xg-album-index { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-block: 1rem 1.8rem; }
+.xg-album-index a { padding-block: .35rem; color: #f4d8ab; font-size: .9375rem; text-underline-offset: .22em; }
+.xg-album-part { margin: 0 0 2.4rem; scroll-margin-top: 1rem; }
+.xg-album-part .xg-part-title { font: 500 clamp(1.25rem, 2vw, 1.65rem)/1.25 Georgia, serif; color: #f3dfbf; margin: 0 0 .85rem; }
+.xg-photo-grid { align-items: stretch; }
+.xg-photo-card, .xg-photo-details { display: flex; flex-direction: column; }
+.xg-photo-details { flex: 1; }
+.xg-photo-details :is(h3, h4) { font: 500 1.18rem/1.26 Georgia, serif; margin: .45rem 0; color: #ffead1; }
+.xg-photo-details > p { font-size: .9375rem; line-height: 1.5; margin: 0 0 1rem; min-height: 0; }
+.xg-photo-details .xg-photo-meta { font-size: .8125rem; letter-spacing: .035em; }
+.xg-photo-actions { margin-top: auto; }
+.xg-photo-actions a { font-size: .875rem; }
+@media (min-width: 1051px) {
+  .xg-album-part .xg-photo-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xg-album-part .xg-photo-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .xg-album-part .xg-photo-grid:has(> :nth-child(5):last-child) > figure { grid-column: span 2; }
+  .xg-album-part .xg-photo-grid:has(> :nth-child(5):last-child) > figure:nth-child(-n+2) { grid-column: span 3; }
+}
+@media (min-width: 666px) and (max-width: 1050px) {
+  .xg-album-part .xg-photo-grid:has(> :nth-child(5):last-child) > figure:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 665px) {
+  .xg-photo-details > p { font-size: 1rem; }
+}

@@ -644,5 +644,61 @@ plans.push({
     }
   ]
 });
+plans.push({
+  "date": "2026-11-30",
+  "day": "Monday, 30 November",
+  "title": "Two Knocks for Home",
+  "place": "The harbour · The Barrens · Lushwater Oasis · Wailing Caverns · Dreamer’s Rock",
+  "level": "Wailing Caverns complete",
+  "summary": "A misty quay gives way to dry grass, then to water under the earth. Xuthar, Carro Steelcave and Broken Tooth follow the four Fanglords to the Disciple of Naralex and stand together when Mutanus comes ashore.",
+  "reportUrl": "chronicle.html#wailing-caverns-2026-11-30",
+  "reportLabel": "Live Chronicle · the rescue at Dreamer’s Rock",
+  "bookUrl": "book.html?character=xuthar#x-nov30-harbour",
+  "bookLabel": "The Last Witness · Chapters 253–266",
+  "photo": "assets/images/screenshots/WoWScrnShot_113026_220520.jpg",
+  "photoCaption": "22:05:20 · Mutanus surfaces opposite Xuthar, Carro and Broken Tooth at Dreamer’s Rock.",
+  "stops": [
+    {
+      "time": "20:28:09",
+      "title": "The harbour in the mist",
+      "description": "On a wooden quay the priest and the hunter watch the water. A torch and a low awning frame the first photograph of the evening."
+    },
+    {
+      "time": "21:28:14–21:32:21",
+      "title": "Grassland, rune and cavern mouth",
+      "description": "Carro and Broken Tooth meet Xuthar among the plainstriders. The three pass a green-marked stone and stop on the pale rock below the cavern entrance."
+    },
+    {
+      "time": "21:34:37–21:37:56",
+      "title": "Eggs above the Screaming Gully",
+      "description": "An Evolving Ectoplasm blocks the first passage. By 21:36:28 Lady Anacondra lies among the purple clutches. The path carries the party across a narrow bridge into a forest of stone columns."
+    },
+    {
+      "time": "21:42:06–21:45:23",
+      "title": "Cobrahn and the shell of Kresh",
+      "description": "Xuthar stands inside Cobrahn’s torch circle beside the fallen Fanglord and a python. Less than a minute later he pauses beside Kresh before following the others into the eastern passages."
+    },
+    {
+      "time": "21:48:57–21:52:08",
+      "title": "Pythas and the thunder lizard",
+      "description": "Across the amber circle of Lord Pythas, the priest can see Carro and his cat. In the next chamber Skum’s blue spines tower above Xuthar."
+    },
+    {
+      "time": "21:56:00–21:56:12",
+      "title": "Serpentis and Verdan",
+      "description": "Two photographs taken twelve seconds apart preserve the stillness after the fights. Lord Serpentis lies inside his circle and the enormous Verdan sprawls across the rock beyond."
+    },
+    {
+      "time": "22:01:47–22:03:56",
+      "title": "The Disciple takes the lead",
+      "description": "A ravager lies on the ledge where Xuthar faces the Disciple of Naralex. At Dreamer’s Rock the tauren begins the ritual. Carro and Broken Tooth meet the serpents at the edge of the platform."
+    },
+    {
+      "time": "22:05:20–22:06:10",
+      "title": "Mutanus and the last ripple",
+      "description": "Mutanus surfaces opposite the friends at 22:05:20. By 22:06:07 he lies at the water’s edge. The final frame three seconds later closes the Wailing Caverns victory."
+    }
+  ]
+});
 return plans;
 })();

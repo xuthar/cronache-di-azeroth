@@ -280,6 +280,29 @@
   }
 ]);
   photos.unshift({"time": "16:44:50", "title": "Outside the Mistmantle cottage", "src": "assets/images/screenshots/WoWScrnShot_112926_164450.webp", "desc": "A bare tree shades the cottage in Duskwood. Hangrod Hunter and Bearminator stand near the fence. A figure by the doorway says “ty”.", "anchor": "stalvan-164450", "group": "stalvan", "dateLabel": "29 Nov"});
+  photos.unshift(...[
+    {"time": "20:28:09", "title": "The last plank before the sea", "desc": "A torch burns above the quay. Xuthar and Carro stand beside two barrels, looking out over a harbour grey with mist.", "src": "assets/images/screenshots/WoWScrnShot_113026_202809.jpg", "anchor": "wailing-caverns-202809", "group": "wailing-caverns", "dateLabel": "30 Nov", "part": {"id": "wc-the-approach", "title": "The harbour and the oasis"}},
+    {"time": "21:28:14", "title": "Company on the Barrens road", "desc": "A long-legged plainstrider has the grass to itself until Xuthar, Carro and Broken Tooth come up beside it.", "src": "assets/images/screenshots/WoWScrnShot_113026_212814.jpg", "anchor": "wailing-caverns-212814", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:31:38", "title": "The green mark", "desc": "A curved rune shines on a dark stone. Carro and Broken Tooth wait at its foot while Xuthar comes up the slope.", "src": "assets/images/screenshots/WoWScrnShot_113026_213138.jpg", "anchor": "wailing-caverns-213138", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:32:21", "title": "The mouth in the hillside", "desc": "Two torches light the pale rock below the cavern mouth. The friends pause together among ferns and roots.", "src": "assets/images/screenshots/WoWScrnShot_113026_213221.jpg", "anchor": "wailing-caverns-213221", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:34:37", "title": "A patch of moving blue", "desc": "Farther down the green passage, an Evolving Ectoplasm catches the light. Xuthar looks along the tunnel towards his companions.", "src": "assets/images/screenshots/WoWScrnShot_113026_213437.jpg", "anchor": "wailing-caverns-213437", "group": "wailing-caverns", "dateLabel": "30 Nov", "part": {"id": "wc-western-passages", "title": "Anacondra and the western passages"}},
+    {"time": "21:36:28", "title": "Anacondra and the clutches", "desc": "Lady Anacondra lies at Xuthar’s feet. Nests of purple eggs crowd her torchlit shelf above the water.", "src": "assets/images/screenshots/WoWScrnShot_113026_213628.jpg", "anchor": "wailing-caverns-213628", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:36:33", "title": "A bridge with no parapet", "desc": "Five seconds later the view turns across the natural bridge. Torches trace a narrow path among ledges on either side.", "src": "assets/images/screenshots/WoWScrnShot_113026_213633.jpg", "anchor": "wailing-caverns-213633", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:37:56", "title": "Between the stone teeth", "desc": "Columns of dark stone break up the party’s silhouettes. A Deviate Viper lies on the floor of the passage.", "src": "assets/images/screenshots/WoWScrnShot_113026_213756.jpg", "anchor": "wailing-caverns-213756", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:42:06", "title": "Cobrahn’s circle", "desc": "Lord Cobrahn and a striped python lie among the upright torches. Xuthar stands just inside the ring.", "src": "assets/images/screenshots/WoWScrnShot_113026_214206.jpg", "anchor": "wailing-caverns-214206", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:42:53", "title": "The shell of Kresh", "desc": "Pale ridges rise from Kresh’s blue shell. Xuthar has come close enough to stand in its shadow.", "src": "assets/images/screenshots/WoWScrnShot_113026_214253.jpg", "anchor": "wailing-caverns-214253", "group": "wailing-caverns", "dateLabel": "30 Nov", "part": {"id": "wc-eastern-coils", "title": "Kresh and the eastern coils"}},
+    {"time": "21:45:23", "title": "A bend in the eastern tunnels", "desc": "The path curves past mushrooms and a small flame. Carro’s party is already at the far end of the green passage.", "src": "assets/images/screenshots/WoWScrnShot_113026_214523.jpg", "anchor": "wailing-caverns-214523", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:48:57", "title": "Pythas in the torchlight", "desc": "Xuthar stands beside the fallen Lord Pythas. Across the circle, Carro Steelcave and Broken Tooth are picked out in amber light.", "src": "assets/images/screenshots/WoWScrnShot_113026_214857.jpg", "anchor": "wailing-caverns-214857", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:52:08", "title": "Skum’s blue spines", "desc": "Skum’s thick plates and turquoise spines fill the chamber. Beside the thunder lizard, the priest looks very small.", "src": "assets/images/screenshots/WoWScrnShot_113026_215208.jpg", "anchor": "wailing-caverns-215208", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:56:00", "title": "The fourth Fanglord", "desc": "Xuthar stands by Lord Serpentis inside a ring of flames. A blue serpent lies curled on the stone.", "src": "assets/images/screenshots/WoWScrnShot_113026_215600.jpg", "anchor": "wailing-caverns-215600", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "21:56:12", "title": "Verdan the Everliving", "desc": "Dark limbs and red-veined roots lie across the floor. Verdan’s enormous body almost hides the two travellers.", "src": "assets/images/screenshots/WoWScrnShot_113026_215612.jpg", "anchor": "wailing-caverns-215612", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "22:01:47", "title": "The Disciple on the ledge", "desc": "A Deviate Ravager lies at Xuthar’s heels as he faces the Disciple of Naralex. Beyond them the ledge drops into darkness.", "src": "assets/images/screenshots/WoWScrnShot_113026_220147.jpg", "anchor": "wailing-caverns-220147", "group": "wailing-caverns", "dateLabel": "30 Nov", "part": {"id": "wc-dreamers-rock", "title": "The ritual at Dreamer’s Rock"}},
+    {"time": "22:03:16", "title": "The way to Dreamer’s Rock", "desc": "Under hanging roots, the party fans out across the cavern floor. Warm lights gather around the rock ahead.", "src": "assets/images/screenshots/WoWScrnShot_113026_220316.jpg", "anchor": "wailing-caverns-220316", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "22:03:56", "title": "Hold the circle", "desc": "Green light winds around the Disciple as moccasins reach the platform. Broken Tooth and Carro hold the near side.", "src": "assets/images/screenshots/WoWScrnShot_113026_220356.jpg", "anchor": "wailing-caverns-220356", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "22:05:20", "title": "Mutanus comes to shore", "desc": "Xuthar, Carro and Broken Tooth face the pale, red-finned Mutanus across the water. The Disciple’s green spell is still alight.", "src": "assets/images/screenshots/WoWScrnShot_113026_220520.jpg", "anchor": "wailing-caverns-220520", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "22:06:07", "title": "At the water’s edge", "desc": "The great murloc is down at the lip of the platform. The friends stand between the fallen shapes and the line of torches.", "src": "assets/images/screenshots/WoWScrnShot_113026_220607.jpg", "anchor": "wailing-caverns-220607", "group": "wailing-caverns", "dateLabel": "30 Nov"},
+    {"time": "22:06:10", "title": "The name above the water", "desc": "Three seconds later the pale flank and red fins are clear under Mutanus’s name. Carro and Broken Tooth are still beside Xuthar.", "src": "assets/images/screenshots/WoWScrnShot_113026_220610.jpg", "anchor": "wailing-caverns-220610", "group": "wailing-caverns", "dateLabel": "30 Nov"}
+  ]);
   const groups = [
     {id:"xuthar-day-one-photos",label:"DAY ONE · 5 NOVEMBER 2026",heading:"From Northshire to Stormwind and Home",kind:"day1",note:"Twenty-four original Full HD screenshots"},
     {id:"xuthar-day-two-photos",label:"DAY TWO · 6 NOVEMBER 2026",heading:"Crystal Lake, the River & the Woods",kind:"day2",note:"Seven original Full HD screenshots"},
@@ -292,6 +315,7 @@
   groups.unshift({id:"duskwood-roads-photos",label:"21–22 NOVEMBER 2026 · LEVEL 25",heading:"The Roads Beyond Darkshire",kind:"duskwood-roads",note:"Seventeen original 1920×1080 photographs · Late 21 November and morning 22 November"});
   groups.unshift({id:"gnomeregan-photos",label:"28 November 2026 · Dungeon victory",heading:"Gnomeregan · The last bell",kind:"gnomeregan",note:"Thirty original 1920 × 1080 photographs · 19:49:15–22:47:03 · Xuthar, Carro Steelcave and Broken Tooth"});
   groups.unshift({id:"stalvan-photos",label:"29 November 2026 · Duskwood",heading:"The Legend of Stalvan",kind:"stalvan",note:"An original 1920 × 1080 photograph outside the Mistmantle cottage"});
+  groups.unshift({id:"wailing-caverns-photos",label:"30 November 2026 · The Barrens",heading:"Wailing Caverns · Two knocks for home",kind:"wailing-caverns",note:"21 original Full HD photographs · 20:28:09–22:06:10"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -307,7 +331,7 @@
   header.append(
     make("p","xg-eyebrow","CHRONICLES OF AZEROTH · XUTHAR MORVAYNE"),
     make("h1","","The Photographic Chronicle"),
-    make("p","xg-intro","Real moments, preserved in full. Every thumbnail comes from an original Full HD gameplay screenshot, never from a stretched collage. The latest photograph finds Xuthar at the cottage in Duskwood. The previous collection follows the expedition to Gnomeregan. Open each image for the complete file.")
+    make("p","xg-intro","From the Northshire road to Dreamer’s Rock, these are Xuthar’s photographs as he took them. Choose a collection or open a frame at its original resolution.")
   );
   const stats=make("div","xg-summary");
   for(const [number,label] of [[photos.length,"Gameplay photographs"],[groups.length,"Travel collections"]]){
@@ -319,6 +343,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#wailing-caverns-photos","Wailing Caverns · 30 Nov"],
     ["#stalvan-photos","Stalvan · 29 Nov"],
     ["#gnomeregan-photos","Gnomeregan · 28 Nov"],
     ["#duskwood-roads-photos","Duskwood Roads · 21–22 Nov"],
@@ -339,8 +364,32 @@
     const titles=make("div","");
     titles.append(make("span","xg-eyebrow",group.label),make("h2","",group.heading));
     sectionHead.append(titles,make("p","",group.note));
-    const grid=make("div","xg-photo-grid");
-    for(const [i,p] of photos.filter(x=>x.group===group.kind).entries()){
+    section.append(sectionHead);
+    const collection = photos.filter(photo => photo.group === group.kind);
+    const parts = collection.filter(photo => photo.part).map(photo => photo.part);
+    let grid;
+    if (parts.length) {
+      const index = make("nav", "xg-album-index");
+      index.setAttribute("aria-label", group.heading + " album sections");
+      for (const part of parts) {
+        const link = make("a", "", part.title);
+        link.href = "#" + part.id;
+        index.append(link);
+      }
+      section.append(index);
+    } else {
+      grid = make("div", "xg-photo-grid");
+      section.append(grid);
+    }
+    for (const [i,p] of collection.entries()) {
+      if (p.part) {
+        const part = make("section", "xg-album-part");
+        part.id = p.part.id;
+        const heading = make("h3", "xg-part-title", p.part.title);
+        grid = make("div", "xg-photo-grid");
+        part.append(heading, grid);
+        section.append(part);
+      }
       const card=make("figure","xg-photo-card");
       if(p.anchor)card.id=p.anchor;
       const anchor=make("a","xg-photo-view");
@@ -363,18 +412,18 @@
       const meta=(p.dateLabel||label[group.kind]||"Azeroth")+" · "+p.time;
       caption.append(
         make("span","xg-photo-meta",String(i+1).padStart(2,"0")+" · "+meta),
-        make("h3","",p.title),
+        make(parts.length ? "h4" : "h3","",p.title),
         make("p","",p.desc)
       );
       const actions=make("div","xg-photo-actions");
-      const full=make("a","xg-original-link","View full size ↗");
+      const full=make("a","xg-original-link","View full size");
       full.href=p.src;full.target="_blank";full.rel="noopener noreferrer";
       const save=make("a","xg-save-link","Save original");
       save.href=p.src;save.download=p.src.split("/").pop();
       actions.append(full,save);caption.append(actions);
       card.append(anchor,caption);grid.append(card);
     }
-    section.append(sectionHead,grid);wrap.append(section);
+    wrap.append(section);
     if (group.kind === "gnomeregan") {
       const previous = make("div", "xg-expedition-archive");
       previous.id = "previous-expedition-albums";

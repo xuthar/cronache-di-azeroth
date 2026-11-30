@@ -4,13 +4,13 @@
   "realm": "Forever EU · RP PvE",
   "status": "finished",
   "statusConfirmed": true,
-  "zone": "Duskwood",
-  "location": "Manor Mistmantle · Darkshire",
+  "zone": "The Barrens",
+  "location": "Wailing Caverns · Dreamer’s Rock",
   "coordinates": null,
-  "activity": "Level 28 · Stalvan defeated and the Mistmantle family ring returned to Madame Eva",
-  "reportedOn": "2026-11-29",
-  "updatedAt": "2026-11-29T16:59:53+01:00",
-  "note": "Player-confirmed completion and original cottage photograph. The EU profile verifies all thirteen stages and level 28.",
+  "activity": "Xuthar and Carro defeated Mutanus and completed the Wailing Caverns",
+  "reportedOn": "2026-11-30",
+  "updatedAt": "2026-11-30T22:06:10+01:00",
+  "note": "Expedition completion reported by Xuthar. The last original frame shows the fallen Mutanus at Dreamer’s Rock.",
   "level": 28,
-  "statusLabel": "INVESTIGATION COMPLETE"
+  "statusLabel": "EXPEDITION COMPLETE"
 }

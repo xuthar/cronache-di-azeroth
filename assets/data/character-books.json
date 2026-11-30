@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -9,7 +9,7 @@
       "subtitle": "The Book of Forgotten Names",
       "name": "Xuthar Morvayne",
       "class": "Human · Shadow Priest",
-      "status": "living-novel-stalvan-level28",
+      "status": "living-novel-wailing-caverns",
       "priority": "main",
       "dossier": "xuthar.html",
       "cover": "assets/images/gallery/stormwind-midnight.jpg",
@@ -5309,6 +5309,230 @@
           ]
         },
         {
+          "id": "x-nov30-harbour",
+          "chapter": "Chapter 253 · The Knot in the String",
+          "title": "The Knot in the String",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The harbour",
+          "paragraphs": [
+            "The harbour sold a remarkable variety of things to people who were standing still. By the time the mist swallowed the far end of the pier, Xuthar had refused a fishhook, a flask of something blue and a small boy’s earnest offer to guard his boots. Carro bought an apple. The boy looked so disappointed that the dwarf hired him to eat half of it. They sat on the edge of the boards with their legs hanging over the water, a splendid commercial success on both sides.",
+            "A woman coiling rope beneath the quay rapped twice on a piling. Somewhere out in the grey came two answering knocks. A load swung overhead and settled safely on the dock. “You can shout your throat raw in fog,” she told Xuthar when she saw him listening. “Wood travels through wood.” She took up the slack with her hands. The two people at either end of the rope had gone back to work before he could decide which of them to thank for the lesson.",
+            "He had bound his ledger shut with a piece of sailmaker’s twine. One end had gone stiff with old candle wax. He wound it around his finger while he watched the place where the boat ought to appear. Yesterday he had put away the writings of a schoolmaster. Some of those sentences remained so clear in his memory that he felt he had carried the house at Mistmantle down to the sea on his back. He could have used a day with a straight road and an open sky.",
+            "Carro passed him the rest of the apple. “There’s a cave,” he said. He had the grace to look interested in his own boots while he said it. Xuthar bit into the apple and tried to think of a convincing reason for a priest to have urgent business on a hilltop. Then the dwarf told him about a druid who had lain sleeping underground for years. They finished the apple in silence. When at last the shape in the fog became a hull, it was Xuthar who picked up both packs."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_202809.jpg",
+          "caption": "A torch burns above the quay. Xuthar and Carro stand beside two barrels, looking out over a harbour grey with mist."
+        },
+        {
+          "id": "x-nov30-grass",
+          "chapter": "Chapter 254 · A Hunter Tall Enough for Grass",
+          "title": "A Hunter Tall Enough for Grass",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The Barrens",
+          "paragraphs": [
+            "Out on the plain the grass came up to Carro’s elbows. At intervals his whole person disappeared and the two ears of Broken Tooth continued along beside the priest like a pair of well-informed guides. A plainstrider watched them from under a flat-topped tree. It possessed extravagant knees and the cold authority of the official who had once examined Xuthar’s travel papers at Stormwind.",
+            "Carro stopped so abruptly that Xuthar gained three steps before he noticed. The dwarf was on one knee running a finger through the fur between his cat’s toes. A grass seed came free. Broken Tooth accepted this service with dignity and immediately tried to bite another seed off the priest’s trouser leg. It was good to be out with a hunter again. Things happened on a hunter’s schedule. You could be on your way to the end of the world and there would still be time to look at a sore paw.",
+            "In the last of the light, green appeared in the cleft ahead. It seemed an extravagance after so much dun grass. Carro told him a druid had once stood on this land and tried to imagine the whole of it green. Xuthar looked back. A blade of grass rasped his knuckle. Something small hurried away with a seed nearly its own size. “Did anybody ask them?” he said. Carro raised one eyebrow. “These little fellows. Did anybody ask what they thought was missing?”",
+            "The question stayed with him as they came to the stone with the green curl burning in its face. A dream of plenty had brought Naralex here. Xuthar had never had enough bread to look down on a dream of plenty. Across the rune, Broken Tooth gave the breeze a long inspection and turned towards the hillside. In the soft earth ahead of them grew the first broad fern. One of its fronds had curled a delicate fist around a dead stalk of grass."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_212814.jpg",
+          "caption": "A long-legged plainstrider has the grass to itself until Xuthar, Carro and Broken Tooth come up beside it."
+        },
+        {
+          "id": "x-nov30-threshold",
+          "chapter": "Chapter 255 · The Hill with Two Voices",
+          "title": "The Hill with Two Voices",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "Lushwater Oasis",
+          "paragraphs": [
+            "The Wailing Caverns greeted Xuthar with a whistle sharp enough to set his back teeth on edge. Between two gusts Carro laid his palm against a crack in the rock. A little warmth came through. When the whistle started again he held a loose blade of grass across the opening and watched it bow. The hill was letting out steam. Knowing this did admirable things for the intellect and practically nothing for the back teeth.",
+            "They stood among ferns beneath the dark opening, listening to the other sound. Somewhere past the torches, water moved at the composed pace of water that has all the time in the world. The rock carried that deeper note up through the soles of their boots. Xuthar rested the butt of his staff on the ground and felt it in the wood. The dock worker would have understood this hill very well.",
+            "Years earlier Naralex had followed the springs below the Barrens into sleep, seeking a road through the Emerald Dream. He meant to feed these roots all the way to the farthest dry pasture. Somewhere on that road the sleeper had suffered a nightmare, and the water had gone on feeding what it found. His followers had taken the shapes and the names of serpents. Xuthar wondered what it would be like to have every mistake you made in sleep come creeping out into the world where other people had to live with it.",
+            "The path narrowed. In the patch of blue light ahead, a piece of the floor pulled itself together and moved. Carro lifted his hand and Broken Tooth sank low. The first shot struck with a noise like a boot coming out of mud. Its echo went on much longer than the fight. When the last drip fell, Xuthar tapped his staff twice. From the bend came the hunter’s answering knock, the brass heel of his weapon on stone. Two friends had found a use for an old harbour custom."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_213221.jpg",
+          "caption": "Two torches light the pale rock below the cavern mouth. The friends pause together among ferns and roots."
+        },
+        {
+          "id": "x-nov30-anacondra",
+          "chapter": "Chapter 256 · The Eggs above the River",
+          "title": "The Eggs above the River",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The Screaming Gully",
+          "paragraphs": [
+            "They smelled the nest before they saw it. Damp straw, snakeskin and the faint warm smell of an egg held against the cheek. Great purple clutches lay on the ledge among the torches. One egg had a pale fault running the length of its shell. At home the hens in Northshire used to go perfectly quiet when the first chick began to tap. Xuthar took a pace away from the nest.",
+            "Lady Anacondra looked almost kindly at him. Her lips formed the shape of the word people use to coax children into bed. The impossible softness of it troubled him more than the flash that struck the rock at his shoulder. For a moment he was upstairs at the Scarlet Raven, fumbling with a latch he had lifted a hundred times. Then Broken Tooth brushed hard against his knee and he smelled singed fur. The torches rushed back. Carro had drawn the Fanglord clear of the largest clutch and was waiting for his friend to find his feet.",
+            "Xuthar let the shadow draw tight around her next breath. Carro’s shot took her as she turned. When it was over, the priest stood at her side and heard the river again. He had come prepared for fangs. Her hands were the hands of a woman who might once have held a seedling by its first two leaves. He stooped and freed a strand of straw that had caught on her cuff.",
+            "The scratch came from the nest this time, a tiny dry sound behind the shell. Carro heard it too. Both men gave the purple eggs room as they crossed the ledge. At its edge the ground narrowed to a bridge over black water. The priest went first. He could give a creature whose name he did not know that much peace on the day it was trying to be born."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_213628.jpg",
+          "caption": "Lady Anacondra lies at Xuthar’s feet. Nests of purple eggs crowd her torchlit shelf above the water."
+        },
+        {
+          "id": "x-nov30-cobrahn",
+          "chapter": "Chapter 257 · A Knock from the Wrong Wall",
+          "title": "A Knock from the Wrong Wall",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The Pit of Fangs",
+          "paragraphs": [
+            "The next passage was a stand of stone trees. Every time Xuthar thought he had seen its far end the patch of lamplight separated into a new set of columns. A viper lay across the track. Carro stepped over it, rounded a pillar and vanished from sight. In a cavern that had just taught him how easily a person could dream of being somewhere else, the priest found the empty space exceedingly hard to bear.",
+            "Two taps came from the wall at his right. He turned and found his own face looking back from a pool. Somewhere beyond the water a heavier knock repeated. This time he laid the staff flat on the floor and put his thumb to the grain. The answer trembled through the wood from his left. He went that way and found Carro with a python sliding over the toe of one boot and a rather urgent expression under his beard.",
+            "Cobrahn was already changing. Cloth caught briefly on a shoulder that had ceased to be a shoulder. The great head swung towards the hunter and the spaces between its bites shortened until Xuthar could hardly get a prayer between them. He put a shield about his friend. The light tightened under the fangs, broke, and gave the dwarf the one step he needed. Broken Tooth carried a smaller snake sideways out of the ring like a bad-tempered length of rope. The creature went one way, the cat another. Carro’s shot had a whole circle of quiet to itself.",
+            "Afterwards there were two long bodies on the ground, one striped and one wearing the tatters of a druid’s clothes. Xuthar knelt just inside the torches and waited for his pulse to slow. “Your hill gave me bad directions,” he said. Carro touched the wall with the back of his hand. “Aye. It’s been alone a long time. Gets the talk all to itself.” He waited until the priest was beside him before he took the next turn."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_214206.jpg",
+          "caption": "Lord Cobrahn and a striped python lie among the upright torches. Xuthar stands just inside the ring."
+        },
+        {
+          "id": "x-nov30-kresh",
+          "chapter": "Chapter 258 · The Age of a Shell",
+          "title": "The Age of a Shell",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The underground river",
+          "paragraphs": [
+            "It was the colour of the shell that stopped Xuthar. In all that darkness its ridges were pale as candles seen through honey. Kresh lay at the edge of the worn path, an immense turtle with blue hide folded at the joints. Beyond him Carro and the cat were already two small marks against the light. The priest set his pack down and stretched a hand over the nearest plate. It came nowhere near covering it.",
+            "A pale groove ran across the shell. Higher up, the newer growth had lifted the edge of the scar. The turtle had lived through whatever made that mark, had gone on eating and growing, had carried an old wound into some quite ordinary afternoons. After a graveyard full of names in Duskwood, Xuthar had got into the habit of trying to read everything he came across. Here was a book he would never learn to read. It had still been worth sitting down beside it.",
+            "Carro came back without being called. He unscrewed his flask, drank, and put it within the priest’s reach. They sat with their boots in the damp. Broken Tooth groomed one shoulder with great industry, taking particular care over the place a python had disgraced it. From up the passage the faint noise of the springs could have been kitchen water poured into a basin in the next room.",
+            "“What did the Barrens look like when this one was young?” Xuthar asked. Carro considered the shell, the water and the reach of a lantern. “About this big, to him,” he said at last, spreading his hands. “And he knew every inch.” The dwarf had spent enough evenings watching animals to offer this as a matter of fact. Xuthar wound the waxed string back about his book and put it away. They took the eastern passage carrying a smaller, stranger idea of the country they had come to save."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_214253.jpg",
+          "caption": "Pale ridges rise from Kresh’s blue shell. Xuthar has come close enough to stand in its shadow."
+        },
+        {
+          "id": "x-nov30-pythas",
+          "chapter": "Chapter 259 · The Space between the Torches",
+          "title": "The Space between the Torches",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The Winding Chasm",
+          "paragraphs": [
+            "A flame had burnt a narrow groove into the torch on the eastern bend. The flame went on dancing while the wood grew thin. Xuthar was looking at it when Pythas struck the ground. The shock travelled through his bad foot, up his leg and into his jaw. For several heartbeats the world tasted of iron. On the other side of the light he saw Carro stumble and put out a hand to keep himself upright.",
+            "A druid behind Pythas lifted both arms. Green gathered between his hands. The hunter turned through the last part of his stumble and fired while his back foot was still looking for the floor. The green scattered. Xuthar had leisure afterwards to admire the shot. At the time he could think only of getting his friend clear of the next shock. He caught the back of Carro’s harness and hauled. For a human of moderate build to move a dwarf in armour generally requires prior agreement. The stone gave a second lurch and supplied the missing assistance.",
+            "Pythas went down inside the ring. Carro was breathing hard. He put his hand to the cat’s shoulder and worked his fingers slowly down until he was satisfied that all four legs bore weight. Xuthar remained beside the fallen Fanglord. Across the little stretch between them the fire made a copper edge around Carro’s beard and picked out every hair on Broken Tooth’s back. It also revealed a long tear in the strap of the dwarf’s pack.",
+            "“Stand still,” the priest said. He unwound the string from his ledger, doubled it through the leather and tied the heavy pack up short against his friend’s shoulder. The books in the pack had cost a great deal less than the things that would come out if it burst. Carro gave the knot an experimental tug. It held. Xuthar tucked his own loose pages inside his coat. For once the book could manage perfectly well without its binding."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_214857.jpg",
+          "caption": "Xuthar stands beside the fallen Lord Pythas. Across the circle, Carro Steelcave and Broken Tooth are picked out in amber light."
+        },
+        {
+          "id": "x-nov30-skum",
+          "chapter": "Chapter 260 · Blue Lightning Finds a Path",
+          "title": "Blue Lightning Finds a Path",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "Skum’s cavern",
+          "paragraphs": [
+            "The air smelt of pennies. Carro moved to one wall and sent Broken Tooth wide. Xuthar stood in the space they had left, wondering what he ought to do with it, until a blue line went from a plate on Skum’s back into the water and raced round the wet edge of his boot. He got up onto dry ground with considerably more haste than dignity. The thunder lizard lifted its great head. Its spines seemed to carry a piece of the Barrens sky down here with them.",
+            "At its first stride the earth underfoot shifted. Xuthar’s loose manuscript pushed its top corner out through his collar, tickling his chin. He wedged it back with his elbow and followed Carro along the wall. A bolt wanted a short path between warm bodies. They gave it two long ones. The hunter’s shot drew Skum one way. The priest’s shadow took it from the other. Broken Tooth stayed clear of the bright seams and came in when they darkened, as neatly as any fisherman timing the waves at a landing.",
+            "The thunder stopped mid-echo. A moment later the lizard’s weight settled on the floor. Xuthar approached and looked along the line of blue-green plates. The creature’s eye was half closed. Deep in one heavy foot a small pink stone had lodged between the scales. Much later, when the glorious dimensions of Skum had become difficult to remember, he would still be able to summon the exact colour of that pebble.",
+            "Carro sat down with a grunt and felt the new tie on his pack. “Good string.” It pleased Xuthar absurdly. Priests sometimes spend weeks wondering whether a prayer has reached anyone. Here was a repair his friend could test with two fingers. They divided the last mouthful of water, gave the cat time to drink from the clean trickle at the rim and started up towards the high chamber where the fourth Fanglord waited."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_215208.jpg",
+          "caption": "Skum’s thick plates and turquoise spines fill the chamber. Beside the thunder lizard, the priest looks very small."
+        },
+        {
+          "id": "x-nov30-serpentis",
+          "chapter": "Chapter 261 · Four Names for the Disciple",
+          "title": "Four Names for the Disciple",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The upper coils",
+          "paragraphs": [
+            "Before they climbed the last slope Xuthar tried the names aloud. Anacondra. Cobrahn. Pythas. His voice caught on the third. He had been looking straight at that ring of light when something precious had very nearly been taken out of it. “What do you call a man before he calls himself a serpent?” he asked. Carro lifted his pack a little higher. “If he’s there and able to answer, you might try asking him.”",
+            "Lord Serpentis stood within a circle of torches. The back of the cavern was so dark that only the lit edge of his face was visible. Xuthar called to him. The Fanglord turned his head at the sound of a human voice. It was a tiny, civil movement, such as a stranger might make on hearing his name called from across a square. Then a flash burnt an afterimage across the priest’s eyes, and he had to find Carro by the noise of the dwarf’s breathing.",
+            "In the white glare he saw something like the top of a green forest. It drew him as powerfully as the smell of a kitchen after a long march. An old memory of Elwynn stirred under it. A cat pressed its wet nose to his fingers. Broken Tooth had come back through the torch circle to find him. There were singed whiskers on one side of that familiar muzzle. Xuthar pulled himself up by the sensation of its rough, warm fur and gave his friend the opening he needed.",
+            "On the rock beside the Fanglord a long blue serpent had come to rest in a curve. The priest bent and spoke the fourth name. For the sake of the disciple waiting below he would remember each one in its proper place. If there had once been a table where all four had shared a meal with their teacher, somebody ought to be able to tell the man who woke which places were empty."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_215600.jpg",
+          "caption": "Xuthar stands by Lord Serpentis inside a ring of flames. A blue serpent lies curled on the stone."
+        },
+        {
+          "id": "x-nov30-verdan",
+          "chapter": "Chapter 262 · The Tree under the Mountain",
+          "title": "The Tree under the Mountain",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "Verdan’s chamber",
+          "paragraphs": [
+            "Beyond Serpentis something very large was trying to take a step without moving its roots. The foot lifted, pulled a knot of earth out of the floor and came down with the slow, final sound of a millstone. Verdan the Everliving had once had parts a child might recognise in a garden. There were still little yellow growths about the feet. Following one red-veined tendril with his eye, Xuthar realised that what he had taken for a length of fallen timber was an arm.",
+            "A root closed about Carro’s boot. The dwarf stood his ground with the muzzle of his weapon tipped up, waiting for the priest to clear his line of fire. For one awful second Xuthar was back at a kitchen table in Darkshire, reading about a teacher who had mistaken the strength of his wishes for a right to someone else’s life. Here was an altogether kinder wish made over a whole countryside. The root tightened with complete indifference to the distinction.",
+            "He put everything he had left into the shield about Carro. Through the thin skin of light he felt the huge blow that the dwarf would have had to take alone. His fingers cramped around his staff. Broken Tooth was already past him, working at the loose earth where the root entered the ground. Carro rolled his heel into the little hollow the cat had made and got his foot free. His shot at that distance was scarcely louder than the crash of Verdan falling.",
+            "They stood so close to the toppled giant that neither could see all of it at once. Xuthar flexed one stiff finger, then another. A little fine soil came down from the roof and collected on his sleeve. He found himself wishing with a force that hurt that Naralex might live to feel a handful of ordinary earth again, and that somebody would be there to put it in his hand."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_215612.jpg",
+          "caption": "Dark limbs and red-veined roots lie across the floor. Verdan’s enormous body almost hides the two travellers."
+        },
+        {
+          "id": "x-nov30-disciple",
+          "chapter": "Chapter 263 · The Man Who Knew the Way Back",
+          "title": "The Man Who Knew the Way Back",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "The Disciple’s ledge",
+          "paragraphs": [
+            "The way down took them past places that looked quite different with the torches behind them. Here was the bridge he had crossed to spare a clutch of eggs. Here was the hollow pillar that had sent Carro’s knock the wrong way. On an open ledge, beside the bright hide of a fallen ravager, a tauren stood waiting for them. The Disciple of Naralex had the large, patient hands of someone used to helping a sick person sit up in bed.",
+            "He listened while Xuthar gave him the four names. At the second one he rubbed his thumb across a scar in his palm. At the fourth he closed his eyes. The priest wondered how many years you could wait for a friend and still find yourself unprepared for the instant when waiting was over. Carro checked the tie on his pack, buckled everything tight and stepped back to make room. The tauren walked between them. There were no more speeches to be made on that ledge.",
+            "There was work. The path could take a sudden turn around a shelf of rock. Each time it did, one friend went ahead with Broken Tooth while the other kept pace with their charge. The disciple walked at precisely the speed he had chosen. Once, when the singing of the steam climbed too high for ordinary conversation, he slowed to let the priest catch his breath. Xuthar wondered which of them was escorting which.",
+            "At the edge of the final chamber the tauren touched the stone with the backs of his fingers. Xuthar knew the gesture at once. Someone might sit beside a closed door like that and feel the footsteps in the hall outside. The hunter looked back at the priest, then moved quietly to the edge of the water with his cat. For all their wealth of guns, teeth and learned words, the most important thing they could give the man was room enough to call his teacher home."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_220147.jpg",
+          "caption": "A Deviate Ravager lies at Xuthar’s heels as he faces the Disciple of Naralex. Beyond them the ledge drops into darkness."
+        },
+        {
+          "id": "x-nov30-dreamer",
+          "chapter": "Chapter 264 · A World the Size of a Bed",
+          "title": "A World the Size of a Bed",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "Dreamer’s Rock",
+          "paragraphs": [
+            "Naralex lay on stone. Around him stood small steady lights. Xuthar had expected the centre of so great a wrong to look like a throne or a broken gate. The place looked horribly familiar. He had served in rooms with that arrangement of lights. Someone bought candles in the afternoon and laid them out for the people who would be there at three in the morning. Someone always forgot to put a chair out for themselves.",
+            "The disciple knelt. Green rings began to move about his arms. Xuthar heard a drawn-out syllable that had little to do with his own training and everything to do with sitting beside the sick. On the first breath the water stirred in streaks. Moccasins came sliding up over the stone. Carro turned Broken Tooth across their path. The great cat swatted one serpent sideways and leapt the length of another without giving it anything to bite.",
+            "Something pale gathered in the pools the snakes had left behind. The new creatures had the sickly sheen of a thought one has half forgotten on waking. The priest had fought ectoplasm before. Here the stuff came on with such mindless purpose that the skin lifted along his arms. It wanted the place where the tauren knelt. He put his back to the rock and held the nearest shapes in shadow while Carro worked his way down their flank. The small hawk at the dwarf’s side fluttered clear of the splashing water. The chant went on.",
+            "Xuthar looked over his shoulder. For a moment he saw only the curve of the sleeper’s cheek and a white candle that had guttered almost to the floor. If he let his attention go any further, the nightmare would reach the druid before he could turn back. He faced the water again. Somewhere behind him a man was trying to open his eyes. The little corner of rock on which they stood had become the whole size of the world they meant to defend."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_220356.jpg",
+          "caption": "Green light winds around the Disciple as moccasins reach the platform. Broken Tooth and Carro hold the near side."
+        },
+        {
+          "id": "x-nov30-mutanus",
+          "chapter": "Chapter 265 · The Last Thing in the Water",
+          "title": "The Last Thing in the Water",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "Dreamer’s Rock",
+          "paragraphs": [
+            "The torches at the far end of the water disappeared one by one. Something was passing in front of them. First came the white hands, spread wide where they pressed against the bottom. Then a crown of red spines rose between two flames. Mutanus hauled himself up far enough for his eyes to clear the water. In the sudden quiet Xuthar could hear the rivulets dripping from the creature’s elbows.",
+            "Carro went down on one knee. Broken Tooth stood on his left and Xuthar took the clear space on his right. The first shot struck the great murloc high on the chest. Mutanus threw back his head. The sound he made entered through Xuthar’s feet. The priest found himself at the end of the dock again. Grey water under the boards. A damp rope on the piling. He had been told to wait here. If he stood very still, a boat would come and carry him across and he could sleep as long as he pleased.",
+            "Through the wood beneath his feet came a knock. A second. Somewhere beside his real hand a dwarf had struck rock with the heel of his weapon. The dock held for another instant, so lovely and simple, while Xuthar made the decision to leave it. He opened his hand. The priest’s staff hit the floor of Dreamer’s Rock, twice. The second blow sent a small chip of stone skipping into the water. Carro heard the answer and turned with a grin so fierce it seemed to belong to his cat.",
+            "When Mutanus swept across the platform the hunter and the priest were on opposite sides of its reach. The cat came in low. Carro held the creature’s eye. Xuthar reached through the shadow it cast over the sleeper and pulled until he felt the spell give on the other side. The great body sagged back into the water. A wave slapped the bank. For the space of a single breath no one knew whether it would stand up again. Then a red fin folded in the current. Behind them the disciple had reached the end of his song."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_220520.jpg",
+          "caption": "Xuthar, Carro and Broken Tooth face the pale, red-finned Mutanus across the water. The Disciple’s green spell is still alight."
+        },
+        {
+          "id": "x-nov30-waterline",
+          "chapter": "Chapter 266 · Two Knocks for Home",
+          "title": "Two Knocks for Home",
+          "kind": "fiction",
+          "sessionDate": "2026-11-30",
+          "place": "Dreamer’s Rock after the battle",
+          "paragraphs": [
+            "A remarkably small wave came back from the opposite bank. It touched the stones by Xuthar’s shoes and broke into ordinary little ripples. He looked around to see who had made that possible. Broken Tooth was licking water from his nose. Carro had sat down right where he stood, both hands resting on his knees. By the rock the disciple bent over his teacher. In a voice made rough by the long song, he spoke Naralex’s name.",
+            "The sleeper drew breath. Xuthar had seen plenty of men return to themselves after fever. There was always that wild little moment when a face took possession of its own features again. He saw it now. The disciple moved one arm behind his teacher’s shoulders so that the first weight Naralex felt in the waking world was the weight of someone carrying him.",
+            "The priest took his ledger out of his coat. Three loose sheets slipped free. Carro caught two in his lap and the cat pinned the third beneath a damp paw. On the rescued sheet there was now an uneven print with a smudge trailing from one toe. “Your witness has signed,” said Carro. Xuthar felt laughter start somewhere under his ribs. He had gone a long time without that particular, painful kind of laugh. He left the mark where it was and wrote the dwarf’s name beside it.",
+            "In years to come he would be able to tell the tale in all the grand forms people wanted. Four Fanglords in their circles of flame. Verdan with the strength of an uprooted forest. The red crown at the lip of the water and the man who woke from his long night. What he wanted for himself was a smaller entry. At the bottom of the sheet he drew two little strokes, like the marks a dock worker might make against a load safely landed. He laid the book on the rock and tapped the marks with his finger. Carro reached across the space between them and tapped twice in answer. This far beneath the Barrens, it sounded exactly like home."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_113026_220610.jpg",
+          "caption": "Three seconds later the pale flank and red fins are clear under Mutanus’s name. Carro and Broken Tooth are still beside Xuthar."
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -5322,7 +5546,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-nov29-marys-mirror"
+      "latestChapterId": "x-nov30-waterline"
     },
     {
       "id": "thorgar",
@@ -5477,5 +5701,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "29 November 2026 · The Legend of Stalvan · Chapters 239–252 · Level 28"
+  "lastEditorialUpdate": "30 November 2026 · Wailing Caverns · Chapters 253–266"
 }

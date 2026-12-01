@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-11-30T21:43:02.694Z"
+    "checkedAt": "2026-12-01T09:59:03.770Z"
   },
   "news": [
+    {
+      "title": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
+      "url": "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
+      "category": "Forever",
+      "publishedAt": "2026-11-30T22:51:51.000Z"
+    },
     {
       "title": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
       "url": "https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384023/midnight-patch-12-1-7-echoes-of-the-worldcore-official-patch-notes",
       "category": "Live",
       "publishedAt": "2026-11-30T19:12:50.000Z"
-    },
-    {
-      "title": "New Talebound Teaser Trailer for Patch 12.1.7",
-      "url": "https://www.wowhead.com/news=384020/new-talebound-teaser-trailer-for-patch-12-1-7",
-      "category": "Live",
-      "publishedAt": "2026-11-30T18:34:27.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-11-30T21:43:02.694Z",
-  "generatedAt": "2026-11-30T21:43:02.687Z",
+  "newsUpdatedAt": "2026-12-01T09:59:03.770Z",
+  "generatedAt": "2026-12-01T09:59:03.761Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Mon, 30 Nov 2026 15:42:41 -0600",
+  "newsFeedBuiltAt": "Tue, 01 Dec 2026 03:58:45 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

@@ -1,28 +1,10 @@
 {
-  "updatedAt": "2026-12-01T01:51:28.256Z",
+  "updatedAt": "2026-12-02T02:07:10.522Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
   "region": "Source reference schedule",
   "events": [
-    {
-      "id": "wow-event-1263-1794898800000@wowlazymacros.com",
-      "title": "Timewalking Dungeon Event",
-      "startAt": "2026-11-17T07:00:00.000Z",
-      "endAt": "2026-11-24T06:00:00.000Z",
-      "allDay": false,
-      "category": "Timewalking",
-      "url": "https://www.wowhead.com/event=1263"
-    },
-    {
-      "id": "wow-event-1170-1794902400000@wowlazymacros.com",
-      "title": "PvP Brawl: Temple of Hotmogu",
-      "startAt": "2026-11-17T08:00:00.000Z",
-      "endAt": "2026-11-24T08:00:00.000Z",
-      "allDay": false,
-      "category": "PvP",
-      "url": "https://www.wowhead.com/event=1170"
-    },
     {
       "id": "wow-event-1808-1794909600000@wowlazymacros.com",
       "title": "WoW's 22nd Anniversary",

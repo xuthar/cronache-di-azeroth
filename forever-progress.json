@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796069851,
+  "exportedAt": 1796185988,
   "characters": [
     {
       "id": "xuthar",
@@ -22,12 +22,12 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796069851,
+      "checkedAt": 1796185988,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796069851,
-          "inProgressCount": 15,
+          "snapshotAt": 1796185988,
+          "inProgressCount": 16,
           "completedCount": 303,
           "inProgress": [
             {
@@ -53,6 +53,10 @@
             {
               "id": 181,
               "name": "Look to the Stars"
+            },
+            {
+              "id": 6981,
+              "name": "The Glowing Shard"
             },
             {
               "id": 971,
@@ -3126,7 +3130,7 @@
             }
           ],
           "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1796003796,
+          "comparedWithSnapshotAt": 1796069851,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3134,15 +3138,15 @@
           "secondaryCount": 3
         },
         "equipment": {
-          "equippedCount": 13
+          "equippedCount": 14
         },
         "reputations": {
-          "trackedCount": 4
+          "trackedCount": 5
         },
         "achievements": {
           "trackedCount": 22
         },
-        "profileCheckedAt": 1796069851
+        "profileCheckedAt": 1796185988
       }
     }
   ],

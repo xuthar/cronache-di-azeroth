@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-03T10:08:23.885Z"
+    "checkedAt": "2026-12-03T20:32:21.178Z"
   },
   "news": [
     {
-      "title": "Bug Fixes for Disconnects, Tank Stats & Runeforge - Patch 12.1.7 Hotfixes for December 2nd",
-      "url": "https://www.wowhead.com/news=384059/bug-fixes-for-disconnects-tank-stats-and-runeforge-patch-12-1-7-hotfixes-for",
-      "category": "Live",
-      "publishedAt": "2026-12-03T02:40:36.000Z"
+      "title": "Weekly Lockouts Confirmed for WoW: Forever Raids",
+      "url": "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
+      "category": "Forever",
+      "publishedAt": "2026-12-03T20:02:58.000Z"
     },
     {
-      "title": "Omnium Folio Reportedly Pulling Mobs Out of Combat with Patch 12.1.7",
-      "url": "https://www.wowhead.com/news=384057/omnium-folio-reportedly-pulling-mobs-out-of-combat-with-patch-12-1-7",
-      "category": "Live",
-      "publishedAt": "2026-12-03T01:34:07.000Z"
-    },
-    {
-      "title": "Season 3 Mythic+ Dungeon Testing Starts Tomorrow",
-      "url": "https://www.wowhead.com/news=384054/season-3-mythic-dungeon-testing-starts-tomorrow",
+      "title": "Season 3 Keystone Master and Keystone Legend Mounts Datamined",
+      "url": "https://www.wowhead.com/news=384081/season-3-keystone-master-and-keystone-legend-mounts-datamined",
       "category": "PTR",
-      "publishedAt": "2026-12-02T22:26:22.000Z"
+      "publishedAt": "2026-12-03T20:00:30.000Z"
     },
     {
-      "title": "Lunar New Year 2027 Mount and Pets Datamined",
-      "url": "https://www.wowhead.com/news=384053/lunar-new-year-2027-mount-and-pets-datamined",
+      "title": "Top 1% Mount for Midnight Season 2 Revealed as Primeval Venomwing",
+      "url": "https://www.wowhead.com/news=384080/top-1-mount-for-midnight-season-2-revealed-as-primeval-venomwing",
       "category": "Live",
-      "publishedAt": "2026-12-02T21:51:29.000Z"
+      "publishedAt": "2026-12-03T19:33:56.000Z"
+    },
+    {
+      "title": "WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff",
+      "url": "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
+      "category": "Forever",
+      "publishedAt": "2026-12-03T19:30:16.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-03T10:08:23.884Z",
-  "generatedAt": "2026-12-03T10:08:23.874Z",
+  "newsUpdatedAt": "2026-12-03T20:32:21.177Z",
+  "generatedAt": "2026-12-03T20:32:21.082Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 03 Dec 2026 04:08:05 -0600",
+  "newsFeedBuiltAt": "Thu, 03 Dec 2026 14:32:07 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

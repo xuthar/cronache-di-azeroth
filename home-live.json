@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-02T07:53:52.116Z"
+    "checkedAt": "2026-12-03T10:08:23.885Z"
   },
   "news": [
     {
-      "title": "Tackle Talebound Tetris With Community Puzzle Solver Website",
-      "url": "https://www.wowhead.com/news=384046/tackle-talebound-tetris-with-community-puzzle-solver-website",
+      "title": "Bug Fixes for Disconnects, Tank Stats & Runeforge - Patch 12.1.7 Hotfixes for December 2nd",
+      "url": "https://www.wowhead.com/news=384059/bug-fixes-for-disconnects-tank-stats-and-runeforge-patch-12-1-7-hotfixes-for",
       "category": "Live",
-      "publishedAt": "2026-12-02T04:33:04.000Z"
+      "publishedAt": "2026-12-03T02:40:36.000Z"
     },
     {
-      "title": "Death Knights Unable to Use Runeforge After Patch 12.1.7 - Blizzard Working on Fix",
-      "url": "https://www.wowhead.com/news=384045/death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-working-on-fix",
+      "title": "Omnium Folio Reportedly Pulling Mobs Out of Combat with Patch 12.1.7",
+      "url": "https://www.wowhead.com/news=384057/omnium-folio-reportedly-pulling-mobs-out-of-combat-with-patch-12-1-7",
       "category": "Live",
-      "publishedAt": "2026-12-02T03:30:11.000Z"
+      "publishedAt": "2026-12-03T01:34:07.000Z"
     },
     {
-      "title": "Blizzard Looking Into Disconnecting Issues for Patch 12.1.7",
-      "url": "https://www.wowhead.com/news=384044/blizzard-looking-into-disconnecting-issues",
-      "category": "Live",
-      "publishedAt": "2026-12-02T03:05:12.000Z"
+      "title": "Season 3 Mythic+ Dungeon Testing Starts Tomorrow",
+      "url": "https://www.wowhead.com/news=384054/season-3-mythic-dungeon-testing-starts-tomorrow",
+      "category": "PTR",
+      "publishedAt": "2026-12-02T22:26:22.000Z"
     },
     {
-      "title": "Earn the First of Two New Omnium Folio Runes This Week",
-      "url": "https://www.wowhead.com/news=384042/earn-the-first-of-two-new-omnium-folio-runes-this-week",
+      "title": "Lunar New Year 2027 Mount and Pets Datamined",
+      "url": "https://www.wowhead.com/news=384053/lunar-new-year-2027-mount-and-pets-datamined",
       "category": "Live",
-      "publishedAt": "2026-12-02T01:23:18.000Z"
+      "publishedAt": "2026-12-02T21:51:29.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-02T07:53:52.116Z",
-  "generatedAt": "2026-12-02T07:53:52.107Z",
+  "newsUpdatedAt": "2026-12-03T10:08:23.884Z",
+  "generatedAt": "2026-12-03T10:08:23.874Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Wed, 02 Dec 2026 01:53:33 -0600",
+  "newsFeedBuiltAt": "Thu, 03 Dec 2026 04:08:05 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

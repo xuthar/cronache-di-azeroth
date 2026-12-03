@@ -13,5 +13,7 @@
 <p style="line-height:1.8;max-width:82ch">Xuthar reaches level 25. Nine new Duskwood completions since arrival bring the record to 257 completed quest IDs and sixteen active quests. Seventeen original Full HD photographs follow Watcher Backus, the Lost Stalker, Raven Hill, Abercrombie and Sven’s camp.</p>
 <p style="line-height:1.8"><a href="duskwood-roads-2026-11-22.html" style="color:#ffe0a8">Duskwood: history, places and new quests</a> · <a href="book.html?character=xuthar#x-nov21-late-watchers" style="color:#ffe0a8">The Last Witness · Chapters 179–186</a> · <a href="gallery.html#duskwood-roads-photos" style="color:#ffe0a8">All seventeen original Full HD photographs</a></p>`;
   const olderAlbums = document.getElementById('previous-expedition-albums');
-  (olderAlbums || main).prepend(section);
+  const dated = document.getElementById('forever-gnomeregan');
+  if (dated) dated.after(section);
+  else (olderAlbums || main).prepend(section);
 })();

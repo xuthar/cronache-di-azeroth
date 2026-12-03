@@ -1,131 +1,276 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-11-29",
-  "location": "Duskwood · Manor Mistmantle and Darkshire",
-  "source": "Official EU Forever profile, player completion report and original Duskwood screenshot",
-  "scope": "Eleven newly recorded completions since the previous edition, including the final ten Stalvan steps. Three earlier stages were already complete.",
-  "readyForTurnIn": [],
+  "recordedAt": "2026-12-03",
+  "location": "Silverpine Forest · Tirisfal Glades",
+  "source": "Blizzard Forever EU, player report and 48 gameplay screenshots",
+  "scope": "Six new official IDs across five Alliance stages. Both faction flags for the crest are preserved. Questie completions stay in the personal ledger.",
+  "readyForTurnIn": [
+    {
+      "id": 97894,
+      "name": "Business in Auberdine",
+      "status": "completed-by-user-convention",
+      "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/97894",
+      "objectiveProgress": null,
+      "progress": null,
+      "level": 17,
+      "readyForTurnIn": true,
+      "description": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
+      "countedAsDelivered": true,
+      "officialApiVerified": false
+    },
+    {
+      "id": 230,
+      "name": "Sven's Camp",
+      "status": "completed-by-user-convention",
+      "objective": "Recover the small book buried at Sven’s farm and take it to Sven at his camp.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/230",
+      "objectiveProgress": null,
+      "progress": null,
+      "level": 25,
+      "readyForTurnIn": true,
+      "description": "Recover the small book buried at Sven’s farm and take it to Sven at his camp.",
+      "countedAsDelivered": true,
+      "officialApiVerified": false
+    }
+  ],
   "active": [
     {
       "id": 133,
       "name": "Ghoulish Effigy",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/133",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/133",
+      "objectiveProgress": "4/7 Ghoul Ribs",
+      "progress": "4/7 Ghoul Ribs",
+      "level": 27,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 4,
+          "total": 7,
+          "name": "Ghoul Ribs"
+        }
+      ]
     },
     {
       "id": 377,
       "name": "Crime and Punishment",
       "status": "active",
       "objective": "Obtain the Hand of Dextren Ward in the Stormwind Stockade for Millstipe.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/377",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/377",
+      "objectiveProgress": null,
+      "progress": null
     },
     {
       "id": 173,
       "name": "Worgen in the Woods",
       "status": "active",
       "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/173",
-      "objectiveProgress": null
-    },
-    {
-      "id": 230,
-      "name": "Sven's Camp",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/230",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/173",
+      "objectiveProgress": "0/6 Nightbane Shadow Weavers",
+      "progress": "0/6 Nightbane Shadow Weavers",
+      "level": 28,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 0,
+          "total": 6,
+          "name": "Nightbane Shadow Weavers"
+        }
+      ]
     },
     {
       "id": 57,
       "name": "The Night Watch",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/57",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/57",
+      "objectiveProgress": "0/15 Skeletal Fiends · 1/15 Skeletal Horrors",
+      "progress": "0/15 Skeletal Fiends · 1/15 Skeletal Horrors",
+      "level": 26,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 0,
+          "total": 15,
+          "name": "Skeletal Fiends"
+        },
+        {
+          "current": 1,
+          "total": 15,
+          "name": "Skeletal Horrors"
+        }
+      ]
     },
     {
       "id": 181,
       "name": "Look to the Stars",
       "status": "active",
       "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/181",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/181",
+      "objectiveProgress": "0/1 Ogre’s Monocle",
+      "progress": "0/1 Ogre’s Monocle",
+      "level": 30,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 0,
+          "total": 1,
+          "name": "Ogre’s Monocle"
+        }
+      ]
+    },
+    {
+      "id": 6981,
+      "name": "The Glowing Shard",
+      "status": "active",
+      "objective": "Take the glowing shard to Ratchet and find someone who can tell you more about it.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/6981",
+      "objectiveProgress": null,
+      "progress": null
     },
     {
       "id": 971,
       "name": "Knowledge in the Deeps",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/971",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/971",
+      "objectiveProgress": "0/1 Lorgalis Manuscript",
+      "progress": "0/1 Lorgalis Manuscript",
+      "level": 23,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 0,
+          "total": 1,
+          "name": "Lorgalis Manuscript"
+        }
+      ]
     },
     {
       "id": 92489,
       "name": "Power Overwhelming",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/92489",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/92489",
+      "objectiveProgress": "0/1 Arcanic Enigma",
+      "progress": "0/1 Arcanic Enigma",
+      "level": 33,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 0,
+          "total": 1,
+          "name": "Arcanic Enigma"
+        }
+      ]
     },
     {
       "id": 245,
       "name": "Eight-Legged Menaces",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/245",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/245",
+      "objectiveProgress": "5/15 Pygmy Venom Web Spiders",
+      "progress": "5/15 Pygmy Venom Web Spiders",
+      "level": 21,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 5,
+          "total": 15,
+          "name": "Pygmy Venom Web Spiders"
+        }
+      ]
     },
     {
       "id": 2926,
       "name": "Gnogaine",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/2926",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/2926",
+      "objectiveProgress": "0/1 Full Leaden Collection Phial",
+      "progress": "0/1 Full Leaden Collection Phial",
+      "level": 27,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 0,
+          "total": 1,
+          "name": "Full Leaden Collection Phial"
+        }
+      ]
     },
     {
       "id": 3765,
       "name": "The Corruption Abroad",
       "status": "active",
       "objective": "Answer Argos Nightwhisper’s request to contact Gershala Nightwhisper in Auberdine.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/3765",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/3765",
+      "objectiveProgress": null,
+      "progress": null
     },
     {
       "id": 1078,
       "name": "Retrieval for Mauren",
       "status": "active",
       "objective": "Collect eight Crystalized Scales for Collin Mauren in Stormwind.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/1078",
-      "objectiveProgress": null
-    },
-    {
-      "id": 97894,
-      "name": "Business in Auberdine",
-      "status": "active",
-      "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/97894",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/1078",
+      "objectiveProgress": null,
+      "progress": null
     },
     {
       "id": 101,
       "name": "The Totem of Infliction",
       "status": "active",
       "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/101",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/101",
+      "objectiveProgress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
+      "progress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
+      "level": 25,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 8,
+          "total": 10,
+          "name": "Ghoul Fangs"
+        },
+        {
+          "current": 5,
+          "total": 5,
+          "name": "Vials of Spider Venom"
+        },
+        {
+          "current": 10,
+          "total": 10,
+          "name": "Skeleton Fingers"
+        }
+      ]
     },
     {
       "id": 94241,
       "name": "Craftsman's Writ: Dark Leather Tunic",
       "status": "active",
       "objective": null,
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/94241",
-      "objectiveProgress": null
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/94241",
+      "objectiveProgress": "1/1 Craftsman’s Writ · 0/1 Dark Leather Tunic",
+      "progress": "1/1 Craftsman’s Writ · 0/1 Dark Leather Tunic",
+      "level": 60,
+      "readyForTurnIn": false,
+      "objectives": [
+        {
+          "current": 1,
+          "total": 1,
+          "name": "Craftsman’s Writ"
+        },
+        {
+          "current": 0,
+          "total": 1,
+          "name": "Dark Leather Tunic"
+        }
+      ]
     }
   ],
   "historical": [
@@ -235,7 +380,7 @@
       "note": "Its subsequent hand-in is not independently confirmed."
     }
   ],
-  "snapshotId": "stalvan-20261129-level28",
+  "snapshotId": "lordaeron-20261203",
   "previousSnapshot": {
     "snapshotId": "elwynn-20261105-camping-101",
     "location": "Elwynn Forest · 43.1, 65.0 (coordinates visible in screenshot)",
@@ -1110,6 +1255,88 @@
       "dateOfHandIn": null,
       "objective": "Recover Mary’s Looking Glass from the Insane Ghoul at Tranquil Gardens Cemetery and deliver it to Viktori Prism’Antras.",
       "bookChapterId": "x-nov29-marys-mirror"
+    },
+    {
+      "id": 92415,
+      "name": "Remember That I Love You",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-03T21:32:20+01:00",
+      "dateOfHandIn": null,
+      "objective": "Recover the Blood-Stained Letter beside Edward Heartweaver in the graveyard and bring it to Orphan Matron Nightingale in Stormwind.",
+      "bookChapterId": "x-dec03-jeremy"
+    },
+    {
+      "id": 95161,
+      "name": "Remember That I Love You",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-03T21:32:20+01:00",
+      "dateOfHandIn": null,
+      "objective": "Bring Edward’s letter to Avette Fellwood, Jeremy Heartweaver’s adoptive mother in Darkshire.",
+      "bookChapterId": "x-dec03-avette"
+    },
+    {
+      "id": 95189,
+      "name": "Crest of Lordaeron",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-03T21:32:20+01:00",
+      "dateOfHandIn": null,
+      "objective": "Bring the Crest of Lordaeron to Lady Dena Kennedy in Stormwind. The EU record also lists the Horde variant #95204.",
+      "bookChapterId": "x-dec03-crest"
+    },
+    {
+      "id": 95195,
+      "name": "Bloodied Insignia",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-03T21:32:20+01:00",
+      "dateOfHandIn": null,
+      "objective": "Collect ten Bloodied Insignias from the fallen and bring them to General Marcus Jonathan in Stormwind.",
+      "bookChapterId": "x-dec03-ten"
+    },
+    {
+      "id": 95204,
+      "name": "Crest of Lordaeron",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": false,
+      "observedCompletedAt": "2026-12-03T21:32:20+01:00",
+      "dateOfHandIn": null,
+      "objective": "The Horde version names Oran Snakewrithe in Undercity. The Alliance account follows #95189 to Lady Dena Kennedy. Both IDs occur in the EU profile.",
+      "bookChapterId": "x-dec03-crest"
+    },
+    {
+      "id": 95250,
+      "name": "Abominable Creatures",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-03T21:32:20+01:00",
+      "dateOfHandIn": null,
+      "objective": "Defeat the Baron, take his head and return to Captain Truman inside the ruins.",
+      "bookChapterId": "x-dec03-head"
+    },
+    {
+      "id": 230,
+      "name": "Sven's Camp",
+      "date": "2026-12-03",
+      "confirmationType": "completed-by-user-convention",
+      "officialApiVerified": false,
+      "countedAsDelivered": true,
+      "evidence": "Quest Complete! · 3 December 19:57:27 tracker",
+      "bookChapterId": "x-dec03-sven"
     }
   ],
   "travelMilestones": [
@@ -1201,6 +1428,16 @@
       "date": "2026-11-29",
       "place": "Manor Mistmantle · Duskwood",
       "observation": "Original 16:44:50 frame outside the cottage. The final quest and return of the ring are confirmed in the EU record."
+    },
+    {
+      "date": "2026-12-03",
+      "place": "Shadowfang Keep",
+      "observation": "20:23:34 · Arugal lies beside his writing table."
+    },
+    {
+      "date": "2026-12-03",
+      "place": "Ruins of Lordaeron",
+      "observation": "20:54:00 · Six encounters, 12:26 and no deaths. Xuthar wins Bonerust Leggings with a Greed roll of 89."
     }
   ],
   "innVisit": {
@@ -1590,9 +1827,441 @@
       "time": "16:44:50",
       "uploadedByPlayer": true,
       "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_195727.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_195727.jpg",
+      "description": "Over the water, Questie marks Sven’s Camp and Business in Auberdine complete. Eight-Legged Menaces still shows five spiders out of fifteen.",
+      "date": "2026-12-03",
+      "time": "19:57:27",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_195730.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_195730.jpg",
+      "description": "Without the tracker, the whole sky opens around the gryphon and a single rock breaks the violet sea.",
+      "date": "2026-12-03",
+      "time": "19:57:30",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200022.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200022.jpg",
+      "description": "Carro and Broken Tooth take the cobbled road past fields, torch posts and the last trees in leaf.",
+      "date": "2026-12-03",
+      "time": "20:00:22",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200159.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200159.jpg",
+      "description": "Rain cuts across the fences. Ahead of Xuthar, hunter and cat have almost vanished into the blue of Silverpine.",
+      "date": "2026-12-03",
+      "time": "20:01:59",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200422.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200422.jpg",
+      "description": "Carro Steelcave and Broken Tooth pause in front of the turning blue portal at Shadowfang Keep.",
+      "date": "2026-12-03",
+      "time": "20:04:22",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200452.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200452.jpg",
+      "description": "Xuthar follows the pull down from the entrance. A red glow spreads across a floor strewn with bones.",
+      "date": "2026-12-03",
+      "time": "20:04:52",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200511.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200511.jpg",
+      "description": "Priest, hunter, cat and hawk converge on a wooden landing above the cells.",
+      "date": "2026-12-03",
+      "time": "20:05:11",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200550.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200550.jpg",
+      "description": "The Cell Keeper and the Bleak Worgs lie still by the barred doors.",
+      "date": "2026-12-03",
+      "time": "20:05:50",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200610.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200610.jpg",
+      "description": "Xuthar faces Sorcerer Ashcrombe by a bed of straw. The Alliance route leads through his courtyard door.",
+      "date": "2026-12-03",
+      "time": "20:06:10",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200701.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200701.jpg",
+      "description": "From the stairs, the priest can see the worgs gathering around the old courtyard well.",
+      "date": "2026-12-03",
+      "time": "20:07:01",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200927.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200927.jpg",
+      "description": "The route through the kitchens passes two great hearths, barrels and tables still heavy with food.",
+      "date": "2026-12-03",
+      "time": "20:09:27",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_200956.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_200956.jpg",
+      "description": "At the far end of the long board, Haunted Servitors flank Baron Silverlaine.",
+      "date": "2026-12-03",
+      "time": "20:09:56",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201052.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201052.jpg",
+      "description": "A view back between the two flights of stairs shows the table and the remnants of the household below.",
+      "date": "2026-12-03",
+      "time": "20:10:52",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201213.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201213.jpg",
+      "description": "Red light crosses the broken benches. Commander Springvale waits between two tall windows with his guards.",
+      "date": "2026-12-03",
+      "time": "20:12:13",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201309.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201309.jpg",
+      "description": "The light in the glass stays bright above the fallen commander and the empty steps of the chapel.",
+      "date": "2026-12-03",
+      "time": "20:13:09",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201350.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201350.jpg",
+      "description": "After the close halls, the party steps out onto a high wooden walk above the firs.",
+      "date": "2026-12-03",
+      "time": "20:13:50",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201355.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201355.jpg",
+      "description": "Seen along the wet timbers of the bridge, Carro and Broken Tooth lead Xuthar towards the next tower.",
+      "date": "2026-12-03",
+      "time": "20:13:55",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201402.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201402.jpg",
+      "description": "A turn at the top reveals the roofs of Shadowfang and the forest far below.",
+      "date": "2026-12-03",
+      "time": "20:14:02",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201556.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201556.jpg",
+      "description": "Xuthar rounds a wooden partition. Lamplight picks out the worn boards at his feet.",
+      "date": "2026-12-03",
+      "time": "20:15:56",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201605.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201605.jpg",
+      "description": "Bats and bales of straw surround Odo the Blindwatcher in his loft.",
+      "date": "2026-12-03",
+      "time": "20:16:05",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201641.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201641.jpg",
+      "description": "The friends regroup in the loft with the Blindwatcher down.",
+      "date": "2026-12-03",
+      "time": "20:16:41",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201756.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201756.jpg",
+      "description": "A strip of purple carpet takes the priest into a cramped stairwell with a single wall light.",
+      "date": "2026-12-03",
+      "time": "20:17:56",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201831.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201831.jpg",
+      "description": "High above Xuthar, the hunter has reached the next flight. Amber light cuts across the stone.",
+      "date": "2026-12-03",
+      "time": "20:18:31",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_201858.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_201858.jpg",
+      "description": "Among straw bales and narrow arches, a fallen Lupine Horror marks the ascent.",
+      "date": "2026-12-03",
+      "time": "20:18:58",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_202004.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_202004.jpg",
+      "description": "The name over the fallen worgen follows the friends almost to the tower.",
+      "date": "2026-12-03",
+      "time": "20:20:04",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_202039.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_202039.jpg",
+      "description": "Beyond Fenrus in the round library, an image of Archmage Arugal confronts the party. The final fight is still ahead.",
+      "date": "2026-12-03",
+      "time": "20:20:39",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_202250.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_202250.jpg",
+      "description": "Wolf Master Nandos lies before the torchlit doorway above the kennels.",
+      "date": "2026-12-03",
+      "time": "20:22:50",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_202334.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_202334.jpg",
+      "description": "Xuthar stands over the fallen archmage on the wooden platform. The first dungeon of the evening is won.",
+      "date": "2026-12-03",
+      "time": "20:23:34",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_202555.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_202555.jpg",
+      "description": "Rain and the lights of a village take the place of Arugal’s tower as the friends set out again.",
+      "date": "2026-12-03",
+      "time": "20:25:55",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_203326.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_203326.jpg",
+      "description": "A line of scaffolding rises out of a purple haze on the way north.",
+      "date": "2026-12-03",
+      "time": "20:33:26",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_203359.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_203359.jpg",
+      "description": "The party follows a narrow road between dark banks as the rain sweeps through.",
+      "date": "2026-12-03",
+      "time": "20:33:59",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_203525.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_203525.jpg",
+      "description": "A waterside house and a little landing come briefly into view through the mist.",
+      "date": "2026-12-03",
+      "time": "20:35:25",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_203934.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_203934.jpg",
+      "description": "Torches mark the approach to the old city beneath two long hanging standards.",
+      "date": "2026-12-03",
+      "time": "20:39:34",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204044.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204044.jpg",
+      "description": "Priest, hunter and cat stand together on the high stone path inside the Ruins of Lordaeron.",
+      "date": "2026-12-03",
+      "time": "20:40:44",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204055.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204055.jpg",
+      "description": "Captain Truman waits under an arch with a new errand. He wants news of the Grand Marshal.",
+      "date": "2026-12-03",
+      "time": "20:40:55",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204125.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204125.jpg",
+      "description": "Xuthar follows Carro past a rank of arched supports towards the soldiers in the grass.",
+      "date": "2026-12-03",
+      "time": "20:41:25",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204226.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204226.jpg",
+      "description": "A great spider and its brood fill the fight in the alley. Torchlight and red spell light meet on the stones.",
+      "date": "2026-12-03",
+      "time": "20:42:26",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204328.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204328.jpg",
+      "description": "Between two green lamps the party works past the empty front of a house.",
+      "date": "2026-12-03",
+      "time": "20:43:28",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204511.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204511.jpg",
+      "description": "The abomination called the Baron lies in the grass. Truman’s post is close by.",
+      "date": "2026-12-03",
+      "time": "20:45:11",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204532.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204532.jpg",
+      "description": "A solitary sickly lamp shines behind the twisted timbers on the way to the market.",
+      "date": "2026-12-03",
+      "time": "20:45:32",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204802.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204802.jpg",
+      "description": "The hunter fights by the lamplight. Fallen necromancers and the remnants of earlier waves lie across the street.",
+      "date": "2026-12-03",
+      "time": "20:48:02",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_204945.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_204945.jpg",
+      "description": "The Abandoned lies defeated near the arches of Market Street.",
+      "date": "2026-12-03",
+      "time": "20:49:45",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_205028.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_205028.jpg",
+      "description": "Two figures balance on a narrow ridge of tiles. A single lamp shines through the fog beneath the roofs of Lordaeron.",
+      "date": "2026-12-03",
+      "time": "20:50:28",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_205139.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_205139.jpg",
+      "description": "Broken Tooth and Carro approach the cemetery under the trees. A reddish light burns beyond the ironwork.",
+      "date": "2026-12-03",
+      "time": "20:51:39",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_205228.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_205228.jpg",
+      "description": "Blue light and a small flame show among the stones in Rath’mael’s graveyard.",
+      "date": "2026-12-03",
+      "time": "20:52:28",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_205400.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_205400.jpg",
+      "description": "Bjork is down. The journal shows six crossed portraits, 12:26 and zero deaths. Carro passes. Xuthar wins Bonerust Leggings with a Greed roll of 89.",
+      "date": "2026-12-03",
+      "time": "20:54:00",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_205401.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_205401.jpg",
+      "description": "With the interface hidden, the fallen wight lies between two trees under a green lamp.",
+      "date": "2026-12-03",
+      "time": "20:54:01",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_120326_205432.jpg",
+      "path": "assets/images/screenshots/WoWScrnShot_120326_205432.jpg",
+      "description": "Broken Tooth settles on the paving beside the two friends under the crest on the wall. This is the last photograph from the ruins.",
+      "date": "2026-12-03",
+      "time": "20:54:32",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
     }
   ],
-  "latestReportAt": "2026-11-29",
+  "latestReportAt": "2026-12-03",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -1924,14 +2593,80 @@
       "screenshotEvidence": [
         "WoWScrnShot_112926_164450.webp"
       ]
+    },
+    {
+      "id": "lordaeron-20261203",
+      "title": "Xuthar and Carro cleared Shadowfang Keep and the Ruins of Lordaeron",
+      "date": "2026-12-03",
+      "status": "expeditions-complete",
+      "characterLevelLatest": 28,
+      "newQuestCompletions": [
+        92415,
+        95161,
+        95189,
+        95195,
+        95204,
+        95250
+      ],
+      "source": "Blizzard Forever EU, player report and 48 gameplay screenshots",
+      "screenshotEvidence": [
+        "WoWScrnShot_120326_195727.jpg",
+        "WoWScrnShot_120326_195730.jpg",
+        "WoWScrnShot_120326_200022.jpg",
+        "WoWScrnShot_120326_200159.jpg",
+        "WoWScrnShot_120326_200422.jpg",
+        "WoWScrnShot_120326_200452.jpg",
+        "WoWScrnShot_120326_200511.jpg",
+        "WoWScrnShot_120326_200550.jpg",
+        "WoWScrnShot_120326_200610.jpg",
+        "WoWScrnShot_120326_200701.jpg",
+        "WoWScrnShot_120326_200927.jpg",
+        "WoWScrnShot_120326_200956.jpg",
+        "WoWScrnShot_120326_201052.jpg",
+        "WoWScrnShot_120326_201213.jpg",
+        "WoWScrnShot_120326_201309.jpg",
+        "WoWScrnShot_120326_201350.jpg",
+        "WoWScrnShot_120326_201355.jpg",
+        "WoWScrnShot_120326_201402.jpg",
+        "WoWScrnShot_120326_201556.jpg",
+        "WoWScrnShot_120326_201605.jpg",
+        "WoWScrnShot_120326_201641.jpg",
+        "WoWScrnShot_120326_201756.jpg",
+        "WoWScrnShot_120326_201831.jpg",
+        "WoWScrnShot_120326_201858.jpg",
+        "WoWScrnShot_120326_202004.jpg",
+        "WoWScrnShot_120326_202039.jpg",
+        "WoWScrnShot_120326_202250.jpg",
+        "WoWScrnShot_120326_202334.jpg",
+        "WoWScrnShot_120326_202555.jpg",
+        "WoWScrnShot_120326_203326.jpg",
+        "WoWScrnShot_120326_203359.jpg",
+        "WoWScrnShot_120326_203525.jpg",
+        "WoWScrnShot_120326_203934.jpg",
+        "WoWScrnShot_120326_204044.jpg",
+        "WoWScrnShot_120326_204055.jpg",
+        "WoWScrnShot_120326_204125.jpg",
+        "WoWScrnShot_120326_204226.jpg",
+        "WoWScrnShot_120326_204328.jpg",
+        "WoWScrnShot_120326_204511.jpg",
+        "WoWScrnShot_120326_204532.jpg",
+        "WoWScrnShot_120326_204802.jpg",
+        "WoWScrnShot_120326_204945.jpg",
+        "WoWScrnShot_120326_205028.jpg",
+        "WoWScrnShot_120326_205139.jpg",
+        "WoWScrnShot_120326_205228.jpg",
+        "WoWScrnShot_120326_205400.jpg",
+        "WoWScrnShot_120326_205401.jpg",
+        "WoWScrnShot_120326_205432.jpg"
+      ]
     }
   ],
-  "currentSessionId": "stalvan-20261129",
-  "currentSessionStatus": "investigation-complete",
-  "currentChronicleDate": "2026-11-29",
+  "currentSessionId": "lordaeron-20261203",
+  "currentSessionStatus": "two-dungeons-complete",
+  "currentChronicleDate": "2026-12-03",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
-  "previousQuestSnapshotId": "gnomeregan-20261128-level27",
-  "lastConfirmedLocation": "Duskwood · outside the Mistmantle cottage in the 16:44:50 photograph",
+  "previousQuestSnapshotId": "stalvan-20261129-level28",
+  "lastConfirmedLocation": "The last photograph shows both friends and Broken Tooth in the Ruins of Lordaeron. The completed Heartweaver chain ends in Darkshire. The EU feed supplies no current location.",
   "currentQuestTrackerLocation": "Zone not shown in tracker; Stockade expedition confirmed by player",
   "previousQuestSnapshot": {
     "snapshotId": "day02-20261106-enticing-offer-153654",
@@ -2273,24 +3008,20 @@
   },
   "unverifiedAfterLatestCrop": [
     {
-      "name": "An Enticing Offer",
-      "lastSeen": "1/6 Vial of Animal Blood and 0/18 Duskweed Petal at 15:36",
-      "latestStatus": "not visible in 18:41 crop; outcome unknown"
+      "name": "Crime and Punishment",
+      "lastSeen": "Active in the EU profile · 21:32"
     },
     {
-      "name": "Bottles and Baubles",
-      "lastSeen": "4/6 Shiny Junk at 15:27",
-      "latestStatus": "not visible; outcome unknown"
+      "name": "The Glowing Shard",
+      "lastSeen": "Active in the EU profile · 21:32"
     },
     {
-      "name": "A Net Disaster",
-      "lastSeen": "2/7 Half-Eaten Fish at 15:27",
-      "latestStatus": "not visible; outcome unknown"
+      "name": "The Corruption Abroad",
+      "lastSeen": "Active in the EU profile · 21:32"
     },
     {
-      "name": "Camping 101: Fishing",
-      "lastSeen": "Ready for turn-in at 15:27",
-      "latestStatus": "not visible; delivery unknown"
+      "name": "Retrieval for Mauren",
+      "lastSeen": "Active in the EU profile · 21:32"
     }
   ],
   "questSnapshotHistory": [
@@ -3385,209 +4116,243 @@
     }
   ],
   "latestVisibleObjectives": {
-    "id": "2026-11-18-stockade-finale-questie",
-    "day": "2026-11-18",
-    "interface": "Questie Tracker · 11/40 · eleven visible entries",
-    "trackerQuestCount": 11,
-    "visibleEntryCount": 11,
-    "isPartial": false,
-    "zone": "Stormwind · The Stockade",
-    "visibleCoordinates": null,
-    "characterLevel": 23,
+    "id": "dec03-over-water",
+    "day": "2026-12-03",
+    "interface": "Questie",
+    "zone": "Flight north",
     "visibleQuests": [
+      {
+        "id": 971,
+        "name": "Knowledge in the Deeps",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/971",
+        "objectiveProgress": "0/1 Lorgalis Manuscript",
+        "progress": "0/1 Lorgalis Manuscript",
+        "level": 23,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 0,
+            "total": 1,
+            "name": "Lorgalis Manuscript"
+          }
+        ]
+      },
+      {
+        "id": 92489,
+        "name": "Power Overwhelming",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/92489",
+        "objectiveProgress": "0/1 Arcanic Enigma",
+        "progress": "0/1 Arcanic Enigma",
+        "level": 33,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 0,
+            "total": 1,
+            "name": "Arcanic Enigma"
+          }
+        ]
+      },
+      {
+        "id": 94241,
+        "name": "Craftsman's Writ: Dark Leather Tunic",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/94241",
+        "objectiveProgress": "1/1 Craftsman’s Writ · 0/1 Dark Leather Tunic",
+        "progress": "1/1 Craftsman’s Writ · 0/1 Dark Leather Tunic",
+        "level": 60,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 1,
+            "total": 1,
+            "name": "Craftsman’s Writ"
+          },
+          {
+            "current": 0,
+            "total": 1,
+            "name": "Dark Leather Tunic"
+          }
+        ]
+      },
       {
         "id": 97894,
         "name": "Business in Auberdine",
-        "level": 17,
-        "groupLabel": "Darkshore",
         "status": "completed-by-user-convention",
         "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
-        "description": "A worried Stormwind merchant asks after his brother’s fortunes in Auberdine. The completed entry remains in the tracker; it is not a new Darkshore journey tonight.",
-        "newToday": false,
         "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/97894",
-        "rawStatus": "Quest Complete!",
-        "countedAsDelivered": true,
-        "officialApiVerified": false
+        "objectiveProgress": null,
+        "progress": null,
+        "level": 17,
+        "readyForTurnIn": true,
+        "description": "Check on Gorbold Steelhand in Auberdine for his brother Borgus."
       },
       {
-        "id": 2923,
-        "name": "Tinkmaster Overspark",
-        "level": "26D",
-        "groupLabel": "Gnomeregan",
+        "id": 245,
+        "name": "Eight-Legged Menaces",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/245",
+        "objectiveProgress": "5/15 Pygmy Venom Web Spiders",
+        "progress": "5/15 Pygmy Venom Web Spiders",
+        "level": 21,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 5,
+            "total": 15,
+            "name": "Pygmy Venom Web Spiders"
+          }
+        ]
+      },
+      {
+        "id": 101,
+        "name": "The Totem of Infliction",
+        "status": "active",
+        "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/101",
+        "objectiveProgress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
+        "progress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
+        "level": 25,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 8,
+            "total": 10,
+            "name": "Ghoul Fangs"
+          },
+          {
+            "current": 5,
+            "total": 5,
+            "name": "Vials of Spider Venom"
+          },
+          {
+            "current": 10,
+            "total": 10,
+            "name": "Skeleton Fingers"
+          }
+        ]
+      },
+      {
+        "id": 230,
+        "name": "Sven's Camp",
         "status": "completed-by-user-convention",
-        "objective": "Speak with Tinkmaster Overspark in Ironforge about Techbot.",
-        "description": "Brother Sarno directs help toward the inventor whose once-useful Techbot has malfunctioned. This is the introductory assignment, not completion of the Techbot follow-up or a Gnomeregan dungeon run.",
-        "sourceUrl": "https://classicdb.ch/?quest=2923",
-        "rawStatus": "Quest Complete!",
-        "countedAsDelivered": true,
-        "officialApiVerified": false,
-        "newToday": false
+        "objective": "Recover the small book buried at Sven’s farm and take it to Sven at his camp.",
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/230",
+        "objectiveProgress": null,
+        "progress": null,
+        "level": 25,
+        "readyForTurnIn": true,
+        "description": "Recover the small book buried at Sven’s farm and take it to Sven at his camp."
       },
       {
-        "id": 2928,
-        "name": "Gyrodrillmatic Excavationators",
-        "level": "30D",
-        "groupLabel": "Gnomeregan",
+        "id": 57,
+        "name": "The Night Watch",
         "status": "active",
-        "objective": "Collect 24 Robo-mechanical Guts for Shoni in Stormwind.",
-        "description": "Shoni needs robot parts to keep her excavation machines working. The tracker still shows no parts collected; this remains a future expedition.",
-        "objectives": [
-          {
-            "name": "Robo-mechanical Guts",
-            "current": 0,
-            "total": 24
-          }
-        ],
-        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/2928",
-        "rawStatus": "0/24 Robo-mechanical Guts",
-        "countedAsDelivered": false,
-        "officialApiVerified": false,
-        "newToday": false
-      },
-      {
-        "id": 145,
-        "name": "Messenger to Darkshire",
-        "level": 18,
-        "groupLabel": "Redridge Mountains",
-        "status": "completed-by-user-convention",
-        "objective": "Carry Magistrate Solomon’s plea to Lord Ello Ebonlocke in Darkshire.",
-        "description": "Solomon seeks help from the Night Watch for Lakeshire’s defence. This completed assignment records an appeal between threatened towns; the photographs do not establish a Darkshire visit time or completion of every later messenger stage.",
-        "newToday": false,
-        "sourceUrl": "https://classicdb.ch/?quest=145",
-        "rawStatus": "Quest Complete!",
-        "countedAsDelivered": true,
-        "officialApiVerified": false
-      },
-      {
-        "name": "Shadow Magic",
-        "level": "23+",
-        "groupLabel": "Redridge Mountains",
-        "status": "active",
-        "objectives": [
-          {
-            "name": "Midnight Orb",
-            "current": 0,
-            "total": 3
-          }
-        ],
-        "rawStatus": "0/3 Midnight Orb"
-      },
-      {
-        "name": "Tharil’zun",
-        "level": "25+",
-        "groupLabel": "Redridge Mountains",
-        "status": "active",
-        "objectives": [
-          {
-            "name": "Tharil’zun’s Head",
-            "current": 0,
-            "total": 1
-          }
-        ],
-        "rawStatus": "0/1 Tharil’zun’s Head"
-      },
-      {
-        "id": 1078,
-        "name": "Retrieval for Mauren",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/57",
+        "objectiveProgress": "0/15 Skeletal Fiends · 1/15 Skeletal Horrors",
+        "progress": "0/15 Skeletal Fiends · 1/15 Skeletal Horrors",
         "level": 26,
-        "groupLabel": "Stonetalon Mountains",
-        "status": "active",
-        "objective": "Collect eight Crystalized Scales for Collin Mauren in Stormwind.",
-        "description": "Mauren seeks basilisk scales from the Charred Vale as a spell reagent. The tracker still shows zero of eight; no new Stonetalon journey or reward is added.",
+        "readyForTurnIn": false,
         "objectives": [
           {
-            "name": "Crystalized Scales",
             "current": 0,
-            "total": 8
-          }
-        ],
-        "sourceUrl": "https://www.wowhead.com/classic/quest=1078/retrieval-for-mauren",
-        "rawStatus": "0/8 Crystalized Scales",
-        "countedAsDelivered": false,
-        "officialApiVerified": false,
-        "newToday": false
-      },
-      {
-        "id": 3765,
-        "name": "The Corruption Abroad",
-        "level": 24,
-        "groupLabel": "Stormwind City",
-        "status": "completed-by-user-convention",
-        "objective": "Answer Argos Nightwhisper’s request to contact Gershala Nightwhisper in Auberdine.",
-        "description": "The brothers’ appeal connects Stormwind with the troubles of Darkshore. Already recorded complete on 16 November, this remains a completed line rather than another new victory or a new crossing tonight.",
-        "newToday": false,
-        "sourceUrl": "https://classicdb.ch/?quest=3765",
-        "rawStatus": "Quest Complete!",
-        "countedAsDelivered": true,
-        "officialApiVerified": false
-      },
-      {
-        "name": "What Comes Around…",
-        "level": "25D",
-        "groupLabel": "The Stockade",
-        "status": "completed-by-user-convention",
-        "objectives": [
+            "total": 15,
+            "name": "Skeletal Fiends"
+          },
           {
-            "name": "Head of Targorr",
             "current": 1,
-            "total": 1
+            "total": 15,
+            "name": "Skeletal Horrors"
           }
-        ],
-        "rawStatus": "Quest Complete!",
-        "id": 386,
-        "newToday": true,
-        "countedAsDelivered": true,
-        "officialApiVerified": false
+        ]
       },
       {
-        "name": "Quell the Uprising",
-        "level": "26D",
-        "groupLabel": "The Stockade",
-        "status": "completed-by-user-convention",
+        "id": 133,
+        "name": "Ghoulish Effigy",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/133",
+        "objectiveProgress": "4/7 Ghoul Ribs",
+        "progress": "4/7 Ghoul Ribs",
+        "level": 27,
+        "readyForTurnIn": false,
         "objectives": [
           {
-            "name": "Defias Prisoner slain",
-            "current": 10,
-            "total": 10
-          },
-          {
-            "name": "Defias Convict slain",
-            "current": 8,
-            "total": 8
-          },
-          {
-            "name": "Defias Insurgent slain",
-            "current": 8,
-            "total": 8
+            "current": 4,
+            "total": 7,
+            "name": "Ghoul Ribs"
           }
-        ],
-        "rawStatus": "Quest Complete!",
-        "id": 387,
-        "newToday": true,
-        "countedAsDelivered": true,
-        "officialApiVerified": false
+        ]
       },
       {
-        "name": "The Color of Blood",
-        "level": "26D",
-        "groupLabel": "The Stockade",
-        "status": "completed-by-user-convention",
+        "id": 173,
+        "name": "Worgen in the Woods",
+        "status": "active",
+        "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/173",
+        "objectiveProgress": "0/6 Nightbane Shadow Weavers",
+        "progress": "0/6 Nightbane Shadow Weavers",
+        "level": 28,
+        "readyForTurnIn": false,
         "objectives": [
           {
-            "name": "Red Wool Bandana",
-            "current": 10,
-            "total": 10
+            "current": 0,
+            "total": 6,
+            "name": "Nightbane Shadow Weavers"
           }
-        ],
-        "rawStatus": "Quest Complete!",
-        "id": 388,
-        "newToday": true,
-        "countedAsDelivered": true,
-        "officialApiVerified": false
+        ]
+      },
+      {
+        "id": 181,
+        "name": "Look to the Stars",
+        "status": "active",
+        "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/181",
+        "objectiveProgress": "0/1 Ogre’s Monocle",
+        "progress": "0/1 Ogre’s Monocle",
+        "level": 30,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 0,
+            "total": 1,
+            "name": "Ogre’s Monocle"
+          }
+        ]
+      },
+      {
+        "id": 2926,
+        "name": "Gnogaine",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/2926",
+        "objectiveProgress": "0/1 Full Leaden Collection Phial",
+        "progress": "0/1 Full Leaden Collection Phial",
+        "level": 27,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 0,
+            "total": 1,
+            "name": "Full Leaden Collection Phial"
+          }
+        ]
       }
     ],
-    "source": "assets/images/screenshots/quest-tracker-20261118.png",
-    "scope": "All eleven tracked entries are visible. Quest Complete! counts as delivered in the Chronicle. Exact hand-in times, rewards and level changes are unreported. Unlisted quest outcomes are not inferred."
+    "screenshot": "assets/images/screenshots/WoWScrnShot_120326_195727.jpg",
+    "visibleEntryCount": 12,
+    "trackerQuestCount": 16,
+    "characterLevel": 28,
+    "isPartial": true,
+    "source": "assets/images/screenshots/WoWScrnShot_120326_195727.jpg",
+    "scope": "Questie · 19:57:27 · 12 visible entries of 16. Two marked complete."
   },
   "currentQuestUpdates": {
     "riverpawGnollBounty": {
@@ -4210,14 +4975,14 @@
       "narrativeContinuity": "Xuthar has travelled to the western edge of the forest following the Riverpaw hunt; the next full chapter can begin after his entry into Westfall."
     }
   ],
-  "latestPhotographedZone": "Duskwood · Manor Mistmantle",
-  "latestPhotographedAt": "2026-11-29 16:44:50",
+  "latestPhotographedZone": "Tirisfal Glades · Ruins of Lordaeron",
+  "latestPhotographedAt": "2026-12-03 20:54:32",
   "currentJourney": {
-    "date": "2026-11-29",
-    "zone": "Duskwood",
-    "location": "Manor Mistmantle and Darkshire",
-    "activity": "Stalvan defeated and the family ring returned to Madame Eva",
-    "bookAnchor": "x-nov29-family-ring"
+    "date": "2026-12-03",
+    "zone": "Tirisfal Glades",
+    "location": "Ruins of Lordaeron · last photograph",
+    "activity": "Xuthar and Carro cleared Shadowfang Keep and the Ruins of Lordaeron",
+    "bookAnchor": "x-dec03-rule"
   },
   "currentEquipmentReports": [
     {
@@ -7199,9 +7964,10 @@
       "Solomon’s Law",
       "Theocritus’ Retrieval",
       "Blackrock Menace",
-      "A Watchful Eye"
+      "A Watchful Eye",
+      "Sven's Camp"
     ],
-    "count": 39,
+    "count": 40,
     "officialApiVerified": false,
     "recordedAt": "2026-11-14",
     "screenshotEvidence": "UI snapshot ready-for-turn-in is interpreted as delivered for story/manual presentation only",
@@ -8904,10 +9670,10 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1795967993,
+    "checkedAt": 1796329940,
     "level": 28,
-    "completedCount": 303,
-    "activeCount": 15,
+    "completedCount": 309,
+    "activeCount": 16,
     "active": [
       {
         "id": 133,
@@ -8932,6 +9698,10 @@
       {
         "id": 181,
         "name": "Look to the Stars"
+      },
+      {
+        "id": 6981,
+        "name": "The Glowing Shard"
       },
       {
         "id": 971,
@@ -8971,7 +9741,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "29 November 2026 · The Legend of Stalvan complete · level 28 · 303 completed quest IDs and 15 active.",
+  "lastEditorialUpdate": "3 December 2026 · Level 28 · 309 completed quest IDs and 16 active",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -9690,5 +10460,393 @@
     ],
     "nextTelescopeQuest": 181,
     "workflow": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/46281461901"
-  }
+  },
+  "officialQuestAuditDec03": {
+    "previousPublished": {
+      "checkedAt": 1795967993,
+      "level": 28,
+      "completedCount": 303,
+      "activeCount": 15,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796329940,
+      "level": 28,
+      "completedCount": 309,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      92415,
+      95161,
+      95189,
+      95195,
+      95204,
+      95250
+    ],
+    "hordeVariant": 95204,
+    "additionalActive": [
+      6981
+    ],
+    "personalCompletionsOnTracker": [
+      230,
+      97894
+    ],
+    "sourceCommit": "0e7ae97"
+  },
+  "trackerArchive": [
+    {
+      "id": "2026-11-18-stockade-finale-questie",
+      "day": "2026-11-18",
+      "interface": "Questie Tracker · 11/40 · eleven visible entries",
+      "trackerQuestCount": 11,
+      "visibleEntryCount": 11,
+      "isPartial": false,
+      "zone": "Stormwind · The Stockade",
+      "visibleCoordinates": null,
+      "characterLevel": 23,
+      "visibleQuests": [
+        {
+          "id": 97894,
+          "name": "Business in Auberdine",
+          "level": 17,
+          "groupLabel": "Darkshore",
+          "status": "completed-by-user-convention",
+          "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
+          "description": "A worried Stormwind merchant asks after his brother’s fortunes in Auberdine. The completed entry remains in the tracker; it is not a new Darkshore journey tonight.",
+          "newToday": false,
+          "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/97894",
+          "rawStatus": "Quest Complete!",
+          "countedAsDelivered": true,
+          "officialApiVerified": false
+        },
+        {
+          "id": 2923,
+          "name": "Tinkmaster Overspark",
+          "level": "26D",
+          "groupLabel": "Gnomeregan",
+          "status": "completed-by-user-convention",
+          "objective": "Speak with Tinkmaster Overspark in Ironforge about Techbot.",
+          "description": "Brother Sarno directs help toward the inventor whose once-useful Techbot has malfunctioned. This is the introductory assignment, not completion of the Techbot follow-up or a Gnomeregan dungeon run.",
+          "sourceUrl": "https://classicdb.ch/?quest=2923",
+          "rawStatus": "Quest Complete!",
+          "countedAsDelivered": true,
+          "officialApiVerified": false,
+          "newToday": false
+        },
+        {
+          "id": 2928,
+          "name": "Gyrodrillmatic Excavationators",
+          "level": "30D",
+          "groupLabel": "Gnomeregan",
+          "status": "active",
+          "objective": "Collect 24 Robo-mechanical Guts for Shoni in Stormwind.",
+          "description": "Shoni needs robot parts to keep her excavation machines working. The tracker still shows no parts collected; this remains a future expedition.",
+          "objectives": [
+            {
+              "name": "Robo-mechanical Guts",
+              "current": 0,
+              "total": 24
+            }
+          ],
+          "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/2928",
+          "rawStatus": "0/24 Robo-mechanical Guts",
+          "countedAsDelivered": false,
+          "officialApiVerified": false,
+          "newToday": false
+        },
+        {
+          "id": 145,
+          "name": "Messenger to Darkshire",
+          "level": 18,
+          "groupLabel": "Redridge Mountains",
+          "status": "completed-by-user-convention",
+          "objective": "Carry Magistrate Solomon’s plea to Lord Ello Ebonlocke in Darkshire.",
+          "description": "Solomon seeks help from the Night Watch for Lakeshire’s defence. This completed assignment records an appeal between threatened towns; the photographs do not establish a Darkshire visit time or completion of every later messenger stage.",
+          "newToday": false,
+          "sourceUrl": "https://classicdb.ch/?quest=145",
+          "rawStatus": "Quest Complete!",
+          "countedAsDelivered": true,
+          "officialApiVerified": false
+        },
+        {
+          "name": "Shadow Magic",
+          "level": "23+",
+          "groupLabel": "Redridge Mountains",
+          "status": "active",
+          "objectives": [
+            {
+              "name": "Midnight Orb",
+              "current": 0,
+              "total": 3
+            }
+          ],
+          "rawStatus": "0/3 Midnight Orb"
+        },
+        {
+          "name": "Tharil’zun",
+          "level": "25+",
+          "groupLabel": "Redridge Mountains",
+          "status": "active",
+          "objectives": [
+            {
+              "name": "Tharil’zun’s Head",
+              "current": 0,
+              "total": 1
+            }
+          ],
+          "rawStatus": "0/1 Tharil’zun’s Head"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren",
+          "level": 26,
+          "groupLabel": "Stonetalon Mountains",
+          "status": "active",
+          "objective": "Collect eight Crystalized Scales for Collin Mauren in Stormwind.",
+          "description": "Mauren seeks basilisk scales from the Charred Vale as a spell reagent. The tracker still shows zero of eight; no new Stonetalon journey or reward is added.",
+          "objectives": [
+            {
+              "name": "Crystalized Scales",
+              "current": 0,
+              "total": 8
+            }
+          ],
+          "sourceUrl": "https://www.wowhead.com/classic/quest=1078/retrieval-for-mauren",
+          "rawStatus": "0/8 Crystalized Scales",
+          "countedAsDelivered": false,
+          "officialApiVerified": false,
+          "newToday": false
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad",
+          "level": 24,
+          "groupLabel": "Stormwind City",
+          "status": "completed-by-user-convention",
+          "objective": "Answer Argos Nightwhisper’s request to contact Gershala Nightwhisper in Auberdine.",
+          "description": "The brothers’ appeal connects Stormwind with the troubles of Darkshore. Already recorded complete on 16 November, this remains a completed line rather than another new victory or a new crossing tonight.",
+          "newToday": false,
+          "sourceUrl": "https://classicdb.ch/?quest=3765",
+          "rawStatus": "Quest Complete!",
+          "countedAsDelivered": true,
+          "officialApiVerified": false
+        },
+        {
+          "name": "What Comes Around…",
+          "level": "25D",
+          "groupLabel": "The Stockade",
+          "status": "completed-by-user-convention",
+          "objectives": [
+            {
+              "name": "Head of Targorr",
+              "current": 1,
+              "total": 1
+            }
+          ],
+          "rawStatus": "Quest Complete!",
+          "id": 386,
+          "newToday": true,
+          "countedAsDelivered": true,
+          "officialApiVerified": false
+        },
+        {
+          "name": "Quell the Uprising",
+          "level": "26D",
+          "groupLabel": "The Stockade",
+          "status": "completed-by-user-convention",
+          "objectives": [
+            {
+              "name": "Defias Prisoner slain",
+              "current": 10,
+              "total": 10
+            },
+            {
+              "name": "Defias Convict slain",
+              "current": 8,
+              "total": 8
+            },
+            {
+              "name": "Defias Insurgent slain",
+              "current": 8,
+              "total": 8
+            }
+          ],
+          "rawStatus": "Quest Complete!",
+          "id": 387,
+          "newToday": true,
+          "countedAsDelivered": true,
+          "officialApiVerified": false
+        },
+        {
+          "name": "The Color of Blood",
+          "level": "26D",
+          "groupLabel": "The Stockade",
+          "status": "completed-by-user-convention",
+          "objectives": [
+            {
+              "name": "Red Wool Bandana",
+              "current": 10,
+              "total": 10
+            }
+          ],
+          "rawStatus": "Quest Complete!",
+          "id": 388,
+          "newToday": true,
+          "countedAsDelivered": true,
+          "officialApiVerified": false
+        }
+      ],
+      "source": "assets/images/screenshots/quest-tracker-20261118.png",
+      "scope": "All eleven tracked entries are visible. Quest Complete! counts as delivered in the Chronicle. Exact hand-in times, rewards and level changes are unreported. Unlisted quest outcomes are not inferred.",
+      "offScreen": [
+        {
+          "name": "An Enticing Offer",
+          "lastSeen": "1/6 Vial of Animal Blood and 0/18 Duskweed Petal at 15:36",
+          "latestStatus": "not visible in 18:41 crop; outcome unknown"
+        },
+        {
+          "name": "Bottles and Baubles",
+          "lastSeen": "4/6 Shiny Junk at 15:27",
+          "latestStatus": "not visible; outcome unknown"
+        },
+        {
+          "name": "A Net Disaster",
+          "lastSeen": "2/7 Half-Eaten Fish at 15:27",
+          "latestStatus": "not visible; outcome unknown"
+        },
+        {
+          "name": "Camping 101: Fishing",
+          "lastSeen": "Ready for turn-in at 15:27",
+          "latestStatus": "not visible; delivery unknown"
+        }
+      ]
+    }
+  ]
 }

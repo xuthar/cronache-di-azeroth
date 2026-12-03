@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -282,8 +282,7 @@
     {
       "id": 97894,
       "objective": "Check on Gorbold Steelhand in Auberdine for his brother Borgus.",
-      "source": "editorial-paraphrase-of-quest-reference",
-      "referenceUrl": "https://db.icy-veins.com/wow-forever/quests/97894"
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/97894"
     },
     {
       "id": 2923,
@@ -658,6 +657,46 @@
       "id": 181,
       "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
       "sourceUrl": "https://guide.wow4ever.se/en/quests/181"
+    },
+    {
+      "id": 95250,
+      "objective": "Defeat the Baron, take his head and return to Captain Truman inside the ruins.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/95250"
+    },
+    {
+      "id": 95189,
+      "objective": "Bring the Crest of Lordaeron to Lady Dena Kennedy in Stormwind. The EU record also lists the Horde variant #95204.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/95189"
+    },
+    {
+      "id": 95204,
+      "objective": "The Horde version names Oran Snakewrithe in Undercity. The Alliance account follows #95189 to Lady Dena Kennedy. Both IDs occur in the EU profile.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/95204"
+    },
+    {
+      "id": 95195,
+      "objective": "Collect ten Bloodied Insignias from the fallen and bring them to General Marcus Jonathan in Stormwind.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/95195"
+    },
+    {
+      "id": 92415,
+      "objective": "Recover the Blood-Stained Letter beside Edward Heartweaver in the graveyard and bring it to Orphan Matron Nightingale in Stormwind.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/92415"
+    },
+    {
+      "id": 95161,
+      "objective": "Bring Edward’s letter to Avette Fellwood, Jeremy Heartweaver’s adoptive mother in Darkshire.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/95161"
+    },
+    {
+      "id": 230,
+      "objective": "Recover the small book buried at Sven’s farm and take it to Sven at his camp.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/230"
+    },
+    {
+      "id": 6981,
+      "objective": "Take the glowing shard to Ratchet and find someone who can tell you more about it.",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/6981"
     }
   ],
   "episodes": [
@@ -1369,6 +1408,80 @@
       "teaser": "Another promise in Duskwood concerned a mirror. Mary had thrown it behind the barn, and the trail led from there to the Insane Ghoul in Tranquil Gardens. When Xuthar took the recovered glass to Viktori, the gnome turned it towards the sky. His star-viewing instrument had its mirror and still needed more work.",
       "sourceNote": "First recorded complete by 29 November 2026 in the Forever EU profile. The scene in the living book is an original dramatisation.",
       "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec03-head",
+      "title": "Abominable Creatures",
+      "subtitle": "Abominable Creatures",
+      "questIds": [
+        95250
+      ],
+      "bookAnchor": "x-dec03-head",
+      "teaser": "The captain remembers his lord as the tallest man in the company. Carro helps bear the canvas up the steps. When the priest draws back its edge, Truman would sooner believe a stranger has mocked him than admit what the Scourge has made of his commander.",
+      "sourceNote": "Completion flags in the 3 December Forever EU check. The story dramatises the Alliance route.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec03-crest",
+      "title": "Crest of Lordaeron",
+      "subtitle": "Crest of Lordaeron",
+      "questIds": [
+        95189,
+        95204
+      ],
+      "bookAnchor": "x-dec03-crest",
+      "teaser": "Carro chalks a tiny crack on the emblem they saved. In Stormwind a restorer puts her finger to the mark and sees how a craftsman of the lost kingdom joined the metal. Lady Dena makes room in her gallery.",
+      "sourceNote": "Completion flags in the 3 December Forever EU check. The story dramatises the Alliance route.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec03-ten",
+      "title": "Bloodied Insignia",
+      "subtitle": "Bloodied Insignia",
+      "questIds": [
+        95195
+      ],
+      "bookAnchor": "x-dec03-ten",
+      "teaser": "One of the ten pins still holds a length of blue thread. Carro asks the general to send that home as well. While a column rides past in the sun, the general begins the work of finding the soldiers’ families.",
+      "sourceNote": "Completion flags in the 3 December Forever EU check. The story dramatises the Alliance route.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec03-jeremy",
+      "title": "Remember That I Love You · A Name at the Orphanage",
+      "subtitle": "Remember That I Love You",
+      "questIds": [
+        92415
+      ],
+      "bookAnchor": "x-dec03-jeremy",
+      "teaser": "A father went to the ruins every week to look for his lost boy. Xuthar unfolds the last message Edward wrote to his wife. In an orphanage full of noise, the matron hears one surname and remembers a living child.",
+      "sourceNote": "Completion flags in the 3 December Forever EU check. The story dramatises the Alliance route.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec03-avette",
+      "title": "Remember That I Love You · The Keeper of the Letter",
+      "subtitle": "Remember That I Love You",
+      "questIds": [
+        95161
+      ],
+      "bookAnchor": "x-dec03-avette",
+      "teaser": "On the last mile the priest rehearses a magnificent speech. At the door he finds a small coat drying and a mother determined to let her silent boy heal. She takes the letter to keep for him until he is older.",
+      "sourceNote": "Completion flags in the 3 December Forever EU check. The story dramatises the Alliance route.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec03-sven",
+      "title": "The Man in the Other Column",
+      "subtitle": "Two errands in the tracker",
+      "questIds": [
+        230,
+        97894
+      ],
+      "bookAnchor": "x-dec03-sven",
+      "teaser": "Duskwood earth clings to a book without a title. Sven has a new reason to search for the stranger at his farm. Someone witnessed what happened to his family.",
+      "sourceNote": "Two tracker entries · personal ledger only.",
+      "verifiedByBlizzard": false
     }
   ],
   "recollections": [

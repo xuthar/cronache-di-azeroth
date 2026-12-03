@@ -3,7 +3,7 @@
  'use strict';
  const page=document.body.dataset.page;
  if(!['xuthar','journal'].includes(page))return;
- const source='assets/data/xuthar-quest-log.json?v=20261129-stalvan';
+ const source='assets/data/xuthar-quest-log.json?v=20261203-lordaeron';
  const officialFeed='https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json';
  const make=(tag,cls,txt)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el};
  function questCard(quest,ready){
@@ -44,7 +44,7 @@
    const lead=make('p','xql-lead',data.lastEditorialUpdate || 'Recorded journeys and earlier field reports.');
    head.append(over,title,lead);
    const metrics=make('div','xql-metrics');
-    for(const [value,label] of [[data.confirmedCompleted?.length||0,'Completions with field notes'],[data.questCompletionByConvention?.count||0,'Completed by Chronicle convention'],[data.latestVisibleObjectives?.visibleQuests?.length||0,'Latest photographed quest list'],[data.active?.length||0,'Current active quests']]){
+    for(const [value,label] of [[data.confirmedCompleted?.length||0,'Completions with field notes'],[data.questCompletionByConvention?.count||0,'Completed by Chronicle convention'],[data.latestVisibleObjectives?.visibleQuests?.length||0,'Latest photographed quest list'],[data.active?.length||0,'Open in the personal Chronicle']]){
       const stat=make('div','xql-metric');
       stat.append(make('strong','',String(value)),make('span','',label));metrics.append(stat);
    }
@@ -322,8 +322,8 @@
    }
    const board=make('div','xql-board');
    for(const [items,label,cls,ready] of [
-     [data.readyForTurnIn,'Completed · historical 6 Nov Ready list','xql-group-ready',true],
-     [data.active,'In progress · latest official profile','xql-group-active',false]
+     [data.readyForTurnIn,'Ready in Questie · counted as delivered','xql-group-ready',true],
+     [data.active,'Still open · personal Chronicle','xql-group-active',false]
    ]){
      const group=make('div','xql-group '+cls);group.append(make('h3','xql-group-heading',label));
      const grid=make('div','xql-list');

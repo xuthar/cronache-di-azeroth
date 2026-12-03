@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1795967993,
+  "exportedAt": 1796329940,
   "characters": [
     {
       "id": "xuthar",
@@ -17,18 +17,18 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 303,
+      "questsCompleted": 309,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1795967993,
+      "checkedAt": 1796329940,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1795967993,
-          "inProgressCount": 15,
-          "completedCount": 303,
+          "snapshotAt": 1796329940,
+          "inProgressCount": 16,
+          "completedCount": 309,
           "inProgress": [
             {
               "id": 133,
@@ -53,6 +53,10 @@
             {
               "id": 181,
               "name": "Look to the Stars"
+            },
+            {
+              "id": 6981,
+              "name": "The Glowing Shard"
             },
             {
               "id": 971,
@@ -305,6 +309,7 @@
             91775,
             91777,
             92124,
+            92415,
             92742,
             92744,
             92745,
@@ -325,6 +330,11 @@
             94778,
             94779,
             95065,
+            95161,
+            95189,
+            95195,
+            95204,
+            95250,
             95772,
             95795,
             95810,
@@ -737,7 +747,7 @@
               "briefing": "Oh my! Must have missed this the first time. In the registry, right beneath the first address for Stalvan there's another one listed, only…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 70,
@@ -746,7 +756,7 @@
               "briefing": "The name Stalvan rings a bell. I remember now. Many years back, on a stormy night, a messenger came in, seeking refuge for the…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 71,
@@ -764,7 +774,7 @@
               "briefing": "My father was the caretaker of the estate long before I was. He had to mop the blood up after the massacre. But that's…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 74,
@@ -773,7 +783,7 @@
               "briefing": "Inside the crate you find various objects: musty heirlooms, a family portrait, a few hunting trophies and some old books. Near the bottom, underneath…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 75,
@@ -782,7 +792,7 @@
               "briefing": "There was a bundle of parchments in the chest upstairs when I moved into this place. I looked at them once when I first…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 76,
@@ -800,7 +810,7 @@
               "briefing": "I know of someone who might be able to assist you. Back when I was leading the Stormwind Guard, we used to get drinks…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 79,
@@ -809,7 +819,7 @@
               "briefing": "I followed the legend of that Stalvan character for years. When those visiting nobles were slaughtered a few years back I went with Haggard…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 80,
@@ -818,7 +828,7 @@
               "briefing": "I have had my eye on that creep, Stalvan, for quite sometime. But if this page was written by the same hand it proves…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 83,
@@ -944,7 +954,7 @@
               "briefing": "Let Commander Ebonlocke know immediately that the handwriting matched, Xuthar! Her suspicions were correct!",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98,
@@ -953,7 +963,7 @@
               "briefing": "Stalvan Mistmantle led a life of depravity. Innocent victims died by his hand. Undoubtedly he is guilty of countless crimes. Now the lunatic threatens…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 102,
@@ -1439,7 +1449,7 @@
               "briefing": "The looking glass was one of my finest treasures until. . .the incident. After that happened, I discarded it behind the barn. There was…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 178,
@@ -2315,6 +2325,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 92415,
+              "title": "Remember That I Love You",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 92742,
               "title": "Testing the Wells",
               "area": "Westfall",
@@ -2493,6 +2512,51 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 95161,
+              "title": "Remember That I Love You",
+              "area": "Duskwood",
+              "briefing": "If you're looking for Jeremy Heartweaver, your best bet is to talk to his newly adopted mother, Avette Fellwood out in Duskwood. Sweet woman.…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95189,
+              "title": "Crest of Lordaeron",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95195,
+              "title": "Bloodied Insignia",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95204,
+              "title": "Crest of Lordaeron",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95250,
+              "title": "Abominable Creatures",
+              "area": "Ruins of Lordaeron",
+              "briefing": "What do you want, {race}? Can't you see there is a war to be won? My master has already charged into the fray and…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 95772,
@@ -3126,19 +3190,14 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            69,
-            70,
-            72,
-            74,
-            75,
-            78,
-            79,
-            80,
-            97,
-            98,
-            177
+            92415,
+            95161,
+            95189,
+            95195,
+            95204,
+            95250
           ],
-          "comparedWithSnapshotAt": 1795915232,
+          "comparedWithSnapshotAt": 1796288753,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3146,15 +3205,15 @@
           "secondaryCount": 3
         },
         "equipment": {
-          "equippedCount": 13
+          "equippedCount": 14
         },
         "reputations": {
           "trackedCount": 4
         },
         "achievements": {
-          "trackedCount": 22
+          "trackedCount": 25
         },
-        "profileCheckedAt": 1795967993
+        "profileCheckedAt": 1796329940
       }
     }
   ],

@@ -778,6 +778,55 @@ window.CHRONICLES = {
   ],
   "stories": [
     {
+      "id": "pyrewood-ashcrombe",
+      "title": "The First Notch",
+      "zone": "Shadowfang Keep",
+      "region": "Eastern Kingdoms",
+      "kind": "After the expedition · A northern tale",
+      "excerpt": "Ashcrombe kept a tally in his cell. Now he has a question for the woman whose kitchen overlooks the gate.",
+      "text": [
+        "“Have you any vinegar?”",
+        "The old woman looked at Ashcrombe for a long time. He had straw in his hair. The edge of his robe had been trodden on so often that the hem stood up by itself in little black spikes. At this hour in Pyrewood people asked to be let in, or to be let out, or for somebody to stand well back from a door.",
+        "“For cleaning,” he added.",
+        "She slid a small brown jar onto the sill. Ashcrombe dipped a corner of his sleeve in it and rubbed at the pane beside her head. A clean stroke appeared, the length of a forefinger. He looked round for a better rag.",
+        "In the lower cells of the Keep, he explained, there was a crack in the wall with the most remarkable view. Through it one could make out this window and very little else. For some weeks now the view had been growing steadily darker. He had thought a good deal about what he would like to do first when he was free.",
+        "The woman went away. He had done half the pane when she came back with a piece of flannel and a lamp.",
+        "“Was it lit?” she asked.",
+        "“What?”",
+        "“The night the wind blew from the mill. I went up to help my sister. I left the boy to do it and he said he had. I’ve sometimes wondered.”",
+        "Ashcrombe dried the glass. At the top of the hill, against a low flying rag of cloud, the dwarf and the priest were making their way across the high bridge. He could just distinguish the long tail of the cat. He put the lamp where the spent candle stub stood and touched a blue finger to the wick.",
+        "“Six nights,” he said. “He came and lit it six nights running. The first night he burned his finger. He took enormous care after that.”",
+        "The woman turned her chair a little towards the window. The sorcerer brought out his piece of wood and worked his thumbnail into the first notch until it was white and clean.",
+        "“Does the boy live near here?” he asked.",
+        "“In this house.”",
+        "“Then, if you’ll let me wait a little, I can do the second thing as well.”"
+      ]
+    },
+    {
+      "id": "lordaeron-blue-thread",
+      "title": "The Seam on the Inside",
+      "zone": "Ruins of Lordaeron",
+      "region": "Eastern Kingdoms",
+      "kind": "After the expedition · A northern tale",
+      "excerpt": "Ten badges come to Stormwind. Finding the owner of the seventh takes a girl who has never seen Lordaeron.",
+      "text": [
+        "At the seventh house a girl told the clerk that his spool was upside down.",
+        "It was a sketch on an envelope. He had drawn it because a dwarf called Steelcave, who had come in with a priest and the badges of ten dead soldiers, wanted a bit of thread kept with one of them.",
+        "“Does it make a difference?”",
+        "“Yes,” she said. “Show me.”",
+        "He opened the packet. She took the badge by the edge. She had been born in Stormwind. Her mother had come south while the bells in the capital were still ringing. He was trying to give her some idea of where the little piece of silver had been found when she took him by the sleeve and led him into the house.",
+        "On the inner wall hung a coat, carefully brushed and much too big for either of the women who lived there. The girl turned it round and lifted the collar. A loop of blue thread grew out of the seam. Whoever had tied it had done a very odd thing. They had wound it four times round the loop and brought the last turn the wrong way through.",
+        "“My mother can do it one-handed,” said the girl. “She showed me how. You take hold of the end that looks as if nothing’s going to happen.”",
+        "The loop came loose. She did it up again. He put the badge into her other hand. The two little blue knots lay side by side, identical down to the crookedness of the last turn.",
+        "He took out his list. There were still five houses to call at in this street.",
+        "“Who did she tie it for?”",
+        "“I’ve no idea,” the girl said. “She sewed for everyone.”",
+        "He was halfway through putting the silver away when she fetched a second chair.",
+        "“But she’ll remember,” she said.",
+        "And that was how the general’s clerk came to spend an entire afternoon in a sunny room in Stormwind learning the names of forty people who had once lived in the same street in Lordaeron."
+      ]
+    },
+    {
       "id": "duskwood-last-bell-hallows-end",
       "title": "The Bell That Rang After Midnight",
       "zone": "Duskwood",

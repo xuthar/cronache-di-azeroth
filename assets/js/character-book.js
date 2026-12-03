@@ -27,7 +27,8 @@
     const paragraphs=Array.isArray(chapter.paragraphs)?chapter.paragraphs:[];
     if(!paragraphs.length)return [{...chapter,type:'chapter',sourceId:chapter.id,sourceParagraphStart:0,part:1,partTotal:1}];
     const maxCharacters=compact==='print'?1550:compact?570:820;
-    const maxParagraphs=compact==='print'?4:2;
+    // Short exchanges can share a leaf without changing earlier chapters or the character limit.
+    const maxParagraphs=compact==='print'||chapter.maxParagraphsPerLeaf===4?4:2;
     const parts=[];let group=[],characters=0,start=0;
     for(let i=0;i<paragraphs.length;i++){
       const text=String(paragraphs[i]);
@@ -330,7 +331,7 @@
       menu.textContent=open?'Close':'Menu';
     });
   }
-  fetch('assets/data/character-books.json?v=20261130-wailing-caverns',{cache:'no-cache'})
+  fetch('assets/data/character-books.json?v=20261203-lordaeron',{cache:'no-cache'})
     .then(res=>{if(!res.ok)throw Error('Cannot load book data');return res.json();})
     .then(data=>{
       if(data.schemaVersion!==1||!Array.isArray(data.volumes))throw Error('Unsupported book catalogue');

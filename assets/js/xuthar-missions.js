@@ -7,7 +7,7 @@
   const mount=document.getElementById('quests-archive');
   if(!mount)return;
   const feed='https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json';
-  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261129-stalvan';
+  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261203-lordaeron';
   const sourceLink='https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/xuthar-morvayne';
   const make=(tag,cls,value)=>{
     const el=document.createElement(tag);
@@ -107,7 +107,7 @@
     const header=make('div','qm-section-header'),heading=make('div','');
     text(heading,'span','qm-eyebrow','BLIZZARD EU / CURRENT QUEST LOG');
     text(heading,'h2','','Official API snapshot · In progress');
-    header.append(heading,make('p','','These are Blizzard\'s last published quest states, which may lag behind Xuthar\'s newer in-game tracker. Objective progress is not provided by this API.'));
+    header.append(heading,make('p','','A Personal Chronicle badge marks a reported completion or a ready quest counted as delivered by Xuthar. The Blizzard total still includes that quest while its ID is listed as active.'));
     section.append(header);
     if(!Array.isArray(quests?.inProgress)){
       section.append(make('p','qm-note','The official API did not provide the list of active quests for this snapshot.'));
@@ -123,9 +123,9 @@
       const card=make('article','qm-mission qm-mission-active');
       const head=make('header','qm-mission-head'),left=make('div','');
       const newer=playerConfirmed.has(quest.id);
-      text(left,'span','qm-mission-area',newer?'OLDER BLIZZARD SNAPSHOT':'CURRENT BLIZZARD SNAPSHOT');
+      text(left,'span','qm-mission-area',newer?'ACTIVE IN THE EU PROFILE':'CURRENT BLIZZARD SNAPSHOT');
       text(left,'h3','',safeTitle(quest.name,quest.id));
-      head.append(left,make('span',newer?'qm-verified':'qm-in-progress',newer?'✓ Player confirmed complete':'● In progress'));
+      head.append(left,make('span',newer?'qm-verified':'qm-in-progress',newer?'✓ Personal Chronicle':'● In progress'));
       card.append(head);
       const objective=notesById.get(quest.id)?.objective;
       if(objective)text(card,'p','qm-mission-description',objective);
@@ -180,9 +180,10 @@
     for(const q of snapshot.advancedStages||[])
       text(done,'p','qm-field-complete','✓ '+q.name+' · first assignment completed (Pillagers and Looters); second assignment above is active');
     section.append(done);
-    const caveat=make('p','qm-active-caveat',snapshot.day==='2026-11-17'?'Fourteen of seventeen tracked quests are visible: twelve complete lines, including nine Redridge assignments. Prior Auberdine and Corruption completions are not new victories tonight. The two visible open tasks remain unfinished. Off-crop quests retain their last known states; the official API is shown separately.':snapshot.day==='2026-11-11'?'Today’s “Quest Complete!” entries follow Xuthar’s personal Chronicle convention. The Defias Brotherhood refers to the visible completed assignment, not a claim that all stages of the storyline are finished. The official Blizzard API may update later.':'Mission lines marked Quest Complete! follow Xuthar’s personal Chronicle convention. Quests missing from the prior tracker are treated as completed under his standing rule. The official Blizzard API may report older states.');
+    const caveat=make('p','qm-active-caveat',snapshot.day==='2026-12-03'?'The 19:57:27 tracker shows 12 of 16 entries. Two are complete in the personal Chronicle. The other four are below the visible part of the tracker.':snapshot.day==='2026-11-17'?'Fourteen of seventeen tracked quests are visible: twelve complete lines, including nine Redridge assignments. Prior Auberdine and Corruption completions are not new victories tonight. The two visible open tasks remain unfinished. Off-crop quests retain their last known states; the official API is shown separately.':snapshot.day==='2026-11-11'?'Today’s “Quest Complete!” entries follow Xuthar’s personal Chronicle convention. The Defias Brotherhood refers to the visible completed assignment, not a claim that all stages of the storyline are finished. The official Blizzard API may update later.':'Mission lines marked Quest Complete! follow Xuthar’s personal Chronicle convention. Quests missing from the prior tracker are treated as completed under his standing rule. The official Blizzard API may report older states.');
     section.append(caveat);
-    if(snapshot.day==='2026-11-17')section.append(link('The Night Redridge Answered · 9 Redridge quests, 19 Full HD photographs →','redridge-triumph-2026-11-17/'));
+    if(snapshot.day==='2026-12-03')section.append(link('Open the original tracker photograph →','gallery.html#shadowfang-keep-195727'));
+    else if(snapshot.day==='2026-11-17')section.append(link('The Night Redridge Answered · 9 Redridge quests, 19 Full HD photographs →','redridge-triumph-2026-11-17/'));
     else if(snapshot.id==='2026-11-16-evening-questie')section.append(link('Read Chapter 125 · One Ingredient Short →','book.html?character=xuthar#x-nov16-unfinished-roads'));
     else if(snapshot.day==='2026-11-14')section.append(link('Read Chapter LXXXVI · The Gates Beneath the City ↗','book.html?character=xuthar#x-nov14-stockades-call'));
     else section.append(link(snapshot.day==='2026-11-11'?'Read Chapters LX–LXI · Three Against the Dust ↗':snapshot.id==='2026-11-09-westfall-night-questie-five'?'Read Chapter LII · The Roads That Wait in Dreams ↗':'Read Chapter LI · What the Hills Demand ↗',snapshot.day==='2026-11-11'?'book.html?character=xuthar#x-nov11-defias-1':snapshot.id==='2026-11-09-westfall-night-questie-five'?'book.html?character=xuthar#x-sentinel-hill-nov9-evening-bed':'book.html?character=xuthar#x-westfall-ninth-nov-eight-paws','qm-field-link'));
@@ -207,7 +208,7 @@
       Array.isArray(quests?.completedQuestIds)&&Array.isArray(quests?.completedQuestDetails);
     if(!sourceValid)throw Error('Official completed quest archive is not yet available.');
     const completed=new Set(quests.completedQuestIds.filter(Number.isInteger));
-    const playerConfirmed=new Set((manual?.confirmedCompleted||[]).filter(q=>q.confirmationType==='explicit-player-report').map(q=>q.id));
+    const playerConfirmed=new Set((manual?.confirmedCompleted||[]).filter(q=>q.confirmationType==='explicit-player-report'||q.confirmationType==='completed-by-user-convention').map(q=>q.id));
     const notesById=new Map((editorial?.objectives||[]).filter(x=>Number.isInteger(x.id)).map(x=>[x.id,x]));
     const episodeList=Array.isArray(editorial?.episodes)?editorial.episodes:[];
     const recollections = new Map();
@@ -245,7 +246,7 @@
     const fieldReport=fieldReportSection(manual);
     if(fieldReport){
       const archive=make('details','qm-section');
-      archive.append(make('summary','','Earlier in-game quest tracker'),fieldReport);
+      archive.append(make('summary','','Open the last photographed quest tracker'),fieldReport);
       mount.append(archive);
     }
     mount.append(activeQuestSection(quests,playerConfirmed,notesById),storyCards(episodeList,completed,playerConfirmed));
@@ -301,12 +302,12 @@
       })
       .then(data => ({data, cached:false}))
       .catch(async () => {
-        const response = await fetch('assets/data/forever-progress.json?v=20261129-stalvan', {cache:'no-cache'});
+        const response = await fetch('assets/data/forever-progress.json?v=20261203-lordaeron', {cache:'no-cache'});
         if (!response.ok) throw Error('Archived feed unavailable');
         return {data:await response.json(), cached:true};
       }),
     fetch(editorialPath,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch('assets/data/xuthar-quest-log.json?v=20261129-stalvan',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
+    fetch('assets/data/xuthar-quest-log.json?v=20261203-lordaeron',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
   ]).then(([snapshot,editorial,manual])=>render(snapshot.data,editorial,manual,snapshot.cached))
     .catch(async()=>{mount.replaceChildren(
       make('p','qm-error','The verified Blizzard quest archive is temporarily unavailable. Previous manually recorded adventures remain in the Living Book.')

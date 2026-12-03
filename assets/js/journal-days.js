@@ -700,5 +700,86 @@ plans.push({
     }
   ]
 });
+plans.push({
+  "date": "2026-12-03",
+  "day": "Thursday, 3 December",
+  "title": "The Measure of a Kingdom",
+  "place": "Silverpine Forest · Tirisfal Glades · Stormwind · Darkshire",
+  "level": "Level 28 · Two victories",
+  "summary": "Two dungeons fell in one evening. Xuthar Morvayne and Carro Steelcave carried ten soldiers’ badges, a crest and a father’s letter out of a ruined kingdom.",
+  "reportUrl": "chronicle.html#lordaeron-2026-12-03",
+  "reportLabel": "Live Chronicle",
+  "bookUrl": "book.html?character=xuthar#x-dec03-rule",
+  "bookLabel": "The Last Witness · Chapters 267–300",
+  "dungeons": [
+    {
+      "url": "dungeons/shadowfang-keep.html",
+      "label": "Shadowfang Keep"
+    },
+    {
+      "url": "dungeons/ruins-of-lordaeron.html",
+      "label": "Ruins of Lordaeron"
+    }
+  ],
+  "photo": "assets/images/screenshots/WoWScrnShot_120326_205028.jpg",
+  "photoCaption": "20:50:28 · On the roof of Lordaeron, between the market and the graves.",
+  "stops": [
+    {
+      "time": "19:57:27",
+      "title": "The northern crossing",
+      "description": "A gryphon above violet water. Questie marks Sven’s Camp complete and repeats the earlier completion for Business in Auberdine."
+    },
+    {
+      "time": "20:00:22–20:04:22",
+      "title": "A blue door above Pyrewood",
+      "description": "Carro and Broken Tooth lead Xuthar from the torch posts into the rain. They stand together on the drawbridge of Shadowfang Keep."
+    },
+    {
+      "time": "20:05:50–20:07:01",
+      "title": "The keeper and the prisoner",
+      "description": "Rethilgore is down by the barred doors. Sorcerer Ashcrombe opens the Alliance route into the courtyard."
+    },
+    {
+      "time": "20:09:27–20:14:02",
+      "title": "From supper to the sky",
+      "description": "A kitchen, Silverlaine’s table and the stained glass behind Commander Springvale. Beyond the chapel the ground drops away on both sides of the wooden walk."
+    },
+    {
+      "time": "20:16:05–20:23:34",
+      "title": "Shadowfang Keep won",
+      "description": "Past Odo and Fenrus, the mage appears in the library. Nandos falls on the way up. At 20:23:34 Xuthar stands over Arugal beside his writing table."
+    },
+    {
+      "time": "20:25:55–20:39:34",
+      "title": "Across the north",
+      "description": "Rain, scaffolds, a solitary landing by the lake and finally the great banners on the way into Tirisfal."
+    },
+    {
+      "time": "20:40:44–20:45:11",
+      "title": "Truman awaits a tall man",
+      "description": "The captain wants news of his commander. Witherfang’s alley leads the two friends to the fallen Baron. The head must go back to a sentry who still remembers Garithos alive."
+    },
+    {
+      "time": "20:48:02–20:52:28",
+      "title": "Above a buried city",
+      "description": "The Abandoned lies still on Market Street. The friends balance on a high ridge of tiles. In the graveyard of Rath’mael they find the thread of the Heartweaver story."
+    },
+    {
+      "time": "20:54:00–20:54:32",
+      "title": "Two clearances, both friends standing",
+      "description": "The last journal screen shows Bjork down, six portraits crossed out, 12:26 and zero deaths in the Ruins. Carro passes on Bonerust Leggings. Xuthar rolls 89. Broken Tooth settles at their feet."
+    },
+    {
+      "time": "Quest aftermath",
+      "title": "Ten badges and one letter",
+      "description": "Stormwind takes custody of the crest and ten insignias. At the orphanage a lost boy gets his name back. In Darkshire his adoptive mother accepts Edward’s letter to keep until Jeremy is older."
+    },
+    {
+      "time": "21:32 · EU check",
+      "title": "Six new completion flags",
+      "description": "Level 28. The EU total rises from 303 to 309. It includes both versions of the crest. The Glowing Shard joins the 16 active entries. Blizzard supplies no individual hand-in times."
+    }
+  ]
+});
 return plans;
 })();

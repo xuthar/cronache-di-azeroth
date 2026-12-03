@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:01:16.520Z",
+  "updatedAt": "2026-12-03T20:32:18.417Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -769,6 +769,24 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=648"
+    },
+    {
+      "id": "wow-event-1802-1811836800000@wowlazymacros.com",
+      "title": "Midnight Dungeon Event",
+      "startAt": "2027-06-01T08:00:00.000Z",
+      "endAt": "2027-06-08T07:00:00.000Z",
+      "allDay": false,
+      "category": "Bonus events",
+      "url": "https://www.wowhead.com/event=1802"
+    },
+    {
+      "id": "wow-event-663-1811836800000@wowlazymacros.com",
+      "title": "PvP Brawl: Gravity Lapse",
+      "startAt": "2027-06-01T08:00:00.000Z",
+      "endAt": "2027-06-08T08:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=663"
     }
   ]
 }

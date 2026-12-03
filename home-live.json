@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-03T20:32:21.178Z"
+    "checkedAt": "2026-12-03T21:06:18.189Z"
   },
   "news": [
+    {
+      "title": "Blizzard Clarifies Onyixia Encounter in Latest WoW: Forever Podcast",
+      "url": "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
+      "category": "Forever",
+      "publishedAt": "2026-12-03T20:47:19.000Z"
+    },
     {
       "title": "Weekly Lockouts Confirmed for WoW: Forever Raids",
       "url": "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384080/top-1-mount-for-midnight-season-2-revealed-as-primeval-venomwing",
       "category": "Live",
       "publishedAt": "2026-12-03T19:33:56.000Z"
-    },
-    {
-      "title": "WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff",
-      "url": "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
-      "category": "Forever",
-      "publishedAt": "2026-12-03T19:30:16.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-03T20:32:21.177Z",
-  "generatedAt": "2026-12-03T20:32:21.082Z",
+  "newsUpdatedAt": "2026-12-03T21:06:18.188Z",
+  "generatedAt": "2026-12-03T21:06:18.180Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 03 Dec 2026 14:32:07 -0600",
+  "newsFeedBuiltAt": "Thu, 03 Dec 2026 15:06:16 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

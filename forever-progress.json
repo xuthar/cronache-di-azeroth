@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796288753,
+  "exportedAt": 1796329940,
   "characters": [
     {
       "id": "xuthar",
@@ -17,18 +17,18 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 303,
+      "questsCompleted": 309,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796288753,
+      "checkedAt": 1796329940,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796288753,
+          "snapshotAt": 1796329940,
           "inProgressCount": 16,
-          "completedCount": 303,
+          "completedCount": 309,
           "inProgress": [
             {
               "id": 133,
@@ -309,6 +309,7 @@
             91775,
             91777,
             92124,
+            92415,
             92742,
             92744,
             92745,
@@ -329,6 +330,11 @@
             94778,
             94779,
             95065,
+            95161,
+            95189,
+            95195,
+            95204,
+            95250,
             95772,
             95795,
             95810,
@@ -2319,6 +2325,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 92415,
+              "title": "Remember That I Love You",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 92742,
               "title": "Testing the Wells",
               "area": "Westfall",
@@ -2497,6 +2512,51 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 95161,
+              "title": "Remember That I Love You",
+              "area": "Duskwood",
+              "briefing": "If you're looking for Jeremy Heartweaver, your best bet is to talk to his newly adopted mother, Avette Fellwood out in Duskwood. Sweet woman.…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95189,
+              "title": "Crest of Lordaeron",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95195,
+              "title": "Bloodied Insignia",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95204,
+              "title": "Crest of Lordaeron",
+              "area": "Ruins of Lordaeron",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 95250,
+              "title": "Abominable Creatures",
+              "area": "Ruins of Lordaeron",
+              "briefing": "What do you want, {race}? Can't you see there is a war to be won? My master has already charged into the fray and…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 95772,
@@ -3129,8 +3189,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1796185988,
+          "newlyObservedCompletedIds": [
+            92415,
+            95161,
+            95189,
+            95195,
+            95204,
+            95250
+          ],
+          "comparedWithSnapshotAt": 1796288753,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3141,12 +3208,12 @@
           "equippedCount": 14
         },
         "reputations": {
-          "trackedCount": 5
+          "trackedCount": 4
         },
         "achievements": {
-          "trackedCount": 22
+          "trackedCount": 25
         },
-        "profileCheckedAt": 1796288753
+        "profileCheckedAt": 1796329940
       }
     }
   ],

@@ -2,9 +2,21 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-04T07:11:19.695Z"
+    "checkedAt": "2026-12-04T16:06:15.907Z"
   },
   "news": [
+    {
+      "title": "Myth 9/6 Loot Returns on Last Two Mythic Bosses on Patch 12.2 PTR",
+      "url": "https://www.wowhead.com/news=384095/myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr",
+      "category": "PTR",
+      "publishedAt": "2026-12-04T16:00:00.000Z"
+    },
+    {
+      "title": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-04T15:00:00.000Z"
+    },
     {
       "title": "New Cantrip Gear Datamined for Patch 12.2",
       "url": "https://www.wowhead.com/news=384094/new-cantrip-gear-datamined-for-patch-12-2",
@@ -16,26 +28,14 @@
       "url": "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
       "category": "Forever",
       "publishedAt": "2026-12-04T01:17:27.000Z"
-    },
-    {
-      "title": "Players Should Now Be Able to Safely Log Into Patch 12.1.7 Without Losing UI Settings",
-      "url": "https://www.wowhead.com/news=384093/players-should-now-be-able-to-safely-log-into-patch-12-1-7-without-losing-ui",
-      "category": "Live",
-      "publishedAt": "2026-12-04T00:45:27.000Z"
-    },
-    {
-      "title": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
-      "url": "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
-      "category": "Forever",
-      "publishedAt": "2026-12-04T00:10:01.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-04T07:11:19.694Z",
-  "generatedAt": "2026-12-04T07:11:19.683Z",
+  "newsUpdatedAt": "2026-12-04T16:06:15.907Z",
+  "generatedAt": "2026-12-04T16:06:15.895Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 04 Dec 2026 01:11:15 -0600",
+  "newsFeedBuiltAt": "Fri, 04 Dec 2026 10:06:14 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

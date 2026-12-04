@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796329940,
+  "exportedAt": 1796372311,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796329940,
+      "checkedAt": 1796372311,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796329940,
+          "snapshotAt": 1796372311,
           "inProgressCount": 16,
           "completedCount": 309,
           "inProgress": [
@@ -2331,7 +2331,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 92742,
@@ -2520,7 +2520,7 @@
               "briefing": "If you're looking for Jeremy Heartweaver, your best bet is to talk to his newly adopted mother, Avette Fellwood out in Duskwood. Sweet woman.…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 95189,
@@ -2529,7 +2529,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 95195,
@@ -2538,7 +2538,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 95204,
@@ -2547,7 +2547,7 @@
               "briefing": null,
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 95250,
@@ -2556,7 +2556,7 @@
               "briefing": "What do you want, {race}? Can't you see there is a war to be won? My master has already charged into the fray and…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 95772,
@@ -3189,15 +3189,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            92415,
-            95161,
-            95189,
-            95195,
-            95204,
-            95250
-          ],
-          "comparedWithSnapshotAt": 1796288753,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1796329940,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3213,7 +3206,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796329940
+        "profileCheckedAt": 1796372311
       }
     }
   ],

@@ -781,5 +781,62 @@ plans.push({
     }
   ]
 });
+plans.push({
+  "date": "2026-12-04",
+  "day": "Friday, 4 December",
+  "title": "The Oath Beneath the Mountain",
+  "place": "Dun Morogh · The Hall of Thanes",
+  "level": "Level 28",
+  "summary": "Xuthar and Carro descended through ancient dwarven vaults. Four new quest completions connect the restless dead, an ancient grudge, threatened heirlooms and a treaty of understanding.",
+  "reportUrl": "chronicle.html#thanes-2026-12-04",
+  "reportLabel": "Live Chronicle",
+  "bookUrl": "book.html?character=xuthar#x-dec04-door",
+  "bookLabel": "The Last Witness · Chapters 301–315",
+  "dungeons": [
+    {
+      "url": "dungeons/hall-of-thanes.html",
+      "label": "The Hall of Thanes"
+    }
+  ],
+  "photo": "assets/images/screenshots/WoWScrnShot_120426_195643.jpg",
+  "photoCaption": "19:56:43 · The bridge above the violet abyss.",
+  "stops": [
+    {
+      "time": "19:45:28–19:46:49",
+      "title": "Into the mountain",
+      "description": "Webbed corridors, blue pillars and winding stone paths."
+    },
+    {
+      "time": "19:47:18–19:47:47",
+      "title": "The river of fire",
+      "description": "A narrow bridge beside lava leads into the great hall."
+    },
+    {
+      "time": "19:49:51–19:50:28",
+      "title": "Candles and tombs",
+      "description": "A candlelit passage and a raised sarcophagus."
+    },
+    {
+      "time": "19:53:49–19:56:17",
+      "title": "The encampment and pillars",
+      "description": "The companions move among tents and enemies."
+    },
+    {
+      "time": "19:56:43–19:58:51",
+      "title": "The violet abyss and stone circle",
+      "description": "A bridge and combat around the circular carving, followed by a quiet hall."
+    },
+    {
+      "time": "20:02:41–20:06:23",
+      "title": "The final vaults",
+      "description": "Blue crystals, the tomb and the golden chamber."
+    },
+    {
+      "time": "Blizzard EU snapshot",
+      "title": "Four new completion flags",
+      "description": "Level 28 · 313 completed quest IDs · 16 active. The Restless Dead, An Ancient Grudge, Important Heirlooms and The Treaty of Understanding."
+    }
+  ]
+});
 return plans;
 })();

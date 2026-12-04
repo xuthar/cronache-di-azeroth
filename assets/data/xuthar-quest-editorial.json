@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -697,6 +697,26 @@
       "id": 6981,
       "objective": "Take the glowing shard to Ratchet and find someone who can tell you more about it.",
       "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/6981"
+    },
+    {
+      "id": 96394,
+      "objective": "Investigate disturbed tombs and strange noises in the vaults.",
+      "source": "quest-briefing-general"
+    },
+    {
+      "id": 96395,
+      "objective": "Help a mighty thane, consumed by an old grievance, find rest.",
+      "source": "quest-briefing-general"
+    },
+    {
+      "id": 96403,
+      "objective": "Help a dwarven patrol after Dark Iron dwarves emerge in the vaults; recover threatened heirlooms.",
+      "source": "quest-briefing-general"
+    },
+    {
+      "id": 98423,
+      "objective": "Recover the tablet recording the peace terms between Bronzebeard and Wildhammer.",
+      "source": "quest-briefing-general"
     }
   ],
   "episodes": [
@@ -1482,6 +1502,54 @@
       "teaser": "Duskwood earth clings to a book without a title. Sven has a new reason to search for the stranger at his farm. Someone witnessed what happened to his family.",
       "sourceNote": "Two tracker entries · personal ledger only.",
       "verifiedByBlizzard": false
+    },
+    {
+      "id": "dec04-96394",
+      "title": "The Restless Dead",
+      "subtitle": "The Oath Beneath the Mountain",
+      "questIds": [
+        96394
+      ],
+      "bookAnchor": "x-dec04-dead",
+      "teaser": "Investigate disturbed tombs and strange noises in the vaults.",
+      "sourceNote": "Blizzard EU completion, 4 December 2026; chapter is original fiction.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec04-96395",
+      "title": "An Ancient Grudge",
+      "subtitle": "The Oath Beneath the Mountain",
+      "questIds": [
+        96395
+      ],
+      "bookAnchor": "x-dec04-grudge",
+      "teaser": "Help a mighty thane, consumed by an old grievance, find rest.",
+      "sourceNote": "Blizzard EU completion, 4 December 2026; chapter is original fiction.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec04-96403",
+      "title": "Important Heirlooms",
+      "subtitle": "The Oath Beneath the Mountain",
+      "questIds": [
+        96403
+      ],
+      "bookAnchor": "x-dec04-heirlooms",
+      "teaser": "Help a dwarven patrol after Dark Iron dwarves emerge in the vaults; recover threatened heirlooms.",
+      "sourceNote": "Blizzard EU completion, 4 December 2026; chapter is original fiction.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec04-98423",
+      "title": "The Treaty of Understanding",
+      "subtitle": "The Oath Beneath the Mountain",
+      "questIds": [
+        98423
+      ],
+      "bookAnchor": "x-dec04-treaty",
+      "teaser": "Recover the tablet recording the peace terms between Bronzebeard and Wildhammer.",
+      "sourceNote": "Blizzard EU completion, 4 December 2026; chapter is original fiction.",
+      "verifiedByBlizzard": true
     }
   ],
   "recollections": [

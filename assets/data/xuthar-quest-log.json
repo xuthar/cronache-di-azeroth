@@ -9670,9 +9670,9 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1796329940,
+    "checkedAt": 1796413064,
     "level": 28,
-    "completedCount": 309,
+    "completedCount": 313,
     "activeCount": 16,
     "active": [
       {
@@ -9741,7 +9741,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "3 December 2026 · Level 28 · 309 completed quest IDs and 16 active",
+  "lastEditorialUpdate": "4 December 2026 · Level 28 · 313 completed quest IDs · 16 active",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -10848,5 +10848,160 @@
         }
       ]
     }
-  ]
+  ],
+  "officialQuestAuditDec04": {
+    "previousPublished": {
+      "checkedAt": 1796329940,
+      "level": 28,
+      "completedCount": 309,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796413064,
+      "level": 28,
+      "completedCount": 313,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      96394,
+      96395,
+      96403,
+      98423
+    ],
+    "additionalActive": [],
+    "source": "BlizzardOfficialAPI live-blizzard branch",
+    "note": "No quest hand-in times inferred."
+  }
 }

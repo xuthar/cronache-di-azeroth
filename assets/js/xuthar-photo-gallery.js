@@ -353,6 +353,179 @@
     {"time": "20:54:01", "title": "The same clearing, a second later", "desc": "With the interface hidden, the fallen wight lies between two trees under a green lamp.", "src": "assets/images/screenshots/WoWScrnShot_120326_205401.jpg", "anchor": "ruins-of-lordaeron-205401", "group": "ruins-of-lordaeron", "dateLabel": "3 December 2026"},
     {"time": "20:54:32", "title": "Beneath the old emblem", "desc": "Broken Tooth settles on the paving beside the two friends under the crest on the wall. This is the last photograph from the ruins.", "src": "assets/images/screenshots/WoWScrnShot_120326_205432.jpg", "anchor": "ruins-of-lordaeron-205432", "group": "ruins-of-lordaeron", "dateLabel": "3 December 2026"}
   ]);
+  photos.push(...[
+  {
+    "time": "19:45:28",
+    "title": "The first descent",
+    "desc": "A robed figure approaches a web-covered passage.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194528.jpg",
+    "anchor": "hall-of-thanes-194528",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:45:50",
+    "title": "The company in the dark",
+    "desc": "The party gathers in the torchlit tunnel.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194550.jpg",
+    "anchor": "hall-of-thanes-194550",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:46:18",
+    "title": "The blue chamber",
+    "desc": "Steps descend between massive pillars into a blue-lit cavern.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194618.jpg",
+    "anchor": "hall-of-thanes-194618",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:46:40",
+    "title": "The stone doorway",
+    "desc": "Torchlight illuminates the masonry above a dark drop.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194640.jpg",
+    "anchor": "hall-of-thanes-194640",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:46:49",
+    "title": "The spiral beneath the mountain",
+    "desc": "A curved stone walkway winds around a deep shaft.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194649.jpg",
+    "anchor": "hall-of-thanes-194649",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:47:18",
+    "title": "The river of fire",
+    "desc": "Xuthar faces a passage beside molten rock.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194718.jpg",
+    "anchor": "hall-of-thanes-194718",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:47:33",
+    "title": "The bridge over the furnace",
+    "desc": "A narrow bridge crosses the glowing lava.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194733.jpg",
+    "anchor": "hall-of-thanes-194733",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:47:47",
+    "title": "The red carpet",
+    "desc": "The party advances between pillars and torches.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194747.jpg",
+    "anchor": "hall-of-thanes-194747",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:49:51",
+    "title": "Candles for the dead",
+    "desc": "A row of small flames lights the stone corridor.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_194951.jpg",
+    "anchor": "hall-of-thanes-194951",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:50:28",
+    "title": "The opened vault",
+    "desc": "The party stands beside a raised stone sarcophagus.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195028.jpg",
+    "anchor": "hall-of-thanes-195028",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:53:49",
+    "title": "The encampment",
+    "desc": "Tents and figures loom in the dark cavern.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195349.jpg",
+    "anchor": "hall-of-thanes-195349",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:54:36",
+    "title": "Across the camp",
+    "desc": "The companions fight among the tents.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195436.jpg",
+    "anchor": "hall-of-thanes-195436",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:56:17",
+    "title": "The next hall",
+    "desc": "Enemies wait among the heavy pillars.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195617.jpg",
+    "anchor": "hall-of-thanes-195617",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:56:43",
+    "title": "The violet abyss",
+    "desc": "The group crosses a bridge suspended above purple depths.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195643.jpg",
+    "anchor": "hall-of-thanes-195643",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:57:27",
+    "title": "The circle of stone",
+    "desc": "Combat unfolds around a carved circular platform.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195727.jpg",
+    "anchor": "hall-of-thanes-195727",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "19:58:51",
+    "title": "The quiet circle",
+    "desc": "A fallen figure lies beside the circular floor carving.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_195851.jpg",
+    "anchor": "hall-of-thanes-195851",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "20:02:41",
+    "title": "The crystal vault",
+    "desc": "Blue crystals fill a recess in the rock.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_200241.jpg",
+    "anchor": "hall-of-thanes-200241",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "20:02:45",
+    "title": "The tomb at rest",
+    "desc": "A final view of the raised sarcophagus.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_200245.jpg",
+    "anchor": "hall-of-thanes-200245",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  },
+  {
+    "time": "20:06:23",
+    "title": "The golden chamber",
+    "desc": "The last photograph shows the party before an ornate dwarven wall.",
+    "src": "assets/images/screenshots/WoWScrnShot_120426_200623.jpg",
+    "anchor": "hall-of-thanes-200623",
+    "group": "hall-of-thanes",
+    "dateLabel": "4 December 2026"
+  }
+]);
   const groups = [
     {id:"xuthar-day-one-photos",label:"DAY ONE · 5 NOVEMBER 2026",heading:"From Northshire to Stormwind and Home",kind:"day1",note:"Twenty-four original Full HD screenshots"},
     {id:"xuthar-day-two-photos",label:"DAY TWO · 6 NOVEMBER 2026",heading:"Crystal Lake, the River & the Woods",kind:"day2",note:"Seven original Full HD screenshots"},
@@ -367,6 +540,7 @@
   groups.unshift({id:"stalvan-photos",label:"29 November 2026 · Duskwood",heading:"The Legend of Stalvan",kind:"stalvan",note:"An original 1920 × 1080 photograph outside the Mistmantle cottage"});
   groups.unshift({id:"wailing-caverns-photos",label:"30 November 2026 · The Barrens",heading:"Wailing Caverns · Two knocks for home",kind:"wailing-caverns",note:"21 original Full HD photographs · 20:28:09–22:06:10"});
   groups.unshift(...[{"id": "shadowfang-keep-photos", "label": "3 December 2026 · Silverpine Forest", "heading": "Shadowfang Keep · The high walk", "kind": "shadowfang-keep", "note": "29 original 1920 × 1080 photographs · 19:57:27–20:25:55"}, {"id": "ruins-of-lordaeron-photos", "label": "3 December 2026 · Tirisfal Glades", "heading": "Ruins of Lordaeron · Above the sleeping city", "kind": "ruins-of-lordaeron", "note": "19 original 1920 × 1080 photographs · 20:33:26–20:54:32"}]);
+  groups.unshift({"id":"hall-of-thanes-photos","label":"4 December 2026 · Dun Morogh","heading":"The Hall of Thanes · The Oath Beneath the Mountain","kind":"hall-of-thanes","note":"19 original 1920 × 1080 photographs · 19:45:28–20:06:23"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -394,6 +568,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#hall-of-thanes-photos","The Hall of Thanes · 4 Dec"],
     ["#shadowfang-keep-photos","Shadowfang Keep · 3 Dec"],
     ["#ruins-of-lordaeron-photos","Ruins of Lordaeron · 3 Dec"],
     ["#wailing-caverns-photos","Wailing Caverns · 30 Nov"],

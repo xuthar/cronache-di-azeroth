@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -6339,6 +6339,288 @@
           "maxParagraphsPerLeaf": 4
         },
         {
+          "id": "x-dec04-door",
+          "chapter": "Chapter 301 · The Door That Remembered",
+          "title": "The Door That Remembered",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "On the fourth day of December, the mountain seemed to be keeping its own counsel. The snow above Dun Morogh was a distant memory by the time Xuthar Morvayne and Carro Steelcave stood before the dark passages of the Hall of Thanes. Yesterday they had walked beneath the ruined standards of Lordaeron. Today they would walk beneath something older than the kingdoms of men: the stubborn memory of stone.",
+            "Carro put a hand on the wall as if greeting an old acquaintance. “There are doors in this world that open because a key fits,” he said. “And there are doors that open because somebody remembers why they were built.”",
+            "Xuthar adjusted the strap of the Book of Forgotten Names. Within it were a father's letter, the names of people who would never see their homeland again, and the many small victories which had carried him out of Northshire. He had learned that ruins could wound the living as deeply as a sword. He wondered what grief awaited them below.",
+            "Broken Tooth moved into the darkness, his paws silent against the ancient stone. Carro checked his ammunition and nodded. The priest lifted his hand, and a pale blessing gathered about them. Neither man gave a speech. Their friendship had long since outgrown the need for speeches.",
+            "A web brushed Xuthar's shoulder. The tunnel swallowed the daylight, one step at a time, until even the sound of their breathing belonged to the mountain."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_194528.jpg",
+          "caption": "4 December 2026 · 19:45:28 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-blue",
+          "chapter": "Chapter 302 · The Blue Heart of the Mountain",
+          "title": "The Blue Heart of the Mountain",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The first great chamber opened beneath them without warning. Blue light lay across its pillars like the last light of an evening sky. The staircase led into a place whose builders had thought in centuries, not years. Xuthar stood at the top and tried to imagine the workers who had shaped every block, the hands that had carried lanterns down these very steps, the people who had entrusted their dead to the depths.",
+            "Carro was not looking at the architecture. He was watching the corners. “Beautiful place,” he murmured. “A shame the beautiful places always want to kill us.”",
+            "From the darkness came a sound like a stone being dragged over another stone. Broken Tooth turned his head. The priest could feel a disturbance in the silence, a restless pressure against the edge of his thoughts. The mountain had not forgotten its inhabitants. Some of them, perhaps, had forgotten that they were dead.",
+            "They passed between the pillars with measured steps. Xuthar thought of the ruined cemetery in Lordaeron and the letter they had rescued from it. Here the dead had been given better walls, greater monuments, and a harder stone on which to carve their names. Yet stone could not guarantee peace.",
+            "At the far end of the hall Carro raised his hand. A new passage waited. From somewhere far below rose the red light of the forge."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_194618.jpg",
+          "caption": "4 December 2026 · 19:46:18 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-furnace",
+          "chapter": "Chapter 303 · Above the River of Fire",
+          "title": "Above the River of Fire",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The heat reached them before the molten river came into view. It crept through the seams of Xuthar's robes and made the air taste of iron. Far below the bridge, the mountain's furnace flowed in a sheet of orange and gold. The stone path looked impossibly narrow against it.",
+            "Carro crossed first, moving with the confidence of a dwarf who had spent his life learning the language of rock. Broken Tooth followed. Xuthar looked down once and immediately regretted the decision.",
+            "“Eyes on me, priest.” Carro did not turn around. “The fire isn't going anywhere.”",
+            "Xuthar smiled despite himself. He had feared the high walk at Shadowfang, and he had crossed it. He had stood among the dead of Lordaeron, and he had returned. Fear, he was discovering, did not disappear with courage. Courage was merely the decision that fear would not be allowed to choose the next step.",
+            "Halfway across, a movement stirred ahead. Carro braced himself against the stone and called his companion back. Xuthar summoned the Light, then let its warmth narrow into the colder concentration he knew so well. Together they held the path until there was room to move again.",
+            "When his boots finally touched the broad floor, Xuthar looked back at the river. It had burned long before either of them had been born. It would burn long after their last names had been spoken. And still, today, they had crossed it."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_194733.jpg",
+          "caption": "4 December 2026 · 19:47:33 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-candles",
+          "chapter": "Chapter 304 · A Thousand Little Flames",
+          "title": "A Thousand Little Flames",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The red carpet of the next hall was dulled by the passage of years. Beyond it, candles stood in ordered rows along the corridor, small defiant stars against the mountain's shadow. The companions slowed. It felt wrong to hurry here.",
+            "Xuthar knelt beside one of the flames. He could not read every dwarven inscription, but he understood the intention behind them. Someone had wanted the dead to be remembered. Someone had returned, perhaps for years, to light a candle in the darkness.",
+            "Carro lowered his weapon. “My folk know how to build a tomb. The trouble is getting the living to agree on what to put above it.”",
+            "There was a sadness beneath his humour which Xuthar did not question. A priest learned that not all confessions began with words. They continued through the corridor, each carrying a different memory of home.",
+            "At the end of the candles stood the entrance to a vault. Its silence was unlike the silence of the corridors. This was the silence of something waiting."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_194951.jpg",
+          "caption": "4 December 2026 · 19:49:51 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-dead",
+          "chapter": "Chapter 305 · The Restless Dead",
+          "title": "The Restless Dead",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The warning had been plain enough: the tombs had been disturbed, and strange noises rose from within the vaults. No messenger had needed to explain what such a report meant to a priest who had walked through Duskwood. The dead do not always rise because they wish to. Sometimes somebody has stolen the dignity of their sleep.",
+            "At the raised sarcophagus the shadows gathered, folding across the floor in ragged shapes. Carro took the near side of the chamber. Broken Tooth sprang into the space between the priest and the threat. Xuthar spoke a prayer for the dead, then another for the living, and found that the second was more difficult.",
+            "The spirits pressed upon him like an old sorrow that had learned to take shape. He struck with shadow where words failed, and when the strain of the fight threatened to break his concentration, the hunter's steady presence brought him back.",
+            "“Keep with me,” Carro called. Xuthar did. They had learned at the Stockade what happened when one of them ran ahead of the other. The mountain offered no room for vanity.",
+            "When the chamber was quiet, the priest did not celebrate. He approached the stone coffin and rested two fingers against its edge. Whatever violence had brought the dead back, the dead themselves were not his enemy. He asked that they be allowed to return to the peace the living had promised them.",
+            "In the Book, Xuthar wrote that the quiet after a battle was not an empty thing. Sometimes it was the very thing worth fighting for."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195028.jpg",
+          "caption": "4 December 2026 · 19:50:28 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-grudge",
+          "chapter": "Chapter 306 · An Ancient Grudge",
+          "title": "An Ancient Grudge",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "Beyond the disturbance lay a more personal sorrow. A broken plea spoke of a mighty thane, consumed by an ancient grudge, a lord who could not rest. To Carro the words were painful in a way that Xuthar could only begin to understand.",
+            "“Dwarves remember,” the hunter said, “and that's a good thing. Until it isn't.”",
+            "Xuthar had spent the past month gathering memories that others had abandoned. He had assumed that remembrance was always a form of mercy. Here was a harder lesson: a memory could also become a prison. The thane had carried a grievance beyond the grave, and the grave had become its throne.",
+            "Xuthar felt the weight of the old oath before he saw its bearer. It was not the simple anger of a living enemy. It was the terrible stillness of a promise that could no longer be fulfilled. Carro stood beside him, a living dwarf before the sorrow of his own people.",
+            "“You have honoured the past long enough,” Xuthar whispered into the chamber. “Let the future belong to those who are still here.”",
+            "The struggle was fierce, but its final moment was not a cry of victory. It was the moment when Carro lowered his weapon, and Xuthar could imagine a lord setting down a burden that generations had failed to carry for him.",
+            "In the fictional ledger beside the name of the ancient grudge, Xuthar wrote that rest, too, could be an act of honour."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195028.jpg",
+          "caption": "4 December 2026 · 19:50:28 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-camp",
+          "chapter": "Chapter 307 · The Tents in the Dark",
+          "title": "The Tents in the Dark",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "From the stillness of the tombs the expedition moved into a very different world. Tents rose from the cavern floor, their pale peaks catching the faintest light. Movement between them revealed that the unrest below the mountain was not merely the work of ghosts.",
+            "Carro crouched behind a stone outcrop. The story of a dwarven patrol interrupted by the arrival of Dark Iron dwarves now had a landscape to inhabit. The mountain's hidden passages could be used by the living as readily as by the dead.",
+            "Xuthar watched his friend study the approaches. He had seen the hunter do the same on the roads of Redridge, beside the Blackrock strongholds, and beneath the strange machinery of Gnomeregan. There was a language in the way Carro shifted his feet and touched Broken Tooth's shoulder. The priest had begun to understand it without words.",
+            "They moved through the camp as a single small company: the hunter controlling the distance, his faithful beast keeping the danger occupied, the priest balancing the need to heal with the need to strike. Neither sought to be first into danger merely for the sake of being first.",
+            "The darkness was thick enough to conceal a dozen possible mistakes. They made their way through it together."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195349.jpg",
+          "caption": "4 December 2026 · 19:53:49 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-heirlooms",
+          "chapter": "Chapter 308 · Important Heirlooms",
+          "title": "Important Heirlooms",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "To an outsider an heirloom might be a thing of metal or stone. To a dwarf it might be the memory of the hands that had made it, the proof that a family had lived through a winter, the last possession of a parent who had died far from home. A stolen heirloom was not merely stolen property.",
+            "The appeal for help from the vaults, where Dark Iron dwarves had emerged, gave the companions a duty beyond the defeat of whatever stood in their path. They had to think about what would remain when the struggle was over.",
+            "Carro found himself staring at a piece of battered workmanship. He turned it gently, looking for the mark of its maker. “Someone will know this,” he said. “Even if nobody else does.”",
+            "Xuthar thought of the broken catch he had made in his book the previous night, the empty page he had left for Jeremy Heartweaver. A family did not need a kingdom's treasury to possess something irreplaceable. Sometimes a scrap of wood and a father's handwriting were enough.",
+            "The two friends guarded the recovered memory as fiercely as they would have guarded a treasure chest, because in the story that is what it was. There were things a victory ought to return to people, not merely things it could take from enemies.",
+            "The priest had come to Azeroth in search of adventure. He found that adventure sometimes meant carrying another person's past home."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195436.jpg",
+          "caption": "4 December 2026 · 19:54:36 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-pillars",
+          "chapter": "Chapter 309 · Where the Pillars Cast Their Shadows",
+          "title": "Where the Pillars Cast Their Shadows",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The next chamber seemed built for giants. The columns interrupted the sightlines, and the party could see movement only in the spaces between them. The air smelled of dust, sweat, and cold stone.",
+            "Carro signalled to wait. Xuthar stopped, his spells unspoken, while Broken Tooth pressed low to the ground. It was a small pause, perhaps nothing to anyone watching from outside the adventure. To Xuthar it was the difference between friendship as a sentiment and friendship as something practiced.",
+            "They advanced when the moment was right. The fight came in fragments: a shape emerging beside a pillar, a flash of shadow, the sound of Carro's shot, the return of a blessing when breath ran short. Xuthar had become better at reading the hunter's needs. Carro had become better at recognising when the priest's silence meant concentration rather than distress.",
+            "Neither had become invincible. That was why the companionship mattered. If they had been invincible, they would never have needed to trust each other.",
+            "The last pillar passed behind them. Ahead was a bridge, and beyond it an unfamiliar violet light."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195617.jpg",
+          "caption": "4 December 2026 · 19:56:17 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-abyss",
+          "chapter": "Chapter 310 · The Bridge of Violet Light",
+          "title": "The Bridge of Violet Light",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The abyss opened beneath the bridge in a wash of violet. Its depth was difficult to judge, as though some forgotten night had been imprisoned below the mountain and was now shining upward through the rock.",
+            "Xuthar stopped for the briefest moment. The sight was magnificent. The world of Azeroth had given him more than battles and errands; it had given him places which made the very act of travelling feel like a privilege.",
+            "Carro looked back. “You planning to put the view in that book of yours?”",
+            "“If I can find the words.”",
+            "“Then put in that I crossed first.”",
+            "Xuthar laughed. It was a small sound above an immense emptiness, yet it seemed to belong there. Two friends and a great cat, far from the sunlight, crossing a bridge that had been built before they knew each other's names.",
+            "Years later, he imagined, this would be the picture he remembered. Not a reward, not a number beside his level, but the dwarf silhouetted against the violet depth and the certainty that the next step, however perilous, would not be taken alone."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195643.jpg",
+          "caption": "4 December 2026 · 19:56:43 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-circle",
+          "chapter": "Chapter 311 · The Circle of Stone",
+          "title": "The Circle of Stone",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "Beyond the bridge a circular carving marked the floor of a great hall. The place seemed to gather the preceding passages into itself: the blue light, the orange furnace, the candles, the tombs and the shadows of the pillars.",
+            "The confrontation was a storm broken against stone. Carro called his companion away from the fiercest danger. Xuthar answered with a spell that lit the worn edges of the carving, then drew upon the darkness to drive the threat back. The two had fought in enough halls to know that panic was the most dangerous opponent of all.",
+            "For a moment the priest felt the mountain's enormous weight above him. He was a human, far from his own home, surrounded by the history of a people whose grief he could only partly comprehend. Beside him was a dwarf who had chosen to share that history.",
+            "He did not need to understand every rune to understand what was at stake. The living deserved a future. The dead deserved their peace. Their duty lay between the two.",
+            "When the figure lay still on the stone, the company stood amid the sudden absence of battle. No song of victory rose from the chamber. There was only the sound of a hunter recovering his breath, a priest finishing a prayer, and a great cat padding back towards them."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_195727.jpg",
+          "caption": "4 December 2026 · 19:57:27 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-treaty",
+          "chapter": "Chapter 312 · The Treaty of Understanding",
+          "title": "The Treaty of Understanding",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "Deep within the vaults lay a different kind of treasure. The terms of a peace treaty between the Bronzebeard and Wildhammer clans had been preserved on a tablet. Its existence was a reminder that dwarven history was not made only by battles and grudges. It was also made by those who had decided, against every pressure of the past, that agreement was possible.",
+            "Carro read the old names with unusual care. The priest waited. He knew better than to interrupt a man encountering the history of his own people.",
+            "“Think of it,” Xuthar said at last. “Someone had to put the first word of peace on that stone. Someone who remembered the reasons not to.”",
+            "Carro ran his thumb along the edge of the tablet. “The hard part's making the second fellow agree.”",
+            "Neither laughed this time. The ancient grudge had shown them the cost of letting hatred outlive the people who had begun it. The treaty showed them that memory could be used differently: not as a weapon passed down from father to child, but as proof that someone had chosen to stop.",
+            "He imagined the silence of the room in which the clans had once reached an understanding. He imagined two stubborn dwarves looking across a table, each convinced that the other ought to speak first. And then, at last, one of them did.",
+            "To Xuthar it was the answer to everything the Hall of Thanes had asked of them. A treaty was a victory whose greatest triumph was the battle that never had to be fought."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_200241.jpg",
+          "caption": "4 December 2026 · 20:02:41 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-rest",
+          "chapter": "Chapter 313 · Let the Dead Sleep",
+          "title": "Let the Dead Sleep",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "Before they left the vaults, the company passed the stone tomb once more. Xuthar looked at it without the apprehension that had accompanied his first approach. The events of the evening seemed to gather around this single monument.",
+            "He thought of the thane who could not rest, the families who had lost their heirlooms, and the clans whose understanding had been recorded in stone. They were not separate stories. They were different answers to the question of what the living owed to the past.",
+            "“We should go,” Carro said, softly enough that it did not disturb the chamber.",
+            "Xuthar nodded, and in the imagined farewell he offered the dead the only promise he had any right to make. He would remember them without carrying their grievances into another life.",
+            "Broken Tooth rose from the floor. The companions turned away. The sarcophagus remained where it had stood for years beyond counting, but the priest hoped that the silence around it had changed."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_200245.jpg",
+          "caption": "4 December 2026 · 20:02:45 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-gold",
+          "chapter": "Chapter 314 · The Golden Chamber",
+          "title": "The Golden Chamber",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "The last image of the evening was not the bridge or the fallen figure. It was a dwarven chamber of gold and warm brown stone, a place whose light seemed almost extravagant after the darkness below. The party stood beneath the ancient ornamentation, small figures in the long history of a mountain.",
+            "Xuthar opened his ledger. There were four new quests to record, four names of duties that had been answered. He remained level twenty-eight and sixteen quests were still active. The adventure had not made him a different man by raising a number. It had made him a slightly wiser one by changing what he understood.",
+            "Carro leaned over his shoulder. “Don't forget the bit with the bridge.”",
+            "“Which one?”",
+            "“All of them.”",
+            "The priest smiled and made room. He recorded the blue chamber, the river of fire, the candles and the violet abyss. He drew a little circle for the floor carving. Beside the names of the clans he left a margin wide enough for a future reader to make a note.",
+            "He did not know what their next journey would ask of them. But the road had given him a friend who could make even the darkness under a mountain feel like a place from which he would return."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_200623.jpg",
+          "caption": "4 December 2026 · 20:06:23 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec04-oath",
+          "chapter": "Chapter 315 · The Oath Beneath the Mountain",
+          "title": "The Oath Beneath the Mountain",
+          "kind": "fiction",
+          "sessionDate": "2026-12-04",
+          "place": "Dun Morogh · The Hall of Thanes",
+          "paragraphs": [
+            "That evening, when the Book of Forgotten Names lay open before him, Xuthar considered the difference between an oath and a grudge. Both could last a lifetime. Both could bind generations. The difference was not their strength but what they asked of the people who inherited them.",
+            "An oath could demand vengeance. It could also demand that one protect a friend, keep a promise to the dead, return what had been lost, or make peace where peace had seemed impossible. He had seen enough of the world's old wounds to know that the second kind of oath required no less courage than the first.",
+            "He thought of Carro, of the dwarf crossing the lava bridge without hesitation, of Broken Tooth moving silently through the gloom, of the laughter over the violet abyss. These were the companions with whom he had faced the mountain. The stone would outlast all three of them. Their friendship did not need to outlast the stone to be worth remembering.",
+            "In the margin beneath the treaty he wrote: We inherit the world as it is. We need not leave it as we found it.",
+            "He closed the book. Outside its covers there were sixteen unfinished duties and roads he had never walked. Somewhere in the distance other travellers were beginning the very journey he had begun a month earlier. The Last Witness was not yet finished.",
+            "Tomorrow, if the road called, Xuthar would answer. Tonight, the Hall of Thanes could keep its silence."
+          ],
+          "image": "assets/images/screenshots/WoWScrnShot_120426_200623.jpg",
+          "caption": "4 December 2026 · 20:06:23 · Original expedition photograph; the narrative is fictionalised.",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -6352,7 +6634,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec03-measure"
+      "latestChapterId": "x-dec04-oath"
     },
     {
       "id": "thorgar",
@@ -6507,5 +6789,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "3 December 2026 · The Measure of a Kingdom · Chapters 267–300"
+  "lastEditorialUpdate": "4 December 2026 · The Oath Beneath the Mountain · Chapters 301–315"
 }

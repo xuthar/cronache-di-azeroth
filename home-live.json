@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-04T19:37:44.487Z"
+    "checkedAt": "2026-12-04T20:24:01.715Z"
   },
   "news": [
+    {
+      "title": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+      "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-04T19:39:58.000Z"
+    },
     {
       "title": "Hunter Nerfed in WoW: Forever Hotfixes",
       "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384096/mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning",
       "category": "PTR",
       "publishedAt": "2026-12-04T18:02:59.000Z"
-    },
-    {
-      "title": "Myth 9/6 Loot Returns on Last Two Mythic Bosses on Patch 12.2 PTR",
-      "url": "https://www.wowhead.com/news=384095/myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr",
-      "category": "PTR",
-      "publishedAt": "2026-12-04T16:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-04T19:37:44.487Z",
-  "generatedAt": "2026-12-04T19:37:44.478Z",
+  "newsUpdatedAt": "2026-12-04T20:24:01.715Z",
+  "generatedAt": "2026-12-04T20:24:01.706Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 04 Dec 2026 13:37:32 -0600",
+  "newsFeedBuiltAt": "Fri, 04 Dec 2026 14:24:00 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

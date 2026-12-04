@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-03T21:06:18.189Z"
+    "checkedAt": "2026-12-04T07:11:19.695Z"
   },
   "news": [
     {
-      "title": "Blizzard Clarifies Onyixia Encounter in Latest WoW: Forever Podcast",
-      "url": "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
-      "category": "Forever",
-      "publishedAt": "2026-12-03T20:47:19.000Z"
-    },
-    {
-      "title": "Weekly Lockouts Confirmed for WoW: Forever Raids",
-      "url": "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
-      "category": "Forever",
-      "publishedAt": "2026-12-03T20:02:58.000Z"
-    },
-    {
-      "title": "Season 3 Keystone Master and Keystone Legend Mounts Datamined",
-      "url": "https://www.wowhead.com/news=384081/season-3-keystone-master-and-keystone-legend-mounts-datamined",
+      "title": "New Cantrip Gear Datamined for Patch 12.2",
+      "url": "https://www.wowhead.com/news=384094/new-cantrip-gear-datamined-for-patch-12-2",
       "category": "PTR",
-      "publishedAt": "2026-12-03T20:00:30.000Z"
+      "publishedAt": "2026-12-04T01:32:41.000Z"
     },
     {
-      "title": "Top 1% Mount for Midnight Season 2 Revealed as Primeval Venomwing",
-      "url": "https://www.wowhead.com/news=384080/top-1-mount-for-midnight-season-2-revealed-as-primeval-venomwing",
+      "title": "Tier Set Bonuses Updated for WoW: Forever's First Raid Tier",
+      "url": "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
+      "category": "Forever",
+      "publishedAt": "2026-12-04T01:17:27.000Z"
+    },
+    {
+      "title": "Players Should Now Be Able to Safely Log Into Patch 12.1.7 Without Losing UI Settings",
+      "url": "https://www.wowhead.com/news=384093/players-should-now-be-able-to-safely-log-into-patch-12-1-7-without-losing-ui",
       "category": "Live",
-      "publishedAt": "2026-12-03T19:33:56.000Z"
+      "publishedAt": "2026-12-04T00:45:27.000Z"
+    },
+    {
+      "title": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
+      "url": "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
+      "category": "Forever",
+      "publishedAt": "2026-12-04T00:10:01.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-03T21:06:18.188Z",
-  "generatedAt": "2026-12-03T21:06:18.180Z",
+  "newsUpdatedAt": "2026-12-04T07:11:19.694Z",
+  "generatedAt": "2026-12-04T07:11:19.683Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 03 Dec 2026 15:06:16 -0600",
+  "newsFeedBuiltAt": "Fri, 04 Dec 2026 01:11:15 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

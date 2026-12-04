@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796372311,
+  "exportedAt": 1796413064,
   "characters": [
     {
       "id": "xuthar",
@@ -17,18 +17,18 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 309,
+      "questsCompleted": 313,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796372311,
+      "checkedAt": 1796413064,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796372311,
+          "snapshotAt": 1796413064,
           "inProgressCount": 16,
-          "completedCount": 309,
+          "completedCount": 313,
           "inProgress": [
             {
               "id": 133,
@@ -348,6 +348,9 @@
             96102,
             96137,
             96139,
+            96394,
+            96395,
+            96403,
             96604,
             96605,
             96606,
@@ -398,6 +401,7 @@
             98386,
             98387,
             98407,
+            98423,
             98824,
             99127,
             99128,
@@ -2676,6 +2680,33 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 96394,
+              "title": "The Restless Dead",
+              "area": "The Hall of Thanes",
+              "briefing": "Something has disturbed the tombs down in the Hall of Thanes, and strange noises have been heard coming from deep within the vaults. The…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 96395,
+              "title": "An Ancient Grudge",
+              "area": "The Hall of Thanes",
+              "briefing": "The... Thane... my mighty... Thane... he... needs to... rest. Please... help him... help him... rest... Consumed... by... ancient... grudge... No... rest...",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 96403,
+              "title": "Important Heirlooms",
+              "area": "The Hall of Thanes",
+              "briefing": "You there, adventurer... I could really use your aid. I was sneaking--uh... 'patrolling' in the vaults when a force of Dark Iron dwarves emerged…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 96604,
               "title": "The Great Outdoors",
               "area": "Camping",
@@ -3126,6 +3157,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 98423,
+              "title": "The Treaty of Understanding",
+              "area": "Dun Morogh",
+              "briefing": "Inside of the vault you find a tablet detailing the terms of a peace treaty between the Bronzebeard and Wildhammer dwarf clans. It appears…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 98824,
               "title": "Prehistoric Prism",
               "area": "Excavation Site: Wetlands",
@@ -3189,8 +3229,13 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1796329940,
+          "newlyObservedCompletedIds": [
+            96394,
+            96395,
+            96403,
+            98423
+          ],
+          "comparedWithSnapshotAt": 1796372311,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3201,12 +3246,12 @@
           "equippedCount": 14
         },
         "reputations": {
-          "trackedCount": 4
+          "trackedCount": 5
         },
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796372311
+        "profileCheckedAt": 1796413064
       }
     }
   ],

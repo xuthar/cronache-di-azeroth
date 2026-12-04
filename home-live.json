@@ -2,11 +2,23 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-04T20:41:36.315Z"
+    "checkedAt": "2026-12-04T23:12:06.341Z"
   },
   "news": [
     {
-      "title": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+      "title": "New Datamined Titles on Patch 12.2 PTR Likely for Spec-Specific Mythic+ Titles",
+      "url": "https://www.wowhead.com/news=384102/new-datamined-titles-on-patch-12-2-ptr-likely-for-spec-specific-mythic-titles",
+      "category": "PTR",
+      "publishedAt": "2026-12-04T23:11:22.000Z"
+    },
+    {
+      "title": "New Trinkets from Season 3 Raids in Patch 12.2",
+      "url": "https://www.wowhead.com/news=384098/new-trinkets-from-season-3-raids-in-patch-12-2",
+      "category": "PTR",
+      "publishedAt": "2026-12-04T20:41:49.000Z"
+    },
+    {
+      "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
       "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
       "category": "Forever",
       "publishedAt": "2026-12-04T19:39:58.000Z"
@@ -16,26 +28,14 @@
       "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
       "category": "Forever",
       "publishedAt": "2026-12-04T19:35:20.000Z"
-    },
-    {
-      "title": "Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap",
-      "url": "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
-      "category": "WoW",
-      "publishedAt": "2026-12-04T18:21:47.000Z"
-    },
-    {
-      "title": "Mage and Warlock Nerfs in Latest Patch 12.2 PTR Class Tuning",
-      "url": "https://www.wowhead.com/news=384096/mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning",
-      "category": "PTR",
-      "publishedAt": "2026-12-04T18:02:59.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-04T20:41:36.315Z",
-  "generatedAt": "2026-12-04T20:41:36.308Z",
+  "newsUpdatedAt": "2026-12-04T23:12:06.341Z",
+  "generatedAt": "2026-12-04T23:12:06.197Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 04 Dec 2026 14:41:07 -0600",
+  "newsFeedBuiltAt": "Fri, 04 Dec 2026 17:11:54 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

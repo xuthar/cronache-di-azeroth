@@ -1,5 +1,5 @@
 name: Forever official Blizzard API sync
-# Manual refresh request: 2026-12-03, after Shadowfang Keep and Ruins of Lordaeron.
+# Manual refresh request: 2026-12-04, after the Hall of Thanes expedition.
 on:
   schedule:
     # Three staggered checks (UTC) reduce the impact of delayed or skipped GitHub schedules.

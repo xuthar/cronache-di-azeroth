@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796413064,
+  "exportedAt": 1796419813,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796413064,
+      "checkedAt": 1796419813,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796413064,
+          "snapshotAt": 1796419813,
           "inProgressCount": 16,
           "completedCount": 313,
           "inProgress": [
@@ -2686,7 +2686,7 @@
               "briefing": "Something has disturbed the tombs down in the Hall of Thanes, and strange noises have been heard coming from deep within the vaults. The…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 96395,
@@ -2695,7 +2695,7 @@
               "briefing": "The... Thane... my mighty... Thane... he... needs to... rest. Please... help him... help him... rest... Consumed... by... ancient... grudge... No... rest...",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 96403,
@@ -2704,7 +2704,7 @@
               "briefing": "You there, adventurer... I could really use your aid. I was sneaking--uh... 'patrolling' in the vaults when a force of Dark Iron dwarves emerged…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 96604,
@@ -3163,7 +3163,7 @@
               "briefing": "Inside of the vault you find a tablet detailing the terms of a peace treaty between the Bronzebeard and Wildhammer dwarf clans. It appears…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98824,
@@ -3229,13 +3229,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            96394,
-            96395,
-            96403,
-            98423
-          ],
-          "comparedWithSnapshotAt": 1796372311,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1796413064,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3251,7 +3246,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796413064
+        "profileCheckedAt": 1796419813
       }
     }
   ],

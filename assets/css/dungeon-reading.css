@@ -1,0 +1,47 @@
+
+/* Internal dungeon reading layout — actual chapter structure, not only covers. */
+body[data-dungeon-layout="detail"] #main { width:min(1220px,calc(100% - 48px));max-width:1220px; }
+body[data-dungeon-layout="detail"] #main .dc-cover { grid-template-columns:minmax(0, .94fr) minmax(0,1.06fr);align-items:stretch }
+body[data-dungeon-layout="detail"] #main .dc-cover-media{display:flex;flex-direction:column;justify-content:center;align-self:stretch}
+body[data-dungeon-layout="detail"] #main .dc-cover-media>figure{margin:0;padding:0;max-width:none;width:100%;border:0;background:transparent}
+body[data-dungeon-layout="detail"] #main .dc-cover-media>figure img{border-radius:0}
+body[data-dungeon-layout="detail"] #main .dc-cover-copy h1{font-size:clamp(2rem,3.2vw,3rem);margin:7px 0 12px}
+body[data-dungeon-layout="detail"] #main .dc-cover-subtitle{display:block;color:#e5c28d;font:400 clamp(1.13rem,1.8vw,1.5rem)/1.35 Georgia,serif;margin:0 0 12px}
+body[data-dungeon-layout="detail"] #main .dc-local-nav{gap:6px;padding:8px 10px;margin-bottom:20px}
+body[data-dungeon-layout="detail"] #main .dc-contents-panel{margin:20px 0 26px;padding:20px 24px}
+body[data-dungeon-layout="detail"] #main .dc-contents-panel .contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));columns:auto;gap:7px 24px;list-style-position:outside;padding-left:23px}
+body[data-dungeon-layout="detail"] #main .dc-contents-panel .contents li{padding:5px 0;border-bottom:1px solid #c9ae7526}
+body[data-dungeon-layout="detail"] #main .dc-contents-panel .button{display:inline-block;background:#d9b477;color:#172022;text-decoration:none;padding:9px 13px;font-size:.88rem;border-radius:5px}
+body[data-dungeon-layout="detail"] #main .dc-illustrated-chapter{display:block;padding:clamp(18px,2.4vw,27px);margin:16px 0;background:linear-gradient(115deg,#18262c,#111e26);border:1px solid #c9ae753a;border-radius:9px}
+body[data-dungeon-layout="detail"] #main .dc-chapter-heading{margin:0 0 15px;padding:0 0 12px;border-bottom:1px solid #c9ae752a}
+body[data-dungeon-layout="detail"] #main .dc-chapter-heading h2,body[data-dungeon-layout="detail"] #main .dc-chapter-heading h3{margin:0;color:#f0d7a8;font-size:clamp(1.36rem,2.1vw,1.8rem);line-height:1.28;text-align:left}
+body[data-dungeon-layout="detail"] #main .dc-chapter-heading :is(small,.eyebrow){display:block;font:600 .75rem/1.5 system-ui,sans-serif;color:#d5b67e;text-transform:uppercase;letter-spacing:.08em;margin:0 0 6px}
+body[data-dungeon-layout="detail"] #main .dc-chapter-body{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start;gap:clamp(18px,2.6vw,32px)}
+body[data-dungeon-layout="detail"] #main .dc-chapter-body.dc-no-media{display:block}
+body[data-dungeon-layout="detail"] #main .dc-chapter-text{min-width:0;max-width:100%;text-align:left}
+body[data-dungeon-layout="detail"] #main .dc-chapter-text p{margin:0 0 12px;max-width:78ch;font-size:.97rem;line-height:1.74;color:#e6e2d9;text-align:left}
+body[data-dungeon-layout="detail"] #main .dc-chapter-text p:last-child{margin-bottom:0}
+body[data-dungeon-layout="detail"] #main .dc-chapter-media{display:grid;gap:10px;align-content:start;min-width:0;margin:0}
+body[data-dungeon-layout="detail"] #main .dc-chapter-media>figure,body[data-dungeon-layout="detail"] #main .dc-chapter-extras>figure{width:100%;max-width:none;margin:0;padding:7px;border:1px solid #c9ae753a;border-radius:8px;background:#0b161d}
+body[data-dungeon-layout="detail"] #main .dc-chapter-media>figure img,body[data-dungeon-layout="detail"] #main .dc-chapter-extras>figure img{display:block;width:100%;height:auto!important;max-width:100%;object-fit:contain!important;aspect-ratio:auto;filter:none!important;transform:none!important;border-radius:5px}
+body[data-dungeon-layout="detail"] #main :is(.dc-chapter-media,.dc-chapter-extras) figcaption{font-size:.77rem;line-height:1.5;margin:7px 2px 2px;color:#b9c5c6}
+body[data-dungeon-layout="detail"] #main .dc-chapter-extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:17px 0 0;padding-top:13px;border-top:1px solid #c9ae752a}
+body[data-dungeon-layout="detail"] #main .dc-chapter-extras:has(>figure:only-child){grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+body[data-dungeon-layout="detail"] #main .dc-chapter-extras>figure:only-child{max-width:100%}
+body[data-dungeon-layout="detail"] #main .dc-chapter-media img[src*="crocolisk-web-reference"]{max-width:255px;margin-inline:auto}
+body[data-dungeon-layout="detail"] #main :is(#quests,#guide,#history,#route,#bosses,#tale,#lore,#expedition,#sources){padding:clamp(18px,2.5vw,28px)}
+body[data-dungeon-layout="detail"] #main :is(#quests,#guide,#history,#route,#tale,#lore,#sources)>p{max-width:96ch;margin-left:0;margin-right:0}
+body[data-dungeon-layout="detail"] #main #quests .quest-list{list-style:none;padding-left:0;max-width:100%;display:grid;gap:0;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+body[data-dungeon-layout="detail"] #main #quests .quest-list li{padding:10px 0;border-bottom:1px solid #c9ae7530}
+body[data-dungeon-layout="detail"] #main #quests .ex-chapter:not(.dc-illustrated-chapter){padding:13px 15px;margin:10px 0;border-radius:6px;background:#101c23}
+body[data-dungeon-layout="detail"] #main #quests .ex-chapter:not(.dc-illustrated-chapter) h3{margin-top:0}
+body[data-dungeon-layout="detail"] #main :is(#album,#all-screenshots) :is(.gallery,.album,.ex-album-grid){grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+body[data-dungeon-layout="detail"] #main :is(#album,#all-screenshots) :is(.gallery,.album,.ex-album-grid)>figure{width:100%;max-width:none;min-width:0;margin:0;padding:7px;align-self:stretch}
+body[data-dungeon-layout="detail"] #main :is(#album,#all-screenshots) figcaption{font-size:.78rem}
+body[data-dungeon-layout="detail"] #main .dc-expedition-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 20px}
+body[data-dungeon-layout="detail"] #main .dc-expedition-step{padding:14px;border:1px solid #c9ae753a;border-radius:7px;background:#0f1b22}
+body[data-dungeon-layout="detail"] #main .dc-expedition-step h3{margin:0 0 7px;font-size:1.2rem}
+body[data-dungeon-layout="detail"] #main .dc-expedition-step p{margin:0;font-size:.92rem}
+body[data-dungeon-layout="detail"] #main .dc-expedition-step small{display:block;margin:0 0 4px;color:#d5b67e;font-size:.77rem}
+@media(max-width:850px){body[data-dungeon-layout="detail"] #main .dc-cover{grid-template-columns:minmax(0,1fr)}body[data-dungeon-layout="detail"] #main .dc-chapter-body{grid-template-columns:minmax(0,1fr)}body[data-dungeon-layout="detail"] #main .dc-chapter-media{max-width:650px}body[data-dungeon-layout="detail"] #main .dc-chapter-extras{grid-template-columns:repeat(2,minmax(0,1fr))}body[data-dungeon-layout="detail"] #main :is(#album,#all-screenshots) :is(.gallery,.album,.ex-album-grid){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){body[data-dungeon-layout="detail"] #main{width:calc(100% - 26px)}body[data-dungeon-layout="detail"] #main .dc-contents-panel .contents,body[data-dungeon-layout="detail"] #main #quests .quest-list,body[data-dungeon-layout="detail"] #main .dc-expedition-steps,body[data-dungeon-layout="detail"] #main .dc-chapter-extras,body[data-dungeon-layout="detail"] #main .dc-chapter-extras:has(>figure:only-child),body[data-dungeon-layout="detail"] #main :is(#album,#all-screenshots) :is(.gallery,.album,.ex-album-grid){grid-template-columns:minmax(0,1fr)}body[data-dungeon-layout="detail"] #main .dc-illustrated-chapter{padding:15px}body[data-dungeon-layout="detail"] #main .dc-chapter-text p{font-size:.96rem}}

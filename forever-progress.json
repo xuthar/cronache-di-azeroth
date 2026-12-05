@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796419813,
+  "exportedAt": 1796487879,
   "characters": [
     {
       "id": "xuthar",
@@ -17,18 +17,18 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 313,
+      "questsCompleted": 315,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796419813,
+      "checkedAt": 1796487879,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796419813,
-          "inProgressCount": 16,
-          "completedCount": 313,
+          "snapshotAt": 1796487879,
+          "inProgressCount": 15,
+          "completedCount": 315,
           "inProgress": [
             {
               "id": 133,
@@ -39,12 +39,12 @@
               "name": "Crime and Punishment"
             },
             {
-              "id": 173,
-              "name": "Worgen in the Woods"
-            },
-            {
               "id": 230,
               "name": "Sven's Camp"
+            },
+            {
+              "id": 221,
+              "name": "Worgen in the Woods"
             },
             {
               "id": 57,
@@ -85,10 +85,6 @@
             {
               "id": 97894,
               "name": "Business in Auberdine"
-            },
-            {
-              "id": 101,
-              "name": "The Totem of Infliction"
             },
             {
               "id": 94241,
@@ -158,6 +154,7 @@
             95,
             97,
             98,
+            101,
             102,
             106,
             107,
@@ -208,6 +205,7 @@
             167,
             168,
             169,
+            173,
             174,
             175,
             176,
@@ -970,6 +968,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 101,
+              "title": "The Totem of Infliction",
+              "area": "Duskwood",
+              "briefing": "As the mystical taint creeps through the forest, the need for self-protection is undeniable, Xuthar. The winds whisper to me and they speak of…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 102,
               "title": "Patrolling Westfall",
               "area": "Westfall",
@@ -1418,6 +1425,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 173,
+              "title": "Worgen in the Woods",
+              "area": "Duskwood",
+              "briefing": "Darkness seems drawn inexorably to Duskwood. Master Carevin's quest is the expulsion of evil and heresy. Through our efforts are the people of Darkshire…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 174,
@@ -3229,8 +3245,11 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1796413064,
+          "newlyObservedCompletedIds": [
+            101,
+            173
+          ],
+          "comparedWithSnapshotAt": 1796419813,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3246,7 +3265,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796419813
+        "profileCheckedAt": 1796487879
       }
     }
   ],

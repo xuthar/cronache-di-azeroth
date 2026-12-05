@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-04T23:12:06.341Z"
+    "checkedAt": "2026-12-05T04:30:04.476Z"
   },
   "news": [
     {
-      "title": "New Datamined Titles on Patch 12.2 PTR Likely for Spec-Specific Mythic+ Titles",
-      "url": "https://www.wowhead.com/news=384102/new-datamined-titles-on-patch-12-2-ptr-likely-for-spec-specific-mythic-titles",
-      "category": "PTR",
-      "publishedAt": "2026-12-04T23:11:22.000Z"
+      "title": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
+      "url": "https://www.wowhead.com/news=384112/omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th",
+      "category": "Live",
+      "publishedAt": "2026-12-05T02:51:39.000Z"
     },
     {
-      "title": "New Trinkets from Season 3 Raids in Patch 12.2",
-      "url": "https://www.wowhead.com/news=384098/new-trinkets-from-season-3-raids-in-patch-12-2",
-      "category": "PTR",
-      "publishedAt": "2026-12-04T20:41:49.000Z"
-    },
-    {
-      "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
-      "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+      "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
+      "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
       "category": "Forever",
-      "publishedAt": "2026-12-04T19:39:58.000Z"
+      "publishedAt": "2026-12-05T02:16:01.000Z"
     },
     {
-      "title": "Hunter Nerfed in WoW: Forever Hotfixes",
-      "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+      "title": "Blizzard Fixed Game Time Purchasing Issue",
+      "url": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
       "category": "Forever",
-      "publishedAt": "2026-12-04T19:35:20.000Z"
+      "publishedAt": "2026-12-05T02:07:51.000Z"
+    },
+    {
+      "title": "Patch 12.2 Dungeon Journal for The Worldcore Raid & The Gearhold Lair",
+      "url": "https://www.wowhead.com/news=384106/patch-12-2-dungeon-journal-for-the-worldcore-raid-and-the-gearhold-lair",
+      "category": "PTR",
+      "publishedAt": "2026-12-05T01:40:12.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-04T23:12:06.341Z",
-  "generatedAt": "2026-12-04T23:12:06.197Z",
+  "newsUpdatedAt": "2026-12-05T04:30:04.476Z",
+  "generatedAt": "2026-12-05T04:30:04.391Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 04 Dec 2026 17:11:54 -0600",
+  "newsFeedBuiltAt": "Fri, 04 Dec 2026 22:30:03 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

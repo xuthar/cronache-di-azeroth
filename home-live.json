@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-05T13:42:02.857Z"
+    "checkedAt": "2026-12-05T19:12:33.386Z"
   },
   "news": [
+    {
+      "title": "Winter Veil Decor Available Now Ahead of Holiday",
+      "url": "https://www.wowhead.com/news=384103/winter-veil-decor-available-now-ahead-of-holiday",
+      "category": "Live",
+      "publishedAt": "2026-12-05T19:00:00.000Z"
+    },
+    {
+      "title": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "title": "All Returning PvP Elite Transmog Sets on Patch 12.2 PTR",
+      "url": "https://www.wowhead.com/news=384113/all-returning-pvp-elite-transmog-sets-on-patch-12-2-ptr",
+      "category": "PTR",
+      "publishedAt": "2026-12-05T15:00:00.000Z"
+    },
     {
       "title": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
       "url": "https://www.wowhead.com/news=384112/omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th",
       "category": "Live",
       "publishedAt": "2026-12-05T02:51:39.000Z"
-    },
-    {
-      "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
-      "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
-      "category": "Forever",
-      "publishedAt": "2026-12-05T02:16:01.000Z"
-    },
-    {
-      "title": "Blizzard Fixed Game Time Purchasing Issue",
-      "url": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
-      "category": "Forever",
-      "publishedAt": "2026-12-05T02:07:51.000Z"
-    },
-    {
-      "title": "Patch 12.2 Dungeon Journal for The Worldcore Raid & The Gearhold Lair",
-      "url": "https://www.wowhead.com/news=384106/patch-12-2-dungeon-journal-for-the-worldcore-raid-and-the-gearhold-lair",
-      "category": "PTR",
-      "publishedAt": "2026-12-05T01:40:12.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-05T13:42:02.856Z",
-  "generatedAt": "2026-12-05T13:42:02.846Z",
+  "newsUpdatedAt": "2026-12-05T19:12:33.386Z",
+  "generatedAt": "2026-12-05T19:12:33.305Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sat, 05 Dec 2026 07:41:34 -0600",
+  "newsFeedBuiltAt": "Sat, 05 Dec 2026 13:12:19 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

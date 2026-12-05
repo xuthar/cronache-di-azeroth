@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -6621,6 +6621,143 @@
           "maxParagraphsPerLeaf": 4
         },
         {
+          "id": "x-dec05-road",
+          "chapter": "Chapter 316 · The Road That Led Back",
+          "title": "The Road That Led Back",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "The mountains had taught Xuthar Morvayne that the dead could be kept prisoner by an oath. Duskwood, he thought, was a place where the living sometimes suffered the same fate. A few days ago he had watched Carro Steelcave cross a bridge suspended over violet darkness; in the Book of Forgotten Names he had written that a man could inherit the past without inheriting its hatred. Now he wondered whether a forest could teach the same lesson.",
+            "In the story of his return, the first lamps of Darkshire looked smaller than he remembered. Not because they had grown dim, but because he had seen such immense chambers beneath the mountain that their little circles of light seemed an almost impossible defence against the world. Yet the lamps were there. Someone had trimmed their wicks. Someone had carried oil to them. Someone had decided the road would not be surrendered.",
+            "He stopped at the edge of the village and listened to the woods. The wind moved through bare branches with a sound like pages being turned. Somewhere behind a shutter a child laughed, and from another doorway came the clatter of a pot. These ordinary sounds were more precious to him than the vast golden hall he had seen the night before.",
+            "Carro's words about dwarven memory returned to him. The hunter was not beside him in this account; Xuthar carried the memory of his friend, not a claim that they had travelled together today. He could almost hear the familiar voice telling him not to stare into the darkness so long that he forgot to watch the road.",
+            "Two old commissions waited in Darkshire. One belonged to a woman who heard warnings in the wind; the other to a man who wanted the worgen driven from the forest. The priest had returned to finish what he had begun."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-eva",
+          "chapter": "Chapter 317 · Madame Eva and the Whispering Wind",
+          "title": "Madame Eva and the Whispering Wind",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "Madame Eva's room was warm in a way that had little to do with the fire. It was warm because everything in it seemed to have a place. A comb, a collection of herbs, a length of thread and the old furniture of an ordinary life stood against the unnatural darkness outside.",
+            "“You have walked a long way since we spoke,” she said, studying the priest's tired face.",
+            "“Long enough to learn that some shadows are older than the people who fear them.”",
+            "“Then you know why I asked you for help.” Eva looked toward the window. “The forest has been changing. A person ought to be able to defend himself without waiting for a sword to come down the road.”",
+            "The request was not a new one. Ten ghoul fangs, ten skeleton fingers, five vials of spider venom: three small inventories of the things that made a journey through Duskwood dangerous. The priest remembered the weight of the unfinished task. His earlier notes had recorded eight of the ten fangs, all the fingers and all the venom. For weeks the final pieces had remained a promise.",
+            "He wondered how many of the town's inhabitants had once thought they could wait out the darkness. How many had believed the roads would become safe of their own accord? He looked at Eva's hands. They were not the hands of a soldier. They were the hands of a woman who had learned to make something useful out of the terrible things the forest produced.",
+            "“I will see this through,” he told her.",
+            "There was nothing grand in the promise. That was its strength."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-fangs",
+          "chapter": "Chapter 318 · The Last Two Fangs",
+          "title": "The Last Two Fangs",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "The imagined road into the trees began with a familiar chill. Xuthar knew the old graves and the sound of leaves moving over abandoned stones. He knew that a patch of ground could look peaceful until it moved. He also knew that the fear he felt in Duskwood had never entirely left him, no matter how many dungeons he had entered.",
+            "He prepared his staff and checked the bindings of the pouch containing the ingredients already collected. The quest was nearly finished, yet the last part seemed to carry all the weight of the first. He remembered the old ledger: eight fangs, five vials of venom, ten fingers. Two more fangs stood between him and a task he had promised to complete.",
+            "In his tale a ghoul emerged from the shadow of a broken monument. He did not meet it with anger. He called upon the Light, setting a fragile shield between himself and its hunger, and gathered his shadow magic where the shield alone would not suffice. The creature came on with the stubbornness of something that had forgotten the meaning of pain.",
+            "When the encounter was over, he waited before kneeling. The cemetery had been a place of names before it became a place of threats. Somewhere beneath the earth might lie a person whose family had once brought flowers here. He took what the commission required, and no more.",
+            "The second encounter in the story was harder because the first had cost him strength. He could have hurried, seeking the final ingredient as though haste were a kind of bravery. Instead he waited, breathed, and trusted the discipline the road had taught him.",
+            "At last the imagined pouch held the required number. He tied it closed. The victory was small enough to fit in his hand, but it had taken an entire journey to reach it."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-totem",
+          "chapter": "Chapter 319 · The Totem of Infliction",
+          "title": "The Totem of Infliction",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "When Xuthar laid the ingredients before Madame Eva, he found himself thinking of the treaty beneath the Hall of Thanes. A tablet of peace had been carved into stone because words alone had once seemed too fragile. Here a woman wanted to make protection from the very things that threatened the forest.",
+            "Eva counted the fangs, set the fingers aside and studied the glass vials. The priest watched the reflection of the flame pass through the venom. He did not ask her to reveal every secret of her craft. There were traditions in Darkshire that had outlasted the people who had come to explain them.",
+            "“Strange, isn't it?” he said. “To take these things from the darkness and make them serve the living.”",
+            "“Only strange if you believe the darkness owns everything it touches,” she answered.",
+            "He thought of his own magic. He had spent months learning that shadow could be used without giving oneself over to it. He knew what others saw when violet power gathered in his hands. Sometimes they saw danger before they saw intention. He could not blame them. But the work on Eva's table offered him a different image of what a dangerous thing might become.",
+            "The totem in the tale was not a trophy. It was a symbol of the right to endure: an object built because a village had refused to be helpless. The priest did not know whether one small protection could change the fate of an entire forest. He knew that he had kept his promise.",
+            "In the Book of Forgotten Names, beside the commission called The Totem of Infliction, he wrote that courage was not always the power to strike first. Sometimes it was the power to turn what had hurt you into something that might protect another."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-calor",
+          "chapter": "Chapter 320 · The Man Who Watched the Trees",
+          "title": "The Man Who Watched the Trees",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "Calor's concern was a different kind of warning. The worgen had made the woods dangerous, and among them the Nightbane Shadow Weavers carried a menace that the priest understood particularly well. In the novel's Darkshire, Calor spoke of Master Carevin's work against the darkness and the need to keep the people of the village safe.",
+            "“Six,” he said, touching the edge of the written commission. “Six Shadow Weavers.”",
+            "Xuthar looked toward the forest. He had fought creatures that wore the forms of men, and men who behaved more cruelly than creatures. The name worgen could not tell him everything he needed to know. But a threat to the inhabitants of Darkshire was a duty that could not be dismissed by philosophical doubt.",
+            "The thought of the shadow weavers troubled him. His own practice of shadow magic had saved friends and allowed him to face enemies he could not otherwise defeat. To encounter a similar force in hostile hands was to see an unsettling mirror.",
+            "He remembered the oath he had written beneath the mountain. He would not confuse strength with the right to do whatever he pleased. He would use what he knew to keep the road open.",
+            "Calor did not offer him a celebration in advance. The work was unfinished, and the forest was waiting."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-shadow",
+          "chapter": "Chapter 321 · Worgen in the Woods",
+          "title": "Worgen in the Woods",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "The trees drew close around Xuthar. A light moved between them, then vanished. The priest could not tell whether it was a distant lantern or something more sinister. In the fictional battle that followed, he imagined the first Shadow Weaver emerging as a shape that seemed almost to belong to the shadows it commanded.",
+            "The spells met in the gloom. Xuthar had expected the force of the encounter; he had not expected the strange familiarity of it. There was a discipline to the enemy's darkness, an ability to make the unseen feel almost solid. He knew how easily concentration could become obsession.",
+            "He defended himself, drew upon the same hard-won skills that had served him beside Carro in the northern ruins, and refused to pursue a fleeing shadow farther than he could safely judge. The woods had no walls to keep danger within a single room. Every new sound might mean another enemy.",
+            "One by one, the six Nightbane Shadow Weavers fell in the imagined sequence. The official record would confirm the assignment, not the order of the fights, the precise spells, or the hour of each encounter. In the story, the priest's struggle was as much against exhaustion and impatience as against the creatures themselves.",
+            "At last he stood alone with the trees. The darkness had not lifted. There were still branches between him and the stars, and beyond them lay a forest that would not be healed by the defeat of six enemies. But somewhere behind him people could sleep a little less afraid.",
+            "He began the long walk back to the village, not as the conqueror of Duskwood, but as one more person who had refused to let it fall."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-next",
+          "chapter": "Chapter 322 · The Next Name on the Page",
+          "title": "The Next Name on the Page",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "Calor listened to the priest's account and studied the ledger. The assignment was finished, but the threat had not ended. Xuthar understood this before the next request was even spoken.",
+            "There was another entry under the same title, Worgen in the Woods. Two identical names on a page could conceal two very different duties. The first, the work against the Shadow Weavers, had been completed. The next was waiting. He drew a line between them so that no future reader would mistake the promise for the victory.",
+            "It was the small truth of adventuring that he had come to accept: sometimes the reward for finishing a difficult task was discovering how much more there was to do. He thought of the first day in Northshire, when the world had seemed simple because he knew so little of it. Now every road was connected to another road, every name to another name.",
+            "He considered the fifteen unfinished duties in his record. Some would take him across continents, others to the houses and graves of the same village. None demanded that he pretend to be a hero in every waking hour.",
+            "For the moment the people of Darkshire were still there, and he had fulfilled two obligations. The next page could wait for its own adventure."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec05-lantern",
+          "chapter": "Chapter 323 · The Lantern Against the Night",
+          "title": "The Lantern Against the Night",
+          "kind": "fiction",
+          "sessionDate": "2026-12-05",
+          "place": "Duskwood · Darkshire",
+          "paragraphs": [
+            "In the imagined quiet of the evening, Xuthar sat near a window and watched the light of a lantern reach no farther than the road immediately beneath it. He had seen the mountain's fires and the immense violet abyss. Those lights had been beautiful; this one seemed more important.",
+            "He opened the Book of Forgotten Names. His tally stood at three hundred and fifteen completed quest IDs, and fifteen remained active in the official record. He was still level twenty-eight. The numbers were useful, but they could never tell him what it meant to bring the last ingredients to a woman who feared for her village, or to walk back from the woods knowing another danger had been answered.",
+            "He thought of Carro and Broken Tooth. He thought of the friends with whom he had crossed bridges, escaped dark halls and laughed in places where laughter seemed impossible. He hoped their roads would meet again soon. Tonight their memory belonged beside his own small victories.",
+            "The priest had once believed that the opposite of darkness was a great and blinding light. The road had taught him something gentler. The opposite of darkness could be a lamp left burning by an ordinary hand, a debt paid, a name remembered, a promise fulfilled when nobody was watching.",
+            "He turned the page and left space for the next task. The woods were not defeated. The story was not over.",
+            "But for one more night, the lantern held."
+          ],
+          "maxParagraphsPerLeaf": 4
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -6634,7 +6771,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec04-oath"
+      "latestChapterId": "x-dec05-lantern"
     },
     {
       "id": "thorgar",
@@ -6789,5 +6926,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "4 December 2026 · The Oath Beneath the Mountain · Chapters 301–315"
+  "lastEditorialUpdate": "5 December 2026 · The Lantern Against the Night · Chapters 316–323"
 }

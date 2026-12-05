@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -1549,6 +1549,30 @@
       "bookAnchor": "x-dec04-treaty",
       "teaser": "Recover the tablet recording the peace terms between Bronzebeard and Wildhammer.",
       "sourceNote": "Blizzard EU completion, 4 December 2026; chapter is original fiction.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-101",
+      "title": "The Totem of Infliction",
+      "subtitle": "The Lantern Against the Night",
+      "questIds": [
+        101
+      ],
+      "bookAnchor": "x-dec05-totem",
+      "teaser": "Bring Madame Eva ten Ghoul Fangs, ten Skeleton Fingers and five Vials of Spider Venom.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December; objective from existing quest archive. Original fictional reconstruction, not gameplay footage.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-173",
+      "title": "Worgen in the Woods",
+      "subtitle": "The Lantern Against the Night",
+      "questIds": [
+        173
+      ],
+      "bookAnchor": "x-dec05-shadow",
+      "teaser": "Defeat six Nightbane Shadow Weavers for Calor in Darkshire.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December; objective from existing quest archive. Original fictional reconstruction, not gameplay footage.",
       "verifiedByBlizzard": true
     }
   ],

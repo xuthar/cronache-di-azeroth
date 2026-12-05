@@ -4,13 +4,13 @@
   "realm": "Forever EU · RP PvE",
   "status": "unknown",
   "statusConfirmed": false,
-  "zone": "Dun Morogh",
-  "location": "The Hall of Thanes · last expedition",
+  "zone": "Duskwood",
+  "location": "Quest activity · current location unconfirmed",
   "coordinates": null,
-  "activity": "Xuthar and Carro explored the Hall of Thanes · four new completed quest IDs · level 28",
-  "reportedOn": "2026-12-04",
-  "updatedAt": "2026-12-04T19:37:44.000Z",
-  "note": "Expedition reported by player; 19 original photographs. Blizzard confirms four quest completions, not current presence or exact location.",
+  "activity": "The Totem of Infliction and Worgen in the Woods completed · next Worgen stage active · Level 28",
+  "reportedOn": "2026-12-05",
+  "updatedAt": "2026-12-05T16:24:39.000Z",
+  "note": "Official EU quest areas indicate Duskwood activity. Last photographed expedition: Hall of Thanes, 4 December. Current online presence, exact location, party and rewards unconfirmed.",
   "level": 28,
-  "statusLabel": "HALL OF THANES EXPEDITION"
+  "statusLabel": "DUSKWOOD QUEST UPDATE"
 }

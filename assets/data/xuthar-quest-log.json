@@ -64,24 +64,6 @@
       "progress": null
     },
     {
-      "id": 173,
-      "name": "Worgen in the Woods",
-      "status": "active",
-      "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/173",
-      "objectiveProgress": "0/6 Nightbane Shadow Weavers",
-      "progress": "0/6 Nightbane Shadow Weavers",
-      "level": 28,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 0,
-          "total": 6,
-          "name": "Nightbane Shadow Weavers"
-        }
-      ]
-    },
-    {
       "id": 57,
       "name": "The Night Watch",
       "status": "active",
@@ -222,34 +204,6 @@
       "progress": null
     },
     {
-      "id": 101,
-      "name": "The Totem of Infliction",
-      "status": "active",
-      "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/101",
-      "objectiveProgress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
-      "progress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
-      "level": 25,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 8,
-          "total": 10,
-          "name": "Ghoul Fangs"
-        },
-        {
-          "current": 5,
-          "total": 5,
-          "name": "Vials of Spider Venom"
-        },
-        {
-          "current": 10,
-          "total": 10,
-          "name": "Skeleton Fingers"
-        }
-      ]
-    },
-    {
       "id": 94241,
       "name": "Craftsman's Writ: Dark Leather Tunic",
       "status": "active",
@@ -271,6 +225,15 @@
           "name": "Dark Leather Tunic"
         }
       ]
+    },
+    {
+      "id": 221,
+      "name": "Worgen in the Woods",
+      "status": "active",
+      "objective": "Follow-up stage; official EU profile lists this quest as active. Objective progress not supplied.",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=221"
     }
   ],
   "historical": [
@@ -9670,10 +9633,10 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1796413064,
+    "checkedAt": 1796487879,
     "level": 28,
-    "completedCount": 313,
-    "activeCount": 16,
+    "completedCount": 315,
+    "activeCount": 15,
     "active": [
       {
         "id": 133,
@@ -9684,12 +9647,12 @@
         "name": "Crime and Punishment"
       },
       {
-        "id": 173,
-        "name": "Worgen in the Woods"
-      },
-      {
         "id": 230,
         "name": "Sven's Camp"
+      },
+      {
+        "id": 221,
+        "name": "Worgen in the Woods"
       },
       {
         "id": 57,
@@ -9732,16 +9695,12 @@
         "name": "Business in Auberdine"
       },
       {
-        "id": 101,
-        "name": "The Totem of Infliction"
-      },
-      {
         "id": 94241,
         "name": "Craftsman's Writ: Dark Leather Tunic"
       }
     ]
   },
-  "lastEditorialUpdate": "4 December 2026 · Level 28 · 313 completed quest IDs · 16 active",
+  "lastEditorialUpdate": "5 December 2026 · Level 28 · 315 completed quest IDs · 15 active",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -11003,5 +10962,204 @@
     "additionalActive": [],
     "source": "BlizzardOfficialAPI live-blizzard branch",
     "note": "No quest hand-in times inferred."
+  },
+  "officialQuestAuditDec05": {
+    "previousPublished": {
+      "checkedAt": 1796413064,
+      "level": 28,
+      "completedCount": 313,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 173,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 101,
+          "name": "The Totem of Infliction"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796487879,
+      "level": 28,
+      "completedCount": 315,
+      "activeCount": 15,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 221,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      101,
+      173
+    ],
+    "additionalActive": [
+      221
+    ],
+    "previousManualActiveEntries": [
+      {
+        "id": 173,
+        "name": "Worgen in the Woods",
+        "status": "active",
+        "objective": "Defeat 6 Nightbane Shadow Weavers for Calor in Darkshire.",
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/173",
+        "objectiveProgress": "0/6 Nightbane Shadow Weavers",
+        "progress": "0/6 Nightbane Shadow Weavers",
+        "level": 28,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 0,
+            "total": 6,
+            "name": "Nightbane Shadow Weavers"
+          }
+        ]
+      },
+      {
+        "id": 101,
+        "name": "The Totem of Infliction",
+        "status": "active",
+        "objective": "Bring Madame Eva 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom.",
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/101",
+        "objectiveProgress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
+        "progress": "8/10 Ghoul Fangs · 5/5 Vials of Spider Venom · 10/10 Skeleton Fingers",
+        "level": 25,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 8,
+            "total": 10,
+            "name": "Ghoul Fangs"
+          },
+          {
+            "current": 5,
+            "total": 5,
+            "name": "Vials of Spider Venom"
+          },
+          {
+            "current": 10,
+            "total": 10,
+            "name": "Skeleton Fingers"
+          }
+        ]
+      }
+    ],
+    "source": "Blizzard official EU live-blizzard branch",
+    "note": "Quest area Duskwood; actual current position, companions, individual hand-in times and loot unverified."
   }
 }

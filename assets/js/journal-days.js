@@ -838,5 +838,34 @@ plans.push({
     }
   ]
 });
+plans.push({
+  "date": "2026-12-05",
+  "day": "Saturday, 5 December",
+  "title": "The Lantern Against the Night",
+  "place": "Duskwood · verified quest area",
+  "level": "Level 28",
+  "summary": "Two long-standing duties in Duskwood have finally been completed. Madame Eva’s protective totem and Calor’s struggle against the Nightbane Shadow Weavers lead Xuthar into a new chapter of the forest’s dark history.",
+  "reportUrl": "chronicle.html#duskwood-2026-12-05",
+  "reportLabel": "Live Chronicle",
+  "bookUrl": "book.html?character=xuthar#x-dec05-road",
+  "bookLabel": "The Last Witness · Chapters 316–323",
+  "stops": [
+    {
+      "time": "By 17:24 CET · API confirmed",
+      "title": "The Totem of Infliction (#101)",
+      "description": "Bring Madame Eva ten Ghoul Fangs, ten Skeleton Fingers and five Vials of Spider Venom. Official completion verified; exact hand-in time unknown."
+    },
+    {
+      "time": "By 17:24 CET · API confirmed",
+      "title": "Worgen in the Woods (#173)",
+      "description": "Defeat six Nightbane Shadow Weavers for Calor in Darkshire. Official completion verified; exact encounter times unknown."
+    },
+    {
+      "time": "17:24 CET · official snapshot",
+      "title": "A new stage waits",
+      "description": "Level 28 · 315 completed quest IDs · 15 active. Worgen in the Woods #221 is now active. Current position and companions are unconfirmed."
+    }
+  ]
+});
 return plans;
 })();

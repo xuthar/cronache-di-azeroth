@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796487879,
+  "exportedAt": 1796504012,
   "characters": [
     {
       "id": "xuthar",
@@ -12,39 +12,43 @@
       "ruleset": "Roleplay",
       "race": "Human",
       "className": "Priest",
-      "level": 28,
+      "level": 29,
       "zone": "",
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 315,
+      "questsCompleted": 323,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796487879,
+      "checkedAt": 1796504012,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796487879,
-          "inProgressCount": 15,
-          "completedCount": 315,
+          "snapshotAt": 1796504012,
+          "inProgressCount": 16,
+          "completedCount": 323,
           "inProgress": [
             {
-              "id": 133,
-              "name": "Ghoulish Effigy"
+              "id": 222,
+              "name": "Worgen in the Woods"
+            },
+            {
+              "id": 228,
+              "name": "Mor'Ladim"
+            },
+            {
+              "id": 134,
+              "name": "Ogre Thieves"
             },
             {
               "id": 377,
               "name": "Crime and Punishment"
             },
             {
-              "id": 230,
-              "name": "Sven's Camp"
-            },
-            {
-              "id": 221,
-              "name": "Worgen in the Woods"
+              "id": 453,
+              "name": "Finding the Shadowy Figure"
             },
             {
               "id": 57,
@@ -179,6 +183,7 @@
             130,
             131,
             132,
+            133,
             135,
             141,
             142,
@@ -214,13 +219,20 @@
             180,
             214,
             219,
+            221,
+            225,
             226,
+            227,
+            230,
             239,
             240,
             244,
             246,
             248,
             249,
+            262,
+            265,
+            266,
             332,
             333,
             334,
@@ -974,7 +986,7 @@
               "briefing": "As the mystical taint creeps through the forest, the need for self-protection is undeniable, Xuthar. The winds whisper to me and they speak of…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 102,
@@ -1191,6 +1203,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 133,
+              "title": "Ghoulish Effigy",
+              "area": "Duskwood",
+              "briefing": "I live so far from the protection of town, it's a wonder the ghouls and the walking dead haven't eaten me! In fact, just…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 135,
@@ -1433,7 +1454,7 @@
               "briefing": "Darkness seems drawn inexorably to Duskwood. Master Carevin's quest is the expulsion of evil and heresy. Through our efforts are the people of Darkshire…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 174,
@@ -1508,6 +1529,24 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 221,
+              "title": "Worgen in the Woods",
+              "area": "Duskwood",
+              "briefing": "You might have noticed some larger worgen wandering around with the Shadow Weavers in the woods? From what we can tell, these Dark Runners…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 225,
+              "title": "The Weathered Grave",
+              "area": "Duskwood",
+              "briefing": "The weathered grave marker reads simply: MORGAN LADIMORE",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 226,
               "title": "Wolves at Our Heels",
               "area": "Duskwood",
@@ -1515,6 +1554,24 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 227,
+              "title": "Morgan Ladimore",
+              "area": "Duskwood",
+              "briefing": "If you would like to know more, you might ask Althea, she's been the one to handle the... trouble... with him of late.",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 230,
+              "title": "Sven's Camp",
+              "area": "Duskwood",
+              "briefing": "Digging through the mound, you find a small, dirt-stained book. The book has no title, but...it has information Sven would like to know.",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 239,
@@ -1569,6 +1626,33 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 262,
+              "title": "The Shadowy Figure",
+              "area": "Duskwood",
+              "briefing": "I must know who was that skulker in the shadows I saw the night my family was killed! Please, Xuthar, you have shown your…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 265,
+              "title": "The Shadowy Search Continues",
+              "area": "Duskwood",
+              "briefing": "Here is your book back, Xuthar, and I bid you fortune with your search. If you ask others in town, perhaps they can offer…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 266,
+              "title": "Inquire at the Inn",
+              "area": "Duskwood",
+              "briefing": "Here is your book, and good luck with your inquiries. You might want to expand your search to the inn. If the person whom…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 332,
@@ -3246,10 +3330,16 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            101,
-            173
+            133,
+            221,
+            225,
+            227,
+            230,
+            262,
+            265,
+            266
           ],
-          "comparedWithSnapshotAt": 1796419813,
+          "comparedWithSnapshotAt": 1796487879,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3265,7 +3355,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796487879
+        "profileCheckedAt": 1796504012
       }
     }
   ],

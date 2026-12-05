@@ -1574,6 +1574,102 @@
       "teaser": "Defeat six Nightbane Shadow Weavers for Calor in Darkshire.",
       "sourceNote": "Official Blizzard EU completion observed 5 December; objective from existing quest archive. Original fictional reconstruction, not gameplay footage.",
       "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-133",
+      "title": "Ghoulish Effigy",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        133
+      ],
+      "bookAnchor": "x-dec05-names-bones",
+      "teaser": "The hermit’s earlier tracker required seven ghoul ribs; the official completion is now recorded.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-221",
+      "title": "Worgen in the Woods",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        221
+      ],
+      "bookAnchor": "x-dec05-names-runners",
+      "teaser": "The next Nightbane assignment concerns the larger Dark Runners described in the briefing.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-225",
+      "title": "The Weathered Grave",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        225
+      ],
+      "bookAnchor": "x-dec05-names-grave",
+      "teaser": "A weathered grave marker bears the name Morgan Ladimore.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-227",
+      "title": "Morgan Ladimore",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        227
+      ],
+      "bookAnchor": "x-dec05-names-althea",
+      "teaser": "The inquiry leads to Althea, who has been dealing with the trouble surrounding Ladimore.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-230",
+      "title": "Sven's Camp",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        230
+      ],
+      "bookAnchor": "x-dec05-names-book",
+      "teaser": "Return the small, dirt-stained book recovered from Sven’s farm to Sven at his camp. Previously counted in the personal Chronicle; now officially confirmed.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-262",
+      "title": "The Shadowy Figure",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        262
+      ],
+      "bookAnchor": "x-dec05-names-sven",
+      "teaser": "Sven seeks the identity of the figure he saw on the night his family was killed.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-265",
+      "title": "The Shadowy Search Continues",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        265
+      ],
+      "bookAnchor": "x-dec05-names-search",
+      "teaser": "The investigation returns the book to Xuthar and directs him to other people in town.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec05-evening-266",
+      "title": "Inquire at the Inn",
+      "subtitle": "The Names That Death Could Not Silence",
+      "questIds": [
+        266
+      ],
+      "bookAnchor": "x-dec05-names-inn",
+      "teaser": "The inquiry moves toward the inn; the search is not yet resolved.",
+      "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
+      "verifiedByBlizzard": true
     }
   ],
   "recollections": [

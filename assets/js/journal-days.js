@@ -841,14 +841,14 @@ plans.push({
 plans.push({
   "date": "2026-12-05",
   "day": "Saturday, 5 December",
-  "title": "The Lantern Against the Night",
+  "title": "The Lantern Against the Night · The Names That Death Could Not Silence",
   "place": "Duskwood · verified quest area",
-  "level": "Level 28",
-  "summary": "Two long-standing duties in Duskwood have finally been completed. Madame Eva’s protective totem and Calor’s struggle against the Nightbane Shadow Weavers lead Xuthar into a new chapter of the forest’s dark history.",
-  "reportUrl": "chronicle.html#duskwood-2026-12-05",
+  "level": "Level 29",
+  "summary": "Ten newly verified quest IDs since the Hall of Thanes edition. A weathered grave bears the name Morgan Ladimore. A dirt-stained book leads Xuthar towards Sven’s grief and a mysterious witness. The priest completes eight more official quest IDs and reaches level 29, but the forest’s two great mysteries are still open.",
+  "reportUrl": "chronicle.html#duskwood-evening-2026-12-05",
   "reportLabel": "Live Chronicle",
   "bookUrl": "book.html?character=xuthar#x-dec05-road",
-  "bookLabel": "The Last Witness · Chapters 316–323",
+  "bookLabel": "The Last Witness · Chapters 316–334",
   "stops": [
     {
       "time": "By 17:24 CET · API confirmed",
@@ -864,6 +864,51 @@ plans.push({
       "time": "17:24 CET · official snapshot",
       "title": "A new stage waits",
       "description": "Level 28 · 315 completed quest IDs · 15 active. Worgen in the Woods #221 is now active. Current position and companions are unconfirmed."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "Ghoulish Effigy (#133)",
+      "description": "The hermit’s earlier tracker required seven ghoul ribs; the official completion is now recorded."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "Worgen in the Woods (#221)",
+      "description": "The next Nightbane assignment concerns the larger Dark Runners described in the briefing."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "The Weathered Grave (#225)",
+      "description": "A weathered grave marker bears the name Morgan Ladimore."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "Morgan Ladimore (#227)",
+      "description": "The inquiry leads to Althea, who has been dealing with the trouble surrounding Ladimore."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "Sven's Camp (#230)",
+      "description": "Return the small, dirt-stained book recovered from Sven’s farm to Sven at his camp. Previously counted in the personal Chronicle; now officially confirmed."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "The Shadowy Figure (#262)",
+      "description": "Sven seeks the identity of the figure he saw on the night his family was killed."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "The Shadowy Search Continues (#265)",
+      "description": "The investigation returns the book to Xuthar and directs him to other people in town."
+    },
+    {
+      "time": "By 21:53 CET · API confirmed",
+      "title": "Inquire at the Inn (#266)",
+      "description": "The inquiry moves toward the inn; the search is not yet resolved."
+    },
+    {
+      "time": "21:53 CET · official snapshot",
+      "title": "Level 29 · 323 completed quest IDs",
+      "description": "Sixteen active. Mor’Ladim, Finding the Shadowy Figure, Ogre Thieves and the next worgen stage remain open. Exact gameplay order and completion times are unknown."
     }
   ]
 });

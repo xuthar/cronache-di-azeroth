@@ -32,28 +32,11 @@
       "readyForTurnIn": true,
       "description": "Recover the small book buried at Sven’s farm and take it to Sven at his camp.",
       "countedAsDelivered": true,
-      "officialApiVerified": false
+      "officialApiVerified": true,
+      "officialApiVerifiedAt": "2026-12-05T20:53:32.000Z"
     }
   ],
   "active": [
-    {
-      "id": 133,
-      "name": "Ghoulish Effigy",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/133",
-      "objectiveProgress": "4/7 Ghoul Ribs",
-      "progress": "4/7 Ghoul Ribs",
-      "level": 27,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 4,
-          "total": 7,
-          "name": "Ghoul Ribs"
-        }
-      ]
-    },
     {
       "id": 377,
       "name": "Crime and Punishment",
@@ -227,13 +210,40 @@
       ]
     },
     {
-      "id": 221,
+      "id": 222,
       "name": "Worgen in the Woods",
       "status": "active",
-      "objective": "Follow-up stage; official EU profile lists this quest as active. Objective progress not supplied.",
+      "objective": null,
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=221"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=222"
+    },
+    {
+      "id": 228,
+      "name": "Mor'Ladim",
+      "status": "active",
+      "objective": null,
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=228"
+    },
+    {
+      "id": 134,
+      "name": "Ogre Thieves",
+      "status": "active",
+      "objective": null,
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=134"
+    },
+    {
+      "id": 453,
+      "name": "Finding the Shadowy Figure",
+      "status": "active",
+      "objective": null,
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=453"
     }
   ],
   "historical": [
@@ -401,9 +411,9 @@
       }
     ]
   },
-  "characterLevel": 28,
+  "characterLevel": 29,
   "characterLevelSource": "Player and BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-11-29",
+  "characterLevelRecordedAt": "2026-12-05",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -1296,10 +1306,11 @@
       "name": "Sven's Camp",
       "date": "2026-12-03",
       "confirmationType": "completed-by-user-convention",
-      "officialApiVerified": false,
+      "officialApiVerified": true,
       "countedAsDelivered": true,
       "evidence": "Quest Complete! · 3 December 19:57:27 tracker",
-      "bookChapterId": "x-dec03-sven"
+      "bookChapterId": "x-dec03-sven",
+      "officialApiVerifiedAt": "2026-12-05T20:53:32.000Z"
     }
   ],
   "travelMilestones": [
@@ -3439,6 +3450,12 @@
     {
       "level": 28,
       "date": "2026-11-29",
+      "source": "Player report and official profile",
+      "levelUpTime": null
+    },
+    {
+      "level": 29,
+      "date": "2026-12-05",
       "source": "Player report and official profile",
       "levelUpTime": null
     }
@@ -9633,26 +9650,30 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1796487879,
-    "level": 28,
-    "completedCount": 315,
-    "activeCount": 15,
+    "checkedAt": 1796504012,
+    "level": 29,
+    "completedCount": 323,
+    "activeCount": 16,
     "active": [
       {
-        "id": 133,
-        "name": "Ghoulish Effigy"
+        "id": 222,
+        "name": "Worgen in the Woods"
+      },
+      {
+        "id": 228,
+        "name": "Mor'Ladim"
+      },
+      {
+        "id": 134,
+        "name": "Ogre Thieves"
       },
       {
         "id": 377,
         "name": "Crime and Punishment"
       },
       {
-        "id": 230,
-        "name": "Sven's Camp"
-      },
-      {
-        "id": 221,
-        "name": "Worgen in the Woods"
+        "id": 453,
+        "name": "Finding the Shadowy Figure"
       },
       {
         "id": 57,
@@ -9700,7 +9721,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "5 December 2026 · Level 28 · 315 completed quest IDs · 15 active",
+  "lastEditorialUpdate": "5 December 2026 · evening · Level 29 · 323 completed quest IDs · 16 active",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -11161,5 +11182,188 @@
     ],
     "source": "Blizzard official EU live-blizzard branch",
     "note": "Quest area Duskwood; actual current position, companions, individual hand-in times and loot unverified."
+  },
+  "officialQuestAuditDec05Evening": {
+    "previousPublished": {
+      "checkedAt": 1796487879,
+      "level": 28,
+      "completedCount": 315,
+      "activeCount": 15,
+      "active": [
+        {
+          "id": 133,
+          "name": "Ghoulish Effigy"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 230,
+          "name": "Sven's Camp"
+        },
+        {
+          "id": 221,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796504012,
+      "level": 29,
+      "completedCount": 323,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 222,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 228,
+          "name": "Mor'Ladim"
+        },
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 453,
+          "name": "Finding the Shadowy Figure"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      133,
+      221,
+      225,
+      227,
+      230,
+      262,
+      265,
+      266
+    ],
+    "previousManualActiveEntries": [
+      {
+        "id": 133,
+        "name": "Ghoulish Effigy",
+        "status": "active",
+        "objective": null,
+        "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/133",
+        "objectiveProgress": "4/7 Ghoul Ribs",
+        "progress": "4/7 Ghoul Ribs",
+        "level": 27,
+        "readyForTurnIn": false,
+        "objectives": [
+          {
+            "current": 4,
+            "total": 7,
+            "name": "Ghoul Ribs"
+          }
+        ]
+      },
+      {
+        "id": 221,
+        "name": "Worgen in the Woods",
+        "status": "active",
+        "objective": "Follow-up stage; official EU profile lists this quest as active. Objective progress not supplied.",
+        "readyForTurnIn": false,
+        "source": "Blizzard official EU API",
+        "sourceUrl": "https://www.wowhead.com/forever/quest=221"
+      }
+    ],
+    "source": "Blizzard official EU live-blizzard branch",
+    "note": "Sven’s Camp was already counted by personal Chronicle convention; now API confirmed. Exact hand-in times and locations are unverified."
   }
 }

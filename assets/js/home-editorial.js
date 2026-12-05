@@ -4,6 +4,17 @@
 const menu=document.querySelector('.menu-toggle'),nav=document.getElementById('navigation');
 menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav?.classList.toggle('is-open',open);menu.textContent=open?'Close':'Menu';});
 if(document.body.dataset.page!=='home-editorial')return;
+// Old dispatch URLs still reveal their story after it moves into the archive.
+function revealDispatch(){
+let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+const target=id&&document.getElementById(id);if(!target)return;
+for(let parent=target.parentElement;parent;parent=parent.parentElement){
+if(parent.tagName==='DETAILS')parent.open=true;
+}
+target.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',revealDispatch);
+if(location.hash)requestAnimationFrame(revealDispatch);
 const grid=document.getElementById('news-grid'),updated=document.getElementById('news-update');
 const filters=[...document.querySelectorAll('[data-news-filter]')];
 let articles=[],filter='all',latest=0,busy=false;

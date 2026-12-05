@@ -22,6 +22,8 @@ Open `index.html` in a browser with JavaScript enabled. All assets are local. No
 
 ## Files and editing
 
+The editorial homepage uses `.home-dispatch` on each current edition. Its shared styles live in `assets/css/northern-expeditions.css` and `assets/css/home-layout.css`; they must not be scoped to an individual story ID. Keep one current lead, followed by the character status, quick links and recent expeditions. File older full dispatches in `#previous-dispatches` while retaining their IDs; the homepage script reveals archived stories when a shared fragment URL is opened. Use a single `h1` for the current edition and `h2` for archived headlines. When changing the shared shell, update its stylesheet query version consistently on every page.
+
 The seven pages are `index.html`, `retail.html`, `forever.html`, `journal.html`, `campsites.html`, `stories.html`, and `gallery.html`. The page-not-found screen is `404.html`; `.nojekyll` disables Jekyll processing.
 
 Edit `assets/js/content.js` in a UTF-8 text editor. Each record is an object in an array; duplicate a record of the same type, separate it with a comma, and use a unique ID. Text is displayed as plain text, not HTML. Use English for new content.

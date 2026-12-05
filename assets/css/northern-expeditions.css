@@ -1,78 +1,78 @@
-/* The two northern expeditions share a masthead and keep their full 16:9 frames. */
-#northern-victories {
+/* Shared dispatch layout: every home edition opts in with .home-dispatch. */
+.home-dispatch {
   margin-block: .65rem 2rem;
   color: #eee4d4;
   --ink: #111925;
   --gold: #ebc486;
   --silver: #bacdd7;
 }
-#northern-victories .north-heading {
+.home-dispatch .north-heading {
   display: flex;
   align-items: center;
   gap: 1.3rem;
   margin: 1rem 0 1.25rem;
   text-align: left;
 }
-#northern-victories .north-heading::before {
+.home-dispatch .north-heading::before {
   content: ""; width: 3px; align-self: stretch;
   background: linear-gradient(var(--gold) 65%, transparent 65% 71%, #7db7b5 71%);
 }
-#northern-victories h1, #northern-victories h2 {
+.home-dispatch h1, .home-dispatch h2 {
   font-family: Georgia, "Times New Roman", serif;
   text-align: left; letter-spacing: -.025em;
   color: #f7ecd7; text-wrap: balance; margin: 0;
 }
-#northern-victories h1 { font-size: clamp(1.75rem,3vw,2.55rem); line-height: 1.15; }
-#northern-victories h1 em { font-weight: 400; color: var(--gold); }
-#northern-victories h2 { font-size: clamp(1.48rem,2.4vw,1.88rem); line-height: 1.15; }
-#northern-victories .north-line, #northern-victories .north-tag {
+.home-dispatch h1 { font-size: clamp(1.75rem,3vw,2.55rem); line-height: 1.15; }
+.home-dispatch h1 em { font-weight: 400; color: var(--gold); }
+.home-dispatch h2 { font-size: clamp(1.48rem,2.4vw,1.88rem); line-height: 1.15; }
+.home-dispatch .north-line, .home-dispatch .north-tag {
   display: block; color: var(--silver);
   font: 600 .775rem/1.5 system-ui,sans-serif; letter-spacing: .095em;
   text-transform: uppercase; margin: 0 0 .4rem;
 }
-#northern-victories .north-line { color: var(--gold); }
-#northern-victories .north-edition {
+.home-dispatch .north-line { color: var(--gold); }
+.home-dispatch .north-edition {
   flex: none; margin-left:auto; color: var(--gold); text-align: right;
   font: 1.07rem/1.4 Georgia,serif;
 }
-#northern-victories .north-edition small { display: block; color: var(--silver); font: .84rem/1.6 system-ui,sans-serif; }
-#northern-victories .north-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,2vw,1.45rem); }
-#northern-victories .north-card {
+.home-dispatch .north-edition small { display: block; color: var(--silver); font: .84rem/1.6 system-ui,sans-serif; }
+.home-dispatch .north-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,2vw,1.45rem); }
+.home-dispatch .north-card {
   display:flex; flex-direction:column; min-width:0;
   border: 1px solid #b7996766; border-radius: .75rem; overflow: hidden;
   background: linear-gradient(120deg,#232130,var(--ink) 75%);
   --accent: #ebc486;
 }
-#northern-victories .north-card + .north-card { --accent: #a8ddc9; background:linear-gradient(120deg,#142b2e,var(--ink) 70%); }
-#northern-victories .north-scene { display:block; border-bottom: 2px solid var(--accent); }
-#northern-victories .north-scene img {
+.home-dispatch .north-card + .north-card { --accent: #a8ddc9; background:linear-gradient(120deg,#142b2e,var(--ink) 70%); }
+.home-dispatch .north-scene { display:block; border-bottom: 2px solid var(--accent); }
+.home-dispatch .north-scene img {
   display:block; width:100%; height:auto; aspect-ratio:16 / 9; object-fit:contain;
 }
-#northern-victories .north-body { display:flex; flex-direction:column; flex:1; padding:clamp(1.05rem,2vw,1.6rem); text-align:left; }
-#northern-victories .north-tag { color: var(--accent); }
-#northern-victories .north-deck { margin:.65rem 0 1.1rem; font: 1.06rem/1.6 Georgia,serif; color:#efe6d6; text-align:left; }
-#northern-victories .north-links, #northern-victories .north-links a, #northern-victories .north-foot a {
+.home-dispatch .north-body { display:flex; flex-direction:column; flex:1; padding:clamp(1.05rem,2vw,1.6rem); text-align:left; }
+.home-dispatch .north-tag { color: var(--accent); }
+.home-dispatch .north-deck { margin:.65rem 0 1.1rem; font: 1.06rem/1.6 Georgia,serif; color:#efe6d6; text-align:left; }
+.home-dispatch .north-links, .home-dispatch .north-links a, .home-dispatch .north-foot a {
   font:600 .9rem/1.5 system-ui,sans-serif; color:var(--accent,var(--gold));
 }
-#northern-victories .north-links, #northern-victories .north-foot { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1.2rem; margin-top:auto; }
-#northern-victories .north-links a, #northern-victories .north-foot a { padding:.4rem 0; text-decoration:underline; text-underline-offset: .25em; }
-#northern-victories .north-links a:first-child { padding:.5rem .8rem; border:1px solid var(--accent); border-radius:.4rem; text-decoration:none; }
-#northern-victories a:hover { color: white; }
-#northern-victories a:focus-visible { outline: 3px solid white; outline-offset:-3px; }
-#northern-victories .north-foot { border-bottom: 1px solid #b7996754; padding:.83rem 0; }
-#northern-victories .north-foot span { color:var(--silver); margin-right:auto; font: .87rem/1.5 system-ui,sans-serif; }
+.home-dispatch .north-links, .home-dispatch .north-foot { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1.2rem; margin-top:auto; }
+.home-dispatch .north-links a, .home-dispatch .north-foot a { padding:.4rem 0; text-decoration:underline; text-underline-offset: .25em; }
+.home-dispatch .north-links a:first-child { padding:.5rem .8rem; border:1px solid var(--accent); border-radius:.4rem; text-decoration:none; }
+.home-dispatch a:hover { color: white; }
+.home-dispatch a:focus-visible { outline: 3px solid white; outline-offset:-3px; }
+.home-dispatch .north-foot { border-bottom: 1px solid #b7996754; padding:.83rem 0; }
+.home-dispatch .north-foot span { color:var(--silver); margin-right:auto; font: .87rem/1.5 system-ui,sans-serif; }
 @media(max-width:800px) {
-  #northern-victories .north-edition { display:none; }
-  #northern-victories .north-foot span { flex-basis:100%; }
+  .home-dispatch .north-edition { display:none; }
+  .home-dispatch .north-foot span { flex-basis:100%; }
 }
 @media(max-width:680px) {
-  #northern-victories .north-columns { grid-template-columns: minmax(0,1fr); }
-  #northern-victories .north-heading { gap:.85rem; }
-  #northern-victories .north-line { letter-spacing: .055em; }
+  .home-dispatch .north-columns { grid-template-columns: minmax(0,1fr); }
+  .home-dispatch .north-heading { gap:.85rem; }
+  .home-dispatch .north-line { letter-spacing: .055em; }
 }
 @media(max-width:420px), (min-width:681px) and (max-width:835px) {
-  #northern-victories .north-links { gap:.3rem .75rem; }
-  #northern-victories .north-links a:first-child { padding-inline:.65rem; }
-  #northern-victories .north-links .guide-word { display:none; }
-  #northern-victories .north-links a:first-child { text-transform:capitalize; }
+  .home-dispatch .north-links { gap:.3rem .75rem; }
+  .home-dispatch .north-links a:first-child { padding-inline:.65rem; }
+  .home-dispatch .north-links .guide-word { display:none; }
+  .home-dispatch .north-links a:first-child { text-transform:capitalize; }
 }

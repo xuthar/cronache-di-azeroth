@@ -35,7 +35,7 @@
             <a href="book.html?character=xuthar#x-westfall-fields-harvest-watchers">Earlier: Chapter XXXIII · The Watchers in the Wheat ↗</a>
           </div>
           <p><strong>The Eleventh Threshold.</strong> Xuthar has reached level 11, confirmed by the official Blizzard EU character profile. As the fields of Westfall demand patience and compassion, his latest transformation enters The Last Witness as a chapter of an unfolding life, not a list of game statistics.</p>
-          <div class="day-two-links"><a href="book.html?character=xuthar#x-westfall-eleventh-threshold">Read Chapter XXXV · The Weight of Another Dawn ↗</a><a href="xuthar.html#xuthar-level-eleven">See the level 11 milestone ↗</a></div>
+          <div class="day-two-links"><a href="book.html?character=xuthar#x-westfall-eleventh-threshold">Read Chapter XXXV · The Weight of Another Dawn ↗</a><a href="journal.html#day-2026-11-07">Read the level 11 day ↗</a></div>
           <p><strong>16:43 · Nearly enough for Westfall Stew.</strong> Xuthar has all the vulture meat, snouts and okra, and two of three murloc eyes. The last eye is still missing; Liver Pie remains at 2/8 and The Killing Fields at 0/20. The day has been exhausting, his handmade bags are crowded and the outstanding quests must wait.</p>
           <p><strong>Homeward by Hearthstone.</strong> Xuthar returned from Westfall to Goldshire to gather his strength and prepare for Stormwind. Clearing out his bags, resting, purchasing a wand and tending to his professions are his next intentions, not actions already completed.</p>
           <div class="day-two-links">

@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796504012,
+  "exportedAt": 1796521404,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796504012,
+      "checkedAt": 1796521404,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796504012,
+          "snapshotAt": 1796521404,
           "inProgressCount": 16,
           "completedCount": 323,
           "inProgress": [
@@ -1211,7 +1211,7 @@
               "briefing": "I live so far from the protection of town, it's a wonder the ghouls and the walking dead haven't eaten me! In fact, just…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 135,
@@ -1535,7 +1535,7 @@
               "briefing": "You might have noticed some larger worgen wandering around with the Shadow Weavers in the woods? From what we can tell, these Dark Runners…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 225,
@@ -1544,7 +1544,7 @@
               "briefing": "The weathered grave marker reads simply: MORGAN LADIMORE",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 226,
@@ -1562,7 +1562,7 @@
               "briefing": "If you would like to know more, you might ask Althea, she's been the one to handle the... trouble... with him of late.",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 230,
@@ -1571,7 +1571,7 @@
               "briefing": "Digging through the mound, you find a small, dirt-stained book. The book has no title, but...it has information Sven would like to know.",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 239,
@@ -1634,7 +1634,7 @@
               "briefing": "I must know who was that skulker in the shadows I saw the night my family was killed! Please, Xuthar, you have shown your…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 265,
@@ -1643,7 +1643,7 @@
               "briefing": "Here is your book back, Xuthar, and I bid you fortune with your search. If you ask others in town, perhaps they can offer…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 266,
@@ -1652,7 +1652,7 @@
               "briefing": "Here is your book, and good luck with your inquiries. You might want to expand your search to the inn. If the person whom…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 332,
@@ -3329,17 +3329,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            133,
-            221,
-            225,
-            227,
-            230,
-            262,
-            265,
-            266
-          ],
-          "comparedWithSnapshotAt": 1796487879,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1796504012,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3355,7 +3346,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796504012
+        "profileCheckedAt": 1796521404
       }
     }
   ],

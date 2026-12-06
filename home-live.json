@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-06T10:58:26.872Z"
+    "checkedAt": "2026-12-06T17:13:09.565Z"
   },
   "news": [
+    {
+      "title": "Weapon Models in Patch 12.2: Azerite, Void, and Legendary",
+      "url": "https://www.wowhead.com/news=384111/weapon-models-in-patch-12-2-azerite-void-and-legendary",
+      "category": "PTR",
+      "publishedAt": "2026-12-06T15:00:00.000Z"
+    },
     {
       "title": "Winter Veil Decor Available Now Ahead of Holiday",
       "url": "https://www.wowhead.com/news=384103/winter-veil-decor-available-now-ahead-of-holiday",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384113/all-returning-pvp-elite-transmog-sets-on-patch-12-2-ptr",
       "category": "PTR",
       "publishedAt": "2026-12-05T15:00:00.000Z"
-    },
-    {
-      "title": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
-      "url": "https://www.wowhead.com/news=384112/omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th",
-      "category": "Live",
-      "publishedAt": "2026-12-05T02:51:39.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-06T10:58:26.871Z",
-  "generatedAt": "2026-12-06T10:58:26.862Z",
+  "newsUpdatedAt": "2026-12-06T17:13:09.565Z",
+  "generatedAt": "2026-12-06T17:13:09.484Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sun, 06 Dec 2026 04:58:25 -0600",
+  "newsFeedBuiltAt": "Sun, 06 Dec 2026 11:12:56 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -717,6 +717,76 @@
       "id": 98423,
       "objective": "Recover the tablet recording the peace terms between Bronzebeard and Wildhammer.",
       "source": "quest-briefing-general"
+    },
+    {
+      "id": 57,
+      "objective": "Answer the Night Watch’s call against the undead infestation around Raven Hill.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 228,
+      "objective": "Defeat Mor’Ladim, the restless warrior haunting Raven Hill Cemetery.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 229,
+      "objective": "Bring the news to Watcher Ladimore, Morgan’s surviving daughter Sarah.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 231,
+      "objective": "Carry Sarah’s ring to Morgan Ladimore’s grave and complete the farewell.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 245,
+      "objective": "Help clear the spiders threatening Duskwood’s western border.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 268,
+      "objective": "Bring Jitters’ completed account back to Sven Yorgen.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 269,
+      "objective": "Take Jitters’ journal to Bishop Farthing in Stormwind’s Cathedral of Light.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 270,
+      "objective": "Speak with Glorin Steelbrow in Menethil Harbor about Lightforge Iron lost with the Third Fleet.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 323,
+      "objective": "Defeat the skeletal raiders, healers and warders to prove your strength to Sven.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 453,
+      "objective": "Find Jitters, the nervous author of the book from Sven’s farm.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 1274,
+      "objective": "Answer the approach made on Bishop DeLavey’s behalf.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 1241,
+      "objective": "Consult Jorgen about a diplomat who failed to reach Theramore.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 1242,
+      "objective": "Take Jorgen’s note to Elling Trias in Stormwind.",
+      "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 1243,
+      "objective": "Deliver Elling Trias’ sealed note to Watcher Backus in Duskwood.",
+      "source": "quest-briefing-and-lore-paraphrase"
     }
   ],
   "episodes": [
@@ -1670,6 +1740,174 @@
       "teaser": "The inquiry moves toward the inn; the search is not yet resolved.",
       "sourceNote": "Official Blizzard EU completion observed 5 December at 21:53 CET; narrative and scene order are fictionalised. Briefings and prior ledger support the quest themes.",
       "verifiedByBlizzard": true
+    },
+    {
+      "id": "dec06-57",
+      "title": "The Night Watch",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        57
+      ],
+      "bookAnchor": "x-dec06-night-watch",
+      "teaser": "Answer the Night Watch’s call against the undead infestation around Raven Hill.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-228",
+      "title": "Mor’Ladim",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        228
+      ],
+      "bookAnchor": "x-dec06-morladim-falls",
+      "teaser": "Defeat Mor’Ladim, the restless warrior haunting Raven Hill Cemetery.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-229",
+      "title": "The Daughter Who Lived",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        229
+      ],
+      "bookAnchor": "x-dec06-sarah",
+      "teaser": "Bring the news to Watcher Ladimore, Morgan’s surviving daughter Sarah.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-231",
+      "title": "A Daughter’s Love",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        231
+      ],
+      "bookAnchor": "x-dec06-under-the-light",
+      "teaser": "Carry Sarah’s ring to Morgan Ladimore’s grave and complete the farewell.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-245",
+      "title": "Eight-Legged Menaces",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        245
+      ],
+      "bookAnchor": "x-dec06-spiders",
+      "teaser": "Help clear the spiders threatening Duskwood’s western border.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-268",
+      "title": "Return to Sven",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        268
+      ],
+      "bookAnchor": "x-dec06-sven",
+      "teaser": "Bring Jitters’ completed account back to Sven Yorgen.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-269",
+      "title": "Seeking Wisdom",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        269
+      ],
+      "bookAnchor": "x-dec06-farthing",
+      "teaser": "Take Jitters’ journal to Bishop Farthing in Stormwind’s Cathedral of Light.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-270",
+      "title": "The Doomed Fleet",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        270
+      ],
+      "bookAnchor": "x-dec06-doomed-fleet",
+      "teaser": "Speak with Glorin Steelbrow in Menethil Harbor about Lightforge Iron lost with the Third Fleet.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-323",
+      "title": "Proving Your Worth",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        323
+      ],
+      "bookAnchor": "x-dec06-catacombs",
+      "teaser": "Defeat the skeletal raiders, healers and warders to prove your strength to Sven.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-453",
+      "title": "Finding the Shadowy Figure",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        453
+      ],
+      "bookAnchor": "x-dec06-jitters",
+      "teaser": "Find Jitters, the nervous author of the book from Sven’s farm.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-1274",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        1274
+      ],
+      "bookAnchor": "x-dec06-diplomat",
+      "teaser": "Answer the approach made on Bishop DeLavey’s behalf.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-1241",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        1241
+      ],
+      "bookAnchor": "x-dec06-diplomat",
+      "teaser": "Consult Jorgen about a diplomat who failed to reach Theramore.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-1242",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        1242
+      ],
+      "bookAnchor": "x-dec06-diplomat",
+      "teaser": "Take Jorgen’s note to Elling Trias in Stormwind.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec06-1243",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Father Beneath the Name",
+      "questIds": [
+        1243
+      ],
+      "bookAnchor": "x-dec06-diplomat",
+      "teaser": "Deliver Elling Trias’ sealed note to Watcher Backus in Duskwood.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
     }
   ],
   "recollections": [

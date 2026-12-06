@@ -5,12 +5,12 @@
   "status": "unknown",
   "statusConfirmed": false,
   "zone": "Duskwood",
-  "location": "Quest activity · current location unconfirmed",
+  "location": "Last photographed at Raven Hill · current position unconfirmed",
   "coordinates": null,
-  "activity": "Level 29 · eight new official completions · Morgan Ladimore and Sven’s mystery · 323 completed quest IDs",
-  "reportedOn": "2026-12-05",
-  "updatedAt": "2026-12-05T20:53:32.000Z",
-  "note": "Player confirms level 29; Blizzard EU confirms level and eight newly observed completion IDs. Exact current position, party and hand-in times unconfirmed.",
+  "activity": "Level 29 · Mor’Ladim defeated · Morgan’s farewell · 337 completed quest IDs · 14 active",
+  "reportedOn": "2026-12-06",
+  "updatedAt": "2026-12-06T16:51:20Z",
+  "note": "Latest official EU profile verified. Last supplied screenshot is Raven Hill at 15:25:35; it does not establish current online presence.",
   "level": 29,
-  "statusLabel": "DUSKWOOD EVENING UPDATE"
+  "statusLabel": "MOR’LADIM’S STORY COMPLETE"
 }

@@ -354,6 +354,19 @@ window.CHRONICLES = {
   ],
   "journal": [
     {
+      "id": "morladim-2026-12-06",
+      "day": "6",
+      "chapter": "6 December 2026 · The Father Beneath the Name",
+      "title": "The Father Beneath the Name",
+      "zone": "Duskwood · Raven Hill · Stormwind · Menethil Harbor",
+      "excerpt": "Mor’Ladim falls; Sarah’s ring carries love to Morgan’s grave. Fourteen further official completions bring Xuthar to 337, with 14 quests active.",
+      "text": [
+        "The company at Raven Hill confronts Mor’Ladim. The 13:16:58 screenshot shows him defeated near Raven Valecroft, Willcrest Lightbeard and Agent Potatoe.",
+        "At 14:19, Xuthar returns to the weathered grave. Morgan’s spirit speaks of his daughter and of forgiveness under the Light. The complete five-part Ladimore chain is now recorded by Blizzard.",
+        "The day also advances the Night Watch, Eight-Legged Menaces, Sven’s investigation and Proving Your Worth. Seeking Wisdom and The Doomed Fleet extend the road towards Stormwind and Menethil Harbor. Four introductory Missing Diplomat stages are complete; the inquiry continues at #1244."
+      ]
+    },
+    {
       "id": "xuthar-quests-completed-book-of-deeds",
       "day": "21",
       "chapter": "6 November 2026 · Official quest archive · Living Book",
@@ -777,6 +790,40 @@ window.CHRONICLES = {
     }
   ],
   "stories": [
+    {
+      "id": "morladim-the-ring",
+      "title": "The Space on Her Finger",
+      "zone": "Duskwood · Darkshire",
+      "region": "Eastern Kingdoms",
+      "kind": "After Mor’Ladim · Original roleplay fiction",
+      "excerpt": "Sarah has sent her ring to a grave. At the end of her watch, she finds that her hand still remembers its weight.",
+      "text": [
+        "At the end of her watch, Sarah tried to turn the ring on her finger. Her thumb found bare skin. She looked down, surprised by the absence of something she had herself given away.",
+        "The room was nearly dark. Someone had left a cup beside the lamp, and a little circle of water marked the wood beneath it. She moved the cup aside and sat without taking off her boots.",
+        "The priest had returned with news. She had listened to the words he could find, and to the awkward pauses between them. There had been a fight at Raven Hill. Afterwards there had been a grave. She had given him the ring because she could not think of anything else small enough to carry what she wanted her father to know.",
+        "Now she wondered whether she ought to have gone herself. The thought had been waiting all day for a quiet room in which to become cruel. She let it speak until it had said everything it could. Then she remembered the people who had passed her on the road: a woman with a sack held too tightly, a boy trying to keep pace, a traveller asking how far it was to the next safe light.",
+        "Her father had once wanted to protect people like them. Somewhere along his road, grief had taken everything else from him. Sarah could neither repair that road nor walk it backwards. Tomorrow she would be on watch again.",
+        "She took a scrap of cloth from her pocket and wiped the water from the table. Beneath the lamplight, her hand looked unfamiliar without the ring. It would take time to grow used to it.",
+        "Outside, boots crossed the boards. Someone called that the next watch was ready. Sarah rose, checked her belt and reached for the door.",
+        "For the first time in years, she allowed herself to imagine her father somewhere without a sword in his hand."
+      ]
+    },
+    {
+      "id": "raven-hill-three-blank-lines",
+      "title": "Three Blank Lines",
+      "zone": "Duskwood · Raven Hill",
+      "region": "Eastern Kingdoms",
+      "kind": "The Last Witness · Original roleplay fiction",
+      "excerpt": "Morgan’s story fills a book. Xuthar leaves room for three people whose names the book did not preserve.",
+      "text": [
+        "The ink was dry when Xuthar returned to the page. Three blank lines beneath the account of Morgan Ladimore. He had left them that way deliberately, and already they looked like something he had forgotten to do.",
+        "He had learned the knight’s name, his wife’s name, his daughter’s name. He had seen the end of the revenant and heard the voice at the grave. But the three attendants killed in Morgan’s grief still had no names he could write with certainty.",
+        "A stranger looking over his shoulder would see empty paper. Xuthar saw an obligation. He knew the temptation to complete an account because the shape of an ending pleased him. A name invented from kindness would still be a name stolen from someone else.",
+        "He put the pen down. Outside, a cart rattled past. Its driver spoke to his horse in the patient voice of a man who had been repeating himself since dawn. Xuthar listened until the wheels faded.",
+        "Tomorrow he might ask in an archive. Someone might know an old caretaker, or remember a household that had lost a wage. There were practical ways to begin. He listed them in the margin, where a little work could keep a large intention from becoming nothing but a fine sentence.",
+        "Then he closed the book. The three lines remained blank. They would be there when he opened it again."
+      ]
+    },
     {
       "id": "pyrewood-ashcrombe",
       "title": "The First Notch",
@@ -1368,6 +1415,76 @@ window.CHRONICLES = {
     }
   ],
   "gallery": [
+    {
+      "id": "morladim-194027",
+      "title": "The fire before the next road",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120526_194027.webp",
+      "alt": "Adventurers beside the warm tents and fire in a Duskwood clearing."
+    },
+    {
+      "id": "morladim-194128",
+      "title": "Company beneath the trees",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120526_194128.webp",
+      "alt": "Xuthar and other adventurers gathered beside the Duskwood encampment."
+    },
+    {
+      "id": "morladim-131354",
+      "title": "The company at Raven Hill",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_131354.webp",
+      "alt": "Xuthar faces Raven Valecroft and Agent Potatoe beside the cemetery fence."
+    },
+    {
+      "id": "morladim-131658",
+      "title": "Mor’Ladim has fallen",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_131658.webp",
+      "alt": "Mor’Ladim lies defeated on the cemetery slope; Xuthar, Raven Valecroft, Willcrest Lightbeard and Agent Potatoe are nearby."
+    },
+    {
+      "id": "morladim-141920",
+      "title": "A Daughter’s Love",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_141920.webp",
+      "alt": "Xuthar stands before the weathered grave as the golden quest-completion effect shines above it."
+    },
+    {
+      "id": "morladim-141932",
+      "title": "Morgan’s final words",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_141932.webp",
+      "alt": "The spirit of Morgan Ladimore speaks to Xuthar at the grave about his daughter and forgiveness under the Light."
+    },
+    {
+      "id": "morladim-151304",
+      "title": "The chamber beneath the graves",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_151304.webp",
+      "alt": "Xuthar stands in a broad, torchlit crypt chamber among stone coffins and scattered bones."
+    },
+    {
+      "id": "morladim-151328",
+      "title": "The passages of the dead",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_151328.webp",
+      "alt": "Xuthar proceeds through stone corridors with fallen skeletal enemies beside the doorways."
+    },
+    {
+      "id": "morladim-151608",
+      "title": "A candle in the catacombs",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_151608.webp",
+      "alt": "A small candle burns in a crypt chamber surrounded by coffins, bones and fallen skeletal enemies."
+    },
+    {
+      "id": "morladim-152535",
+      "title": "The cemetery beyond the crypt",
+      "category": "Duskwood · Mor’Ladim",
+      "image": "assets/images/screenshots/WoWScrnShot_120626_152535.webp",
+      "alt": "Xuthar returns to the rain-soaked paths, iron fences and gravestones of Raven Hill."
+    },
     {
       "title": "Midnight above Stormwind",
       "category": "Retail",

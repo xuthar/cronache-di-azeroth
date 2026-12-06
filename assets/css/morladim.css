@@ -1,0 +1,64 @@
+/* Mor’Ladim · readable story, intact photographs and the shared Azeroth shell. */
+.ml-main{width:min(74rem,calc(100% - 3rem));margin-inline:auto;color:#eee9dd;font:1rem/1.8 system-ui,sans-serif}
+.ml-main h1,.ml-main h2,.ml-main h3,.ml-feature h2,.ml-home-farewell h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;text-wrap:balance;color:#f0dfb8}
+.ml-heading{max-width:51rem;margin:3rem auto 2rem;text-align:center}
+.ml-kicker{font:600 .875rem/1.6 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b8cdbd}
+.ml-heading h1{font-size:clamp(2.6rem,6.4vw,5.25rem);letter-spacing:-.04em;margin:.4em 0}
+.ml-heading h1 em{color:#bfd2b8}
+.ml-deck{max-width:47rem;margin-inline:auto;font:1.2rem/1.7 Georgia,serif;color:#d4d8cb}
+.ml-tags,.ml-links,.ml-contents{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem 1.25rem}
+.ml-tags{margin-top:1.5rem;font-size:.875rem}
+.ml-tags span{padding:.35rem .7rem;border:1px solid #53675b;border-radius:.3rem;color:#decc9e}
+.ml-shot{margin:1.5rem 0 2rem;min-width:0}
+.ml-shot img{display:block;width:100%;height:auto;border-radius:.5rem;border:1px solid #4d635c}
+.ml-shot figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;margin-top:.65rem;color:#b8c6c0;font-size:.875rem;line-height:1.6}
+.ml-main a,.ml-feature a,.ml-home-farewell a{color:#efd69d;text-underline-offset:.2em}
+.ml-main a:hover,.ml-feature a:hover,.ml-home-farewell a:hover{color:#fff9de}
+.ml-main :focus-visible,.ml-feature :focus-visible,.ml-home-farewell :focus-visible{outline:2px solid #fff0bc;outline-offset:4px}
+.ml-contents{border-block:1px solid #3d5148;padding:1rem .5rem;line-height:1.6}
+.ml-prose{max-width:47rem;margin:3.5rem auto}
+.ml-main h2{font-size:clamp(1.9rem,3.8vw,3rem);margin:.4em 0 .65em}
+.ml-main h3{font-size:1.45rem;margin-top:1.75rem}
+.ml-prose p{margin:1.1rem 0}
+.ml-source{color:#b4c3bb;font-size:.875rem}
+.ml-record{margin:3.5rem 0;padding:clamp(1.1rem,3vw,2rem);background:#101f23;border:1px solid #3c5550;border-radius:.6rem}
+.ml-record>p{max-width:72ch}
+.ml-table-scroll{overflow-x:auto;margin-top:1.5rem;border:1px solid #3c5550;border-radius:.35rem;overscroll-behavior-x:contain}
+.ml-main table{border-collapse:collapse;width:100%;min-width:36rem;text-align:left;font:1rem/1.6 system-ui,sans-serif}
+.ml-main caption{text-align:left;padding:.8rem 1rem;color:#d3d5c6;background:#142b2e;font-size:.875rem}
+.ml-main th,.ml-main td{padding:.9rem 1rem;border-bottom:1px solid #3c5550;vertical-align:top}
+.ml-main th{color:#e8d2a3;font-size:.875rem;background:#13272a}
+.ml-main th:first-child{width:26%}
+.ml-main th:last-child{width:20%}
+.ml-main td small{white-space:nowrap;color:#a8bfb7;font-size:.875rem}
+.ml-main tr:last-child td{border-bottom:0}
+.ml-quote{max-width:51rem;margin:2.5rem auto 3.5rem;border-block:1px solid #5b6b55;border-left:0;padding:1.75rem 1rem;text-align:center;background:none}
+.ml-quote p{font:italic clamp(1.35rem,2.4vw,1.8rem)/1.6 Georgia,serif;color:#eadbb5;margin:0 0 .9rem}
+.ml-quote cite{font: .875rem/1.6 system-ui,sans-serif;color:#b2c5ba}
+.ml-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:1rem}
+.ml-columns>article{min-width:0}
+.ml-evidence{margin-top:1.5rem;font-size:.875rem;color:#bdc9c1}
+.ml-evidence summary{cursor:pointer;color:#e3d3a9;padding:.5rem 0}
+.ml-book{margin:3rem 0;padding:2rem clamp(1rem,4vw,3rem);border-block:1px solid #64755a;background:#132629;text-align:center}
+.ml-book>p{max-width:50rem;margin-inline:auto}
+.ml-links a{display:inline-flex;align-items:center;min-height:2.75rem;border:1px solid #7c8260;border-radius:.3rem;padding:.45rem .8rem;font-size:.875rem;line-height:1.5}
+.ml-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.ml-photo-grid .ml-shot{margin:.5rem 0 1.5rem}
+.ml-ending{margin:3rem 0 4rem}
+.ml-gallery-album{margin-block:0 3rem;color:#e7e5d7;font:1rem/1.7 system-ui,sans-serif}
+.ml-gallery-album>h2{font:400 clamp(1.7rem,2.6vw,2.3rem)/1.2 Georgia,serif;color:#f0dfb8}
+.ml-gallery-album a{color:#efd69d}
+.ml-feature{display:grid;grid-template-columns:1.1fr 1fr;gap:1.5rem;align-items:center;margin-block:1.5rem 2rem;padding:1.5rem;border:1px solid #576d5d;border-radius:.55rem;background:#122729;color:#e7e5d7;font:1rem/1.7 system-ui,sans-serif}
+.ml-feature>*{min-width:0}
+.ml-feature h2{font-size:clamp(1.7rem,2.6vw,2.3rem);margin:.4em 0}
+.ml-feature img{width:100%;height:auto;display:block;border-radius:.4rem}
+.ml-feature .ml-links{justify-content:flex-start;gap:.5rem}
+.ml-feature p{margin:.7rem 0}
+.ml-feature .eyebrow{font-size:.875rem;color:#bed0bd}
+body[data-page="home-editorial"] .ml-home-farewell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:center;gap:1.5rem;margin-top:1.1rem;padding:1.2rem;background:#112428;border:1px solid #4c6158;border-radius:.5rem}
+body[data-page="home-editorial"] .ml-home-farewell>*{min-width:0}
+body[data-page="home-editorial"] .ml-home-farewell img{width:100%;height:auto;display:block;border-radius:.35rem}
+body[data-page="home-editorial"] .ml-home-farewell h2{font-size:clamp(1.4rem,2.3vw,1.85rem)}
+body[data-page="home-editorial"] .ml-home-farewell p{font-size:1rem;line-height:1.65}
+@media(max-width:760px){.ml-main{width:calc(100% - 2rem)}.ml-heading{margin-top:2rem}.ml-columns,.ml-feature{grid-template-columns:minmax(0,1fr)}.ml-feature{padding:1.1rem}.ml-photo-grid{grid-template-columns:minmax(0,1fr)}.ml-prose{margin-block:2.5rem}.ml-record{padding:1rem}body[data-page="home-editorial"] .ml-home-farewell{grid-template-columns:minmax(0,1fr);padding:1rem}.ml-links{justify-content:flex-start}.ml-contents{justify-content:flex-start}.ml-heading .ml-tags{gap:.4rem}.ml-quote{padding-inline:.4rem}}
+@media print{.ml-contents,.ml-links,.site-header,.site-footer,.ml-evidence{display:none}.ml-main{width:100%;color:#111}.ml-main h1,.ml-main h2,.ml-main h3{color:#111}.ml-record,.ml-book{background:none;color:#111;break-inside:avoid}.ml-main a{color:#222}.ml-shot{break-inside:avoid}}

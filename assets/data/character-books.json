@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -9,7 +9,7 @@
       "subtitle": "The Book of Forgotten Names",
       "name": "Xuthar Morvayne",
       "class": "Human · Shadow Priest",
-      "status": "living-novel-the-measure-of-a-kingdom",
+      "status": "living-novel-the-father-beneath-the-name",
       "priority": "main",
       "dossier": "xuthar.html",
       "cover": "assets/images/gallery/stormwind-midnight.jpg",
@@ -6953,6 +6953,359 @@
           "maxParagraphsPerLeaf": 4
         },
         {
+          "id": "x-dec06-borrowed-light",
+          "title": "The Borrowed Light",
+          "place": "Duskwood · the road to Raven Hill",
+          "image": "assets/images/screenshots/WoWScrnShot_120526_194027.webp",
+          "paragraphs": [
+            "By morning the smell of the campfire had worked its way into every fold of Xuthar’s robe. He noticed it when he lifted his sleeve against the rain: woodsmoke, damp wool, the faint sweetness of food cooked outdoors. Yesterday’s clearing returned to him for a moment, its low tents bright against the trees, strangers standing close enough to the fire to become companions.",
+            "He had not learned all their stories. A woman had shifted her weight from one foot to the other while someone spoke; a weapon had caught the firelight; beyond the circle, the forest had waited with its usual indifference. Small things. He found that he could recall them more clearly than the words of the conversation.",
+            "Now he walked towards Raven Hill with a book protected beneath his cloak. The name on its cover had followed him out of Darkshire: Morgan Ladimore. Yesterday it had belonged to an inquiry, a grave and an unfinished duty. Today he would have to look for the thing that still walked under that name.",
+            "At a bend in the road he stopped to retie the cord around the book. His fingers were clumsy with cold. There was no reason to carry it into danger, and every reason to leave it safely in town. He tied the knot again and put it back under his cloak.",
+            "A little farther on, the first gravestones appeared between the trees. Xuthar checked the light at the end of his staff. Then he went through the gate."
+          ],
+          "chapter": "Chapter 335 · The Borrowed Light",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4,
+          "caption": "5 December · 19:40:27 · The fire before the next road · Original 1920 × 1080"
+        },
+        {
+          "id": "x-dec06-sirras-book",
+          "title": "The Book on Sirra’s Table",
+          "place": "A recollection of Darkshire · Sirra’s archive",
+          "paragraphs": [
+            "He remembered Sirra’s hands more clearly than Sirra’s face. They moved along the shelves with the confidence of hands that knew where things had been put, even when their owner had forgotten why. The volume they brought down was smaller than Xuthar expected.",
+            "The Story of Morgan Ladimore. A life could fit beneath five words on a cover. Inside, it required rather more care.",
+            "There had been a knight before the creature. A husband. A father. Xuthar had read the opening once, then returned to it because the man described there seemed almost impossible to reconcile with the warnings he had heard on the road. He had protected people who had very little protection to spare. He had tried to be useful.",
+            "That was the part Xuthar kept coming back to. Cruelty born cruel was easy to put at a distance. A good man who had become dangerous demanded something less comfortable of the reader. It asked him to continue looking after he had found a reason to turn away.",
+            "At the table he had placed a finger beneath a line, following it slowly. Somewhere outside, a Watcher had called to another. Ordinary work continued while the book unfolded its terrible account.",
+            "He had taken no oath to pardon Morgan. He had taken a book from a shelf, and the book had made it impossible to think of Mor’Ladim as an empty suit of bones. Now, among the cemetery trees, that knowledge felt less like wisdom than something fragile he had been asked to carry without breaking."
+          ],
+          "chapter": "Chapter 336 · The Book on Sirra’s Table",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-lys",
+          "title": "The Summer Before the War",
+          "place": "Morgan’s history · imagined recollection",
+          "paragraphs": [
+            "The page gave him the name Lys. Xuthar closed his eyes and imagined a summer before the forest lost its kinder name: a door left open, sunlight on a table, someone outside calling that the bread would be cold if nobody came to eat it.",
+            "He knew those details belonged to his own invention. The book could tell him that Morgan had loved his wife; it could not return the sound of her voice. He wondered how many histories had been written by people who mistook that missing sound for silence.",
+            "In the life he pictured, Morgan came home with mud on his boots and was told to leave them at the door. A child asked to hold something dangerous. Another wanted a story told exactly as it had been told the night before. Lys made room at the table by moving an unfinished piece of work, and for a few hours no one in the house needed to be brave.",
+            "Xuthar opened his eyes. The cemetery lay around him, wet and patient. He had given the dead a kitchen because he knew kitchens; a table because he knew how people gathered around them. It was an inadequate offering. He held on to it anyway.",
+            "When Morgan had gone north to war, he had left a family behind him. The book placed him beside Uther and the ruin of Lordaeron. Xuthar had seen enough of ruined kingdoms to understand why a man might survive them by repeating a promise to himself: home, when this was over.",
+            "He touched the corner of the cover through the cloth. The promise had brought Morgan back. No one had prepared him for what he would find."
+          ],
+          "chapter": "Chapter 337 · The Summer Before the War",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-three-stones",
+          "title": "Three Stones in the Rain",
+          "place": "Morgan’s history · Raven Hill",
+          "paragraphs": [
+            "Xuthar could not read the account of the graves quickly. He had tried, at Sirra’s table, to move past it towards the practical business of the commission. His eyes had returned to the same place.",
+            "Morgan had come home to destruction and searched for his family. The search had ended among stones bearing names he loved. In the violence of his grief he had killed three cemetery attendants who tried to intervene. Afterwards, unable to bear what he had done, he had taken his own life. His burial had brought no rest.",
+            "The three attendants troubled Xuthar almost as much as the knight. Their names were absent from the account he carried. They had been people doing a difficult, ordinary job, and then they had become the final catastrophe in another man’s story.",
+            "He left a space for them in his own book. Three short lines, blank for now. He would not fill them with names invented to soothe himself.",
+            "There was love in Morgan’s history, and there was murder. There was suffering, and there were people who had suffered because of him. Holding one part in mind did not make the others disappear. Xuthar found himself wishing that this were a simpler task, and distrusted the wish as soon as it came.",
+            "Rain gathered at the edge of a nearby stone and fell into the grass. Somewhere farther down the hill a blade struck iron. The man whose story he carried was still hurting people. Xuthar put the book away and went towards the sound."
+          ],
+          "chapter": "Chapter 338 · Three Stones in the Rain",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-raven-hill",
+          "title": "Where the Watchers Waited",
+          "place": "Raven Hill Cemetery · 6 December",
+          "image": "assets/images/screenshots/WoWScrnShot_120626_131354.webp",
+          "paragraphs": [
+            "Raven Valecroft stood near a broken length of cemetery fence. Agent Potatoe was close by, small against the slope and the ironwork, looking towards the graves. Xuthar slowed as he reached them. Introductions seemed strangely formal here, but names mattered, so he gave his.",
+            "The ground was uneven. Fallen stones made poor footing; bushes concealed the places where the slope changed sharply. He took in these details with the narrow, anxious attention that came before a fight. A man could prepare all the grand thoughts he wanted and still die because his heel caught a root.",
+            "Willcrest Lightbeard joined the little company. Xuthar checked the distance between them and felt the old relief of finding that he would not have to watch every direction alone. He had learned that relief beside Carro in other dangerous places. It never grew less valuable.",
+            "No one here needed the whole book recited. They knew what moved through the cemetery. What Xuthar could offer was a shield, a healing word when he could spare one, and the discipline to keep standing when fear told him to run too soon.",
+            "Then the shape appeared beyond the brush. Metal, bone, a sword held by a hand that ought to have been still beneath the earth. The name Mor’Ladim seemed suddenly too small for the violence advancing under it.",
+            "Xuthar drew breath. He fixed his eyes on his companions first, counting the living. Then he turned his power towards the dead."
+          ],
+          "chapter": "Chapter 339 · Where the Watchers Waited",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4,
+          "caption": "6 December · 13:13:54 · The company at Raven Hill · Original 1920 × 1080"
+        },
+        {
+          "id": "x-dec06-broken-swords",
+          "title": "The Hill of Broken Swords",
+          "place": "Raven Hill · the battle",
+          "paragraphs": [
+            "The first rush broke the stillness so completely that afterwards Xuthar could never remember what sound had preceded it. There was only the sword coming down and the hurried answer of those who stood in its path.",
+            "He reached for a protective word. The familiar shape of it steadied his hands. A shield caught a blow with a flash that showed the wet leaves white, then thinned. He renewed it and moved sideways, trying to keep the slope between himself and the blade.",
+            "Mor’Ladim fought without the small hesitations of a living opponent. Pain offered no warning, breath no interruption. Xuthar had to resist the habit of waiting for an opening that would come from weariness. Nothing in that ruined body would tire for his benefit.",
+            "Raven held near the brush. Willcrest’s weapon moved through the rain. Agent Potatoe was suddenly somewhere other than where Xuthar expected, and the priest had to turn to find the little figure again. Names crossed the space between them, called sharply enough to be heard over steel.",
+            "The Shadow answered him readily. That readiness always frightened him. He gave it a shape, a limit, an object; he refused the intoxicating suggestion that he could simply pour more of himself into it and be certain of the result. A companion needed help. He broke his attack to give it.",
+            "For a few moments the whole world consisted of distances: how far the sword could reach, how far a wounded friend could move, how much ground remained behind him. He forgot the book beneath his cloak. He remembered only that the people beside him were alive, and that he wanted them to remain so."
+          ],
+          "chapter": "Chapter 340 · The Hill of Broken Swords",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-morladim-falls",
+          "title": "The Last Step of Mor’Ladim",
+          "place": "Raven Hill · 13:16:58",
+          "image": "assets/images/screenshots/WoWScrnShot_120626_131658.webp",
+          "paragraphs": [
+            "The sword struck the earth at an awkward angle. For an instant the figure seemed to lean upon it, almost like an exhausted man trying to rise. Then the strength left it. Mor’Ladim fell among the grass and the fallen bodies on the slope.",
+            "Xuthar waited for another movement. His hands remained raised long after there was anything left for them to do. Raven stood by the dark bush; Willcrest was close enough for the priest to see the edge of his weapon. Agent Potatoe remained nearby. The living slowly became distinct from the things lying still.",
+            "He lowered his arms. They shook at once. He had not noticed how tightly he had been holding himself until the fight released him.",
+            "At his feet was the terror of Raven Hill, reduced to something the rain could settle on. Xuthar felt relief, fierce and physical, followed so quickly by sorrow that he could not separate them. No more unsuspecting traveller would meet that blade in this moment. No victory could carry Morgan back across the years to the doorstep of his house.",
+            "He crouched, keeping a cautious distance from the sword. The book pressed against his ribs beneath the cloak. He remembered the first lines, the useful man, the name Lys. Then he remembered the three blank lines in his own ledger.",
+            "When he stood again, the others were beginning to move. He thanked them with the rough, inadequate words men find after danger. There was still a report to make in Darkshire. He believed, as he turned towards the path, that the hardest part of the day was behind him."
+          ],
+          "chapter": "Chapter 341 · The Last Step of Mor’Ladim",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4,
+          "caption": "6 December · 13:16:58 · Mor’Ladim has fallen · Original 1920 × 1080"
+        },
+        {
+          "id": "x-dec06-sarah",
+          "title": "The Daughter Who Lived",
+          "place": "Darkshire · the Night Watch",
+          "paragraphs": [
+            "Althea had another name for him. Sarah.",
+            "Xuthar looked up from the account he had been giving. He had expected the small formal ending of a commission: a nod, a word of thanks, another danger marked down. Instead the commander spoke of Morgan’s daughter, alive in Darkshire, serving in the Night Watch.",
+            "For a moment he thought of the graves again. Then he thought of all the years in which a dead man had wandered the cemetery without knowing that someone remained. The book had ended before this fact. He would have to open it again with different hands.",
+            "Watcher Ladimore listened to him without interrupting. Xuthar found himself choosing every word. To say that her father was dead seemed both true and impossibly late. To say that Mor’Ladim had been defeated made the day sound clean. He told her what he could, and when he reached the end he allowed the silence to remain.",
+            "There were things he wanted to ask. He asked none of them. A stranger had arrived carrying the final news of her father; she owed that stranger no account of how she had survived.",
+            "At last Sarah moved her right hand. Xuthar noticed the ring only when she began to work it free. It resisted at the knuckle. She turned it once, carefully, and held it out to him."
+          ],
+          "chapter": "Chapter 342 · The Daughter Who Lived",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-ring",
+          "title": "The Small Weight of a Ring",
+          "place": "Darkshire → Morgan Ladimore’s grave",
+          "paragraphs": [
+            "The ring was warm when it reached his palm. Of everything Xuthar would carry that day, it was the easiest thing to lose.",
+            "Sarah asked him to take it to the grave. She wanted her father to know that she was alive. The request was quiet enough to be mistaken for an ordinary errand by anyone passing the doorway. Xuthar closed his hand and felt the narrow edge against his skin.",
+            "On the road he checked for it too often. He could have put it in a pouch, secured it beneath the cord, treated it as he treated any small valuable. Instead he kept it where he could feel it, because the thought of arriving empty-handed seemed suddenly unbearable.",
+            "He had carried letters for people who could have sent someone else. He had carried ingredients, tools, the unpleasant proofs demanded by dangerous work. Those things had made him useful. This small circle made him responsible in a way he had no practised words for.",
+            "At the edge of the cemetery he paused. The path to the grave was familiar now, but he took it more slowly than before. The rain had found the back of his neck. His sleeve was wet to the elbow. He brushed leaves from the place where he meant to kneel.",
+            "Then he opened his hand. For a moment he saw Sarah’s empty finger as clearly as he saw the stone before him. He set down the ring with both hands, though one would have been enough."
+          ],
+          "chapter": "Chapter 343 · The Small Weight of a Ring",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-under-the-light",
+          "title": "Under the Light",
+          "place": "Morgan Ladimore’s grave · 14:19",
+          "image": "assets/images/screenshots/WoWScrnShot_120626_141932.webp",
+          "paragraphs": [
+            "There was a man beside the grave.",
+            "Xuthar did not see him arrive. One moment he was looking at the place where he had laid the ring; the next, he was aware of someone standing beyond it. The face had none of the terrible blankness he had confronted on the hill.",
+            "Morgan spoke of his daughter. Of love. Of the forgiveness he hoped to find in the Light. The priest listened without moving, afraid that even the scrape of his staff against the earth might intrude upon something that had waited years to be said.",
+            "He had imagined, on the return journey, that he might offer a prayer. Now every prayer he knew seemed too long. Sarah’s ring rested at the grave. Her father knew that she had lived. Xuthar could add nothing necessary to that exchange.",
+            "A drop ran from his brow and caught on his upper lip. He tasted rain and wiped it away, an absurdly ordinary movement in the presence of a spirit. Morgan’s words continued. There was sorrow in them, but the endless fury of the cemetery had gone.",
+            "Xuthar bowed his head. He did not claim the authority to speak for everyone Morgan had harmed. He could witness this: a daughter had sent love into a place ruled by grief, and something there had finally heard her.",
+            "When he looked up, he tried to hold the face in memory. The name Morgan Ladimore would remain in his book. It would no longer end with the creature in the grass."
+          ],
+          "chapter": "Chapter 344 · Under the Light",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4,
+          "caption": "6 December · 14:19:32 · Morgan’s final words · Original 1920 × 1080"
+        },
+        {
+          "id": "x-dec06-archeus",
+          "title": "What the Sword Remembered",
+          "place": "Raven Hill · after the farewell",
+          "paragraphs": [
+            "Archeus. The name of Morgan’s sword stayed with him after the voice had faded. A weapon forged for good had travelled through a life into terrible work, and now the man who had carried it spoke as someone released from needing it.",
+            "Xuthar rested both hands on his own staff. He knew the comfort of an object worn smooth by use. He knew, too, how readily a familiar tool could make a decision seem inevitable. Raise it. Strike. Do again what had worked before.",
+            "At the grave, his most useful act had required empty hands.",
+            "He sat for a while because his knees had begun to ache. It was a poor place to rest, exposed and damp, but he was reluctant to stand and turn the encounter into something already past. He listened to the leaves and tried to remember Morgan’s voice without improving it into the voice of a hero.",
+            "There were still three unnamed attendants in his ledger. There was still Sarah in Darkshire, with a place on her finger where a ring had been. The ending belonged to them as well, though he did not know what words they would choose for it.",
+            "Before leaving, he opened his book on one knee. Beneath Morgan Ladimore he wrote: He learned that his daughter lived. He let the ink settle, then closed the cover carefully against the rain."
+          ],
+          "chapter": "Chapter 345 · What the Sword Remembered",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-night-watch",
+          "title": "The Watch Goes On",
+          "place": "Duskwood · the Night Watch’s duty",
+          "paragraphs": [
+            "Beyond the little rise, Raven Hill had not become safe. A gate complained in the wind; farther off, something moved where nothing living should have moved. Xuthar had to look away from the grave and attend to the cemetery again.",
+            "The Night Watch had asked for help with the undead infestation. Such requests had an unromantic persistence. One terrible enemy could fall and still leave a road dangerous, a fence broken, another Watcher too far from the next lamp.",
+            "He understood the work better now than he had when he first entered Darkshire. Courage was sometimes a brief, blazing thing. Duty required a person to be useful after the blaze had gone out, when the sleeves were wet and the feet hurt and there was no audience left to impress.",
+            "He followed the line of graves, making himself slow down before blind corners. Once he nearly stepped backwards into a broken railing. He stopped, swore quietly, and moved the loose iron out of the path. It was a ridiculous little task beside everything else. The next traveller would not know it had been done.",
+            "When the completed duty was finally behind him, another part of the Watch’s work remained ahead. He accepted that without trying to turn it into a promise that he could finish the whole forest.",
+            "At the gate he looked back once. Morgan’s resting place was hidden by the trees. The road in front of Xuthar still needed someone walking it."
+          ],
+          "chapter": "Chapter 346 · The Watch Goes On",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-spiders",
+          "title": "Threads Across the Western Road",
+          "place": "Duskwood · the western border",
+          "paragraphs": [
+            "The spider’s thread caught his sleeve before he saw it. Xuthar pulled back with the instinctive disgust of a man who had spent too much of the day among things that should not touch him. The strand held, stretched, and broke with a tiny sound.",
+            "Eight-legged menaces. The phrase in the commission had seemed almost comic beside the names of revenants and necromancers. On the western border, with the undergrowth full of movement, he found less amusement in it.",
+            "A tailor ought to admire good work. The thought arrived unwelcome as he watched a web trembling between two branches. Every attachment was placed to catch what passed through. There was no waste in it. He cut the line that crossed the path and stepped back before the creature above him could reach his arm.",
+            "The work demanded patience rather than the terrible concentration of the hill. He watched the ground. He kept distance. He refused to hurry simply because he wanted the unpleasant business over. A foolish wound would help no one.",
+            "Later he spent several minutes picking the last stubborn threads from his cuff. He imagined Carro’s expression at the sight of a tailor so thoroughly annoyed by somebody else’s weaving. The thought made him laugh once, unexpectedly.",
+            "It was a small sound, and it startled him. He had not known how much he needed an ordinary irritation after the grave. He folded the cleaned sleeve back, took up his staff and went on."
+          ],
+          "chapter": "Chapter 347 · Threads Across the Western Road",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-catacombs",
+          "title": "Beneath the Graves",
+          "place": "The catacombs beneath Raven Hill · 15:13–15:16",
+          "image": "assets/images/screenshots/WoWScrnShot_120626_151304.webp",
+          "paragraphs": [
+            "The air changed on the stairs. Outside, the rain had given everything a smell of earth and leaves. Below, the stone held a dry, old chill that seemed to pass through the robe without wetting it.",
+            "Xuthar stopped where the passage opened into a larger chamber. Torches burned against the walls. Sarcophagi occupied their patient places; bones lay where no caretaker would have left them. The room had been made to hold the dead still, and had failed.",
+            "Proving Your Worth was Sven’s demand. Before the priest could be trusted against the necromancer, he had to stand against the servants of that power. Xuthar could understand the caution. Understanding did not make the stairs behind him feel any nearer.",
+            "He crossed the chamber by keeping close to the points from which he could see the other doorways. A whisper of movement sent him turning. A skeletal hand appeared around stone, followed by the rest of the thing, and the quiet became work.",
+            "Down here he had little room for panic. Each retreat had to be chosen before he needed it. He counted breaths, kept his staff clear of the walls and forced himself to check the passage after every encounter. The dead were especially dangerous when exhaustion persuaded a man that the room was empty.",
+            "At the far side he paused by a candle. Its flame was too small for the chamber and stubbornly sufficient for the few inches around it. He watched it until his breathing slowed. Then he lifted his light and entered the next passage."
+          ],
+          "chapter": "Chapter 348 · Beneath the Graves",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4,
+          "caption": "6 December · 15:13:04 · The chamber beneath the graves · Original 1920 × 1080"
+        },
+        {
+          "id": "x-dec06-jitters",
+          "title": "The Man Who Had Written Half a Book",
+          "place": "Duskwood · Jitters and the shadowy figure",
+          "paragraphs": [
+            "The shadowy figure had become a man, which made him no easier to approach. Jitters watched Xuthar as though a question could be a weapon if asked too abruptly.",
+            "The priest kept the little dirt-stained book visible. He had carried it through enough hands to know that people responded to it before they responded to him. Jitters’ eyes found the cover; his shoulders changed. It was the smallest possible confession before any words were spoken.",
+            "Xuthar had expected recognition to make the inquiry simpler. Instead it opened the unfinished half of a story. A witness could conceal things because he was wicked, or because he was frightened, or because he could not bear to see his own actions arranged plainly on a page. Sometimes the same man had all three reasons.",
+            "He did not press for an elegant account. He waited through pauses, allowed a sentence to be begun again, and resisted the temptation to supply words that the other man had not chosen. He wanted the truth; he had no right to make it smoother for the sake of his book.",
+            "When there were more pages to carry, he secured them carefully. The new weight was almost nothing. Yet the road back to Sven felt changed by it.",
+            "Morgan’s story had turned on something a father had not known. Sven’s might turn on something a witness had not told. Xuthar placed the papers inside his cloak and went to find the man who had been waiting for them."
+          ],
+          "chapter": "Chapter 349 · The Man Who Had Written Half a Book",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-sven",
+          "title": "The Pages Sven Received",
+          "place": "Sven’s camp · Return to Sven",
+          "paragraphs": [
+            "Sven took the pages with both hands. Xuthar had seen a daughter remove a ring that day; now he watched a father steady a book. He was beginning to understand how often grief gave people something small to hold because the rest of it was too large.",
+            "He remained while Sven read. The camp offered little shelter from the forest, and the familiar surroundings seemed suddenly unfair. A man ought to be allowed a different room in which to learn the thing he had feared.",
+            "Morbent Fel stood at the end of the account like a door Xuthar could not yet open. The name belonged to another danger, another chain of acts and preparations. He had ended Mor’Ladim’s wandering. He would not turn that success into a boast that every darkness nearby was already within his reach.",
+            "The trial against the undead had proved something about his strength. It had also reminded him of its limits. He told Sven enough of the catacombs to be useful and left out the moments in which he had merely been afraid. Then he reconsidered and included one of them. A man choosing whom to trust deserved an honest measure.",
+            "There was a road to wisdom beyond the camp, beyond Duskwood itself. The journal had to go to someone who understood the kind of protection a necromancer could gather around himself.",
+            "Xuthar checked the binding before he set off. He had become a messenger again. After the ring, the task no longer felt small."
+          ],
+          "chapter": "Chapter 350 · The Pages Sven Received",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-farthing",
+          "title": "Beneath the Cathedral’s Vault",
+          "place": "Stormwind · Seeking Wisdom",
+          "paragraphs": [
+            "In the Cathedral of Light, his footsteps sounded too loud. Xuthar had forgotten how a high vault could return a man’s presence to him, larger and more certain than he felt.",
+            "He brought Jitters’ journal to Bishop Farthing and spoke of Sven. The names seemed to change in the cathedral air. In Duskwood they belonged to smoke, rain and hands reaching for a book. Here he had to make them clear enough to become another man’s responsibility.",
+            "He found himself watching the bishop’s face for the familiar signs: impatience, polite concern, the distant look of someone already deciding which other person ought to deal with the matter. He disliked himself for watching so closely. Too many urgent stories had taught him to do it.",
+            "There was purpose in the answer he received. The protection surrounding Morbent Fel required more than a determined priest with a staff. A different preparation was needed, and the path towards it led farther than the cemetery roads.",
+            "Xuthar looked up at the stone ribs of the ceiling. He had once believed that arriving in a place like this meant arriving where uncertainty ended. Now he was grateful for a useful direction and a reasoned explanation. He would take both over the assurance that courage alone must somehow be enough.",
+            "Outside, the city continued its business. He stood on the cathedral steps until he remembered which way to turn. The journal had brought Duskwood into the light of Stormwind. The next part of the answer lay beyond the city."
+          ],
+          "chapter": "Chapter 351 · Beneath the Cathedral’s Vault",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-diplomat",
+          "title": "A Note beneath the City’s Noise",
+          "place": "Stormwind and Darkshire · The Missing Diplomat",
+          "paragraphs": [
+            "Another request found him in the cathedral’s orbit. Bishop DeLavey required help with a delicate matter. Xuthar had learned to be wary of that word. Delicate work often involved carrying something through places where being noticed was dangerous.",
+            "A diplomat had failed to arrive. The first errands led through people whose ordinary occupations concealed more complicated connections: Jorgen, then Elling Trias, then a sealed note for Watcher Backus in Duskwood. The priest began to recognise a pattern of careful names and sentences that stopped just before they became explanations.",
+            "At one point he stood with the note in his hand while the city flowed around him. Somewhere nearby a merchant was arguing about a price. Someone laughed. A man could disappear between two cities and the markets would open at the usual hour.",
+            "He kept the seal intact. After spending so much of his life trying to recover what had been forgotten, he found it uncomfortable to carry something he was specifically asked not to read. Responsibility, apparently, could require either act.",
+            "When the errand brought him to Backus, Darkshire’s damp air felt familiar against his face. He delivered what he had been given and listened. The inquiry had progressed, but the missing person remained missing; the next task had its own demands.",
+            "Xuthar wrote only what he knew in his private notes. There would be time for conclusions when he had earned them. For now, a thread stretched from the cathedral to the forest, and he had been entrusted with keeping it from breaking."
+          ],
+          "chapter": "Chapter 352 · A Note beneath the City’s Noise",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-doomed-fleet",
+          "title": "The Light beneath the Water",
+          "place": "The road to Menethil Harbor · The Doomed Fleet",
+          "paragraphs": [
+            "The answer to a necromancer in Duskwood lay, in part, with a fleet that had sunk far away. Xuthar turned that fact over as he travelled. The world had a habit of hiding the next useful thing in someone else’s old disaster.",
+            "Lightforge Iron had gone down with a ship of Kul Tiras’ Third Fleet off the Wetlands. Bishop Farthing’s direction led him towards Glorin Steelbrow in Menethil Harbor. Metal once intended for holy work might yet serve against the protection around Morbent Fel, if the right people could help him find it.",
+            "He imagined the hold before the sinking: cargo secured, tools put away, someone certain that there would be time to deal with a loose fastening tomorrow. He knew nothing of those particular sailors. His mind gave them hands and tired backs because cargo did not move itself aboard a ship.",
+            "By the time he reached Glorin, he had rehearsed Sven’s need so often that the first sentence came out too quickly. He stopped and began again. There was a difference between making a matter sound urgent and making it understood.",
+            "The conversation brought The Doomed Fleet’s errand to its close and opened the possibility of further work. It did not put recovered ingots in his bag, or a finished weapon in his hand. Those were tasks for another stretch of road.",
+            "For a while afterwards he thought of the ring at Morgan’s grave and the iron beneath distant water. How much of the world’s unfinished business lay where someone had last been unable to carry it any farther. He adjusted the strap at his shoulder and carried on."
+          ],
+          "chapter": "Chapter 353 · The Light beneath the Water",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec06-last-witness",
+          "title": "The Father beneath the Name",
+          "place": "A pause between roads · 6 December",
+          "image": "assets/images/screenshots/WoWScrnShot_120626_152535.webp",
+          "paragraphs": [
+            "When he finally found a dry enough place to open his ledger, a blade of grass fell from between two pages. It had been pressed flat, its green darkening towards brown. He could not remember when it had entered the book.",
+            "He left it beside the name Morgan Ladimore.",
+            "There was more to record than he could finish in one sitting: the companions on the hill; Sarah’s ring; the stone chambers below Raven Hill; Jitters and the pages for Sven; the bishop, the sealed note, the drowned fleet. His hand tired before his memory did. He stopped to flex his fingers and found a little soot from yesterday’s fire still caught near a nail.",
+            "The twenty-ninth step of his journey had carried him far from the novice who left Northshire. He was stronger. He had learned useful caution. He had also acquired more names than he could hold without writing them down.",
+            "On another page he left room for Carro. He wanted to tell his friend about the battle, certainly, but more than that he wanted to describe the moment at the grave when there had been nothing left to fight. He suspected the hunter would understand without requiring the right words.",
+            "Before closing the ledger, Xuthar read the last line beneath Morgan’s name once more. He learned that his daughter lived. It was a small sentence for the space it had made in the day.",
+            "He put the pen away. Somewhere ahead, a diplomat still had to be found. Morbent Fel remained beyond an unfinished preparation. Duskwood had kept many of its shadows. But one father had heard from his daughter, and Xuthar had been there to see it."
+          ],
+          "chapter": "Chapter 354 · The Father beneath the Name",
+          "kind": "fiction",
+          "sessionDate": "2026-12-06",
+          "maxParagraphsPerLeaf": 4,
+          "caption": "6 December · 15:25:35 · The cemetery beyond the crypt · Original 1920 × 1080"
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -6966,7 +7319,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec05-names-names"
+      "latestChapterId": "x-dec06-borrowed-light"
     },
     {
       "id": "thorgar",
@@ -7121,5 +7474,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "5 December 2026 · The Names That Death Could Not Silence · Chapters 324–334"
+  "lastEditorialUpdate": "6 December 2026 · The Father Beneath the Name · Chapters 335–354"
 }

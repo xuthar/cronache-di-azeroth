@@ -160,3 +160,10 @@ The reader's existing chapter `id` anchors are durable deep links; keep them whe
 For printing, ensure all prose can flow without clipping; do not place technical data or mission-ID lists inside the book itself.
 
 **Xuthar character continuity:** Carro Steelcave is Xuthar Morvayne's established friend, a hunter accompanied by his pet cat. First represented within the living novel at Stormwind's canal arches in the chapter `x-stormwind-canals-dusk`. Keep Carro as a recurring supporting character as future actual shared adventures are observed; do not turn anticipated meetings into a completed game event before they occur.
+
+
+## Mor’Ladim · The Father Beneath the Name · 6 December 2026
+
+`morladim-2026-12-06.html` presents Morgan Ladimore’s history, the complete five-stage chain, the battle and Sarah’s final errand. The official refresh succeeded in run 47675521964: level 29, 337 completed IDs, 14 active; fourteen additional completions since the previous site edition. The fallback is the exact verified feed. Quest statuses are recorded independently from the novel. No Morbent Fel kill, diplomat rescue, reward choice or exact hand-in times are inferred.
+
+Twenty original chapters (335–354) continue The Last Witness; the book opens at `x-dec06-borrowed-light`. Home, Travel Journal, Live Chronicle, missions, stories, gallery and character links are updated. The ten supplied WebP originals remain byte-identical at 1920×1080; two are dated 5 December and eight 6 December. The dated manifest records captions and SHA-256 hashes. Older dispatch anchors are preserved in the homepage archive.

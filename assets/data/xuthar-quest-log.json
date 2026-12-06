@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-03",
+  "recordedAt": "2026-12-06",
   "location": "Silverpine Forest · Tirisfal Glades",
   "source": "Blizzard Forever EU, player report and 48 gameplay screenshots",
   "scope": "Six new official IDs across five Alliance stages. Both faction flags for the crest are preserved. Questie completions stay in the personal ledger.",
@@ -38,212 +38,116 @@
   ],
   "active": [
     {
-      "id": 377,
-      "name": "Crime and Punishment",
-      "status": "active",
-      "objective": "Obtain the Hand of Dextren Ward in the Stormwind Stockade for Millstipe.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/377",
-      "objectiveProgress": null,
-      "progress": null
-    },
-    {
-      "id": 57,
-      "name": "The Night Watch",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/57",
-      "objectiveProgress": "0/15 Skeletal Fiends · 1/15 Skeletal Horrors",
-      "progress": "0/15 Skeletal Fiends · 1/15 Skeletal Horrors",
-      "level": 26,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 0,
-          "total": 15,
-          "name": "Skeletal Fiends"
-        },
-        {
-          "current": 1,
-          "total": 15,
-          "name": "Skeletal Horrors"
-        }
-      ]
-    },
-    {
-      "id": 181,
-      "name": "Look to the Stars",
-      "status": "active",
-      "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/181",
-      "objectiveProgress": "0/1 Ogre’s Monocle",
-      "progress": "0/1 Ogre’s Monocle",
-      "level": 30,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 0,
-          "total": 1,
-          "name": "Ogre’s Monocle"
-        }
-      ]
-    },
-    {
-      "id": 6981,
-      "name": "The Glowing Shard",
-      "status": "active",
-      "objective": "Take the glowing shard to Ratchet and find someone who can tell you more about it.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/6981",
-      "objectiveProgress": null,
-      "progress": null
-    },
-    {
-      "id": 971,
-      "name": "Knowledge in the Deeps",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/971",
-      "objectiveProgress": "0/1 Lorgalis Manuscript",
-      "progress": "0/1 Lorgalis Manuscript",
-      "level": 23,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 0,
-          "total": 1,
-          "name": "Lorgalis Manuscript"
-        }
-      ]
-    },
-    {
-      "id": 92489,
-      "name": "Power Overwhelming",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/92489",
-      "objectiveProgress": "0/1 Arcanic Enigma",
-      "progress": "0/1 Arcanic Enigma",
-      "level": 33,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 0,
-          "total": 1,
-          "name": "Arcanic Enigma"
-        }
-      ]
-    },
-    {
-      "id": 245,
-      "name": "Eight-Legged Menaces",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/245",
-      "objectiveProgress": "5/15 Pygmy Venom Web Spiders",
-      "progress": "5/15 Pygmy Venom Web Spiders",
-      "level": 21,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 5,
-          "total": 15,
-          "name": "Pygmy Venom Web Spiders"
-        }
-      ]
-    },
-    {
-      "id": 2926,
-      "name": "Gnogaine",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/2926",
-      "objectiveProgress": "0/1 Full Leaden Collection Phial",
-      "progress": "0/1 Full Leaden Collection Phial",
-      "level": 27,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 0,
-          "total": 1,
-          "name": "Full Leaden Collection Phial"
-        }
-      ]
-    },
-    {
-      "id": 3765,
-      "name": "The Corruption Abroad",
-      "status": "active",
-      "objective": "Answer Argos Nightwhisper’s request to contact Gershala Nightwhisper in Auberdine.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/3765",
-      "objectiveProgress": null,
-      "progress": null
-    },
-    {
-      "id": 1078,
-      "name": "Retrieval for Mauren",
-      "status": "active",
-      "objective": "Collect eight Crystalized Scales for Collin Mauren in Stormwind.",
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/1078",
-      "objectiveProgress": null,
-      "progress": null
-    },
-    {
-      "id": 94241,
-      "name": "Craftsman's Writ: Dark Leather Tunic",
-      "status": "active",
-      "objective": null,
-      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/94241",
-      "objectiveProgress": "1/1 Craftsman’s Writ · 0/1 Dark Leather Tunic",
-      "progress": "1/1 Craftsman’s Writ · 0/1 Dark Leather Tunic",
-      "level": 60,
-      "readyForTurnIn": false,
-      "objectives": [
-        {
-          "current": 1,
-          "total": 1,
-          "name": "Craftsman’s Writ"
-        },
-        {
-          "current": 0,
-          "total": 1,
-          "name": "Dark Leather Tunic"
-        }
-      ]
-    },
-    {
       "id": 222,
       "name": "Worgen in the Woods",
       "status": "active",
-      "objective": null,
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=222"
     },
     {
-      "id": 228,
-      "name": "Mor'Ladim",
+      "id": 1244,
+      "name": "The Missing Diplomat",
       "status": "active",
-      "objective": null,
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=228"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1244"
     },
     {
       "id": 134,
       "name": "Ogre Thieves",
       "status": "active",
-      "objective": null,
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=134"
     },
     {
-      "id": 453,
-      "name": "Finding the Shadowy Figure",
+      "id": 377,
+      "name": "Crime and Punishment",
       "status": "active",
-      "objective": null,
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=453"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=377"
+    },
+    {
+      "id": 181,
+      "name": "Look to the Stars",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=181"
+    },
+    {
+      "id": 6981,
+      "name": "The Glowing Shard",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=6981"
+    },
+    {
+      "id": 971,
+      "name": "Knowledge in the Deeps",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=971"
+    },
+    {
+      "id": 92489,
+      "name": "Power Overwhelming",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=92489"
+    },
+    {
+      "id": 2926,
+      "name": "Gnogaine",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2926"
+    },
+    {
+      "id": 58,
+      "name": "The Night Watch",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=58"
+    },
+    {
+      "id": 3765,
+      "name": "The Corruption Abroad",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=3765"
+    },
+    {
+      "id": 1078,
+      "name": "Retrieval for Mauren",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1078"
+    },
+    {
+      "id": 97894,
+      "name": "Business in Auberdine",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=97894"
+    },
+    {
+      "id": 94241,
+      "name": "Craftsman's Writ: Dark Leather Tunic",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=94241"
     }
   ],
   "historical": [
@@ -353,7 +257,7 @@
       "note": "Its subsequent hand-in is not independently confirmed."
     }
   ],
-  "snapshotId": "lordaeron-20261203",
+  "snapshotId": "morladim-20261206",
   "previousSnapshot": {
     "snapshotId": "elwynn-20261105-camping-101",
     "location": "Elwynn Forest · 43.1, 65.0 (coordinates visible in screenshot)",
@@ -412,8 +316,8 @@
     ]
   },
   "characterLevel": 29,
-  "characterLevelSource": "Player and BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-12-05",
+  "characterLevelSource": "BlizzardOfficialAPI",
+  "characterLevelRecordedAt": "2026-12-06T16:51:20Z",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -1311,6 +1215,174 @@
       "evidence": "Quest Complete! · 3 December 19:57:27 tracker",
       "bookChapterId": "x-dec03-sven",
       "officialApiVerifiedAt": "2026-12-05T20:53:32.000Z"
+    },
+    {
+      "id": 57,
+      "name": "The Night Watch",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Answer the Night Watch’s call against the undead infestation around Raven Hill.",
+      "bookChapterId": "x-dec06-night-watch"
+    },
+    {
+      "id": 228,
+      "name": "Mor’Ladim",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Defeat Mor’Ladim, the restless warrior haunting Raven Hill Cemetery.",
+      "bookChapterId": "x-dec06-morladim-falls"
+    },
+    {
+      "id": 229,
+      "name": "The Daughter Who Lived",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Bring the news to Watcher Ladimore, Morgan’s surviving daughter Sarah.",
+      "bookChapterId": "x-dec06-sarah"
+    },
+    {
+      "id": 231,
+      "name": "A Daughter’s Love",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Carry Sarah’s ring to Morgan Ladimore’s grave and complete the farewell.",
+      "bookChapterId": "x-dec06-under-the-light"
+    },
+    {
+      "id": 245,
+      "name": "Eight-Legged Menaces",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Help clear the spiders threatening Duskwood’s western border.",
+      "bookChapterId": "x-dec06-spiders"
+    },
+    {
+      "id": 268,
+      "name": "Return to Sven",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Bring Jitters’ completed account back to Sven Yorgen.",
+      "bookChapterId": "x-dec06-sven"
+    },
+    {
+      "id": 269,
+      "name": "Seeking Wisdom",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Take Jitters’ journal to Bishop Farthing in Stormwind’s Cathedral of Light.",
+      "bookChapterId": "x-dec06-farthing"
+    },
+    {
+      "id": 270,
+      "name": "The Doomed Fleet",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Speak with Glorin Steelbrow in Menethil Harbor about Lightforge Iron lost with the Third Fleet.",
+      "bookChapterId": "x-dec06-doomed-fleet"
+    },
+    {
+      "id": 323,
+      "name": "Proving Your Worth",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Defeat the skeletal raiders, healers and warders to prove your strength to Sven.",
+      "bookChapterId": "x-dec06-catacombs"
+    },
+    {
+      "id": 453,
+      "name": "Finding the Shadowy Figure",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Find Jitters, the nervous author of the book from Sven’s farm.",
+      "bookChapterId": "x-dec06-jitters"
+    },
+    {
+      "id": 1274,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Answer the approach made on Bishop DeLavey’s behalf.",
+      "bookChapterId": "x-dec06-diplomat"
+    },
+    {
+      "id": 1241,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Consult Jorgen about a diplomat who failed to reach Theramore.",
+      "bookChapterId": "x-dec06-diplomat"
+    },
+    {
+      "id": 1242,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Take Jorgen’s note to Elling Trias in Stormwind.",
+      "bookChapterId": "x-dec06-diplomat"
+    },
+    {
+      "id": 1243,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-06T16:51:20Z",
+      "dateOfHandIn": null,
+      "objective": "Deliver Elling Trias’ sealed note to Watcher Backus in Duskwood.",
+      "bookChapterId": "x-dec06-diplomat"
     }
   ],
   "travelMilestones": [
@@ -2235,7 +2307,7 @@
       "publishedOnSite": true
     }
   ],
-  "latestReportAt": "2026-12-03",
+  "latestReportAt": "2026-12-06T16:51:20Z",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -2637,7 +2709,7 @@
   ],
   "currentSessionId": "lordaeron-20261203",
   "currentSessionStatus": "two-dungeons-complete",
-  "currentChronicleDate": "2026-12-03",
+  "currentChronicleDate": "2026-12-06",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "stalvan-20261129-level28",
   "lastConfirmedLocation": "The last photograph shows both friends and Broken Tooth in the Ruins of Lordaeron. The completed Heartweaver chain ends in Darkshire. The EU feed supplies no current location.",
@@ -9650,18 +9722,18 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1796504012,
+    "checkedAt": 1796575880,
     "level": 29,
-    "completedCount": 323,
-    "activeCount": 16,
+    "completedCount": 337,
+    "activeCount": 14,
     "active": [
       {
         "id": 222,
         "name": "Worgen in the Woods"
       },
       {
-        "id": 228,
-        "name": "Mor'Ladim"
+        "id": 1244,
+        "name": "The Missing Diplomat"
       },
       {
         "id": 134,
@@ -9670,14 +9742,6 @@
       {
         "id": 377,
         "name": "Crime and Punishment"
-      },
-      {
-        "id": 453,
-        "name": "Finding the Shadowy Figure"
-      },
-      {
-        "id": 57,
-        "name": "The Night Watch"
       },
       {
         "id": 181,
@@ -9696,12 +9760,12 @@
         "name": "Power Overwhelming"
       },
       {
-        "id": 245,
-        "name": "Eight-Legged Menaces"
-      },
-      {
         "id": 2926,
         "name": "Gnogaine"
+      },
+      {
+        "id": 58,
+        "name": "The Night Watch"
       },
       {
         "id": 3765,
@@ -9721,7 +9785,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "5 December 2026 · evening · Level 29 · 323 completed quest IDs · 16 active",
+  "lastEditorialUpdate": "6 December 2026 · Mor’Ladim’s fall and Morgan’s farewell · Level 29 · 337 completed quest IDs · 14 active",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -11365,5 +11429,180 @@
     ],
     "source": "Blizzard official EU live-blizzard branch",
     "note": "Sven’s Camp was already counted by personal Chronicle convention; now API confirmed. Exact hand-in times and locations are unverified."
+  },
+  "officialQuestAuditDec06": {
+    "previousPublished": {
+      "checkedAt": 1796504012,
+      "level": 29,
+      "completedCount": 323,
+      "activeCount": 16,
+      "active": [
+        {
+          "id": 222,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 228,
+          "name": "Mor'Ladim"
+        },
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 453,
+          "name": "Finding the Shadowy Figure"
+        },
+        {
+          "id": 57,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 245,
+          "name": "Eight-Legged Menaces"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796575880,
+      "level": 29,
+      "completedCount": 337,
+      "activeCount": 14,
+      "active": [
+        {
+          "id": 222,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 1244,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 58,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      57,
+      228,
+      229,
+      231,
+      245,
+      268,
+      269,
+      270,
+      323,
+      453,
+      1241,
+      1242,
+      1243,
+      1274
+    ],
+    "source": "Blizzard official EU live-blizzard branch",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/47675521964",
+    "note": "Fourteen additional completion IDs compared with the last site edition; no exact hand-in times or rewards inferred. Screenshot capture times come from filenames."
+  },
+  "morladimConclusionDec06": {
+    "completedChainIds": [
+      225,
+      227,
+      228,
+      229,
+      231
+    ],
+    "finaleCompleted": true,
+    "spiritScreenshot": "assets/images/screenshots/WoWScrnShot_120626_141932.webp",
+    "battleScreenshot": "assets/images/screenshots/WoWScrnShot_120626_131658.webp",
+    "companionsPhotographed": [
+      "Raven Valecroft",
+      "Willcrest Lightbeard",
+      "Agent Potatoe"
+    ],
+    "rewardChoiceUnconfirmed": true
   }
 }

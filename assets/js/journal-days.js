@@ -912,5 +912,69 @@ plans.push({
     }
   ]
 });
+
+plans.push({
+  "date": "2026-12-06",
+  "day": "Sunday, 6 December",
+  "title": "The Father Beneath the Name",
+  "place": "Duskwood · Raven Hill · Stormwind · Menethil Harbor",
+  "level": "Level 29",
+  "summary": "Mor’Ladim falls, and Sarah’s ring brings Morgan Ladimore the farewell the sword could not give him. Fourteen new official completion IDs since the last site edition: the Night Watch, spiders, Sven’s investigation, the catacombs, cathedral errands, the doomed fleet and four stages of The Missing Diplomat. Latest record: 337 completed IDs, 14 active.",
+  "reportUrl": "morladim-2026-12-06.html",
+  "reportLabel": "Mor’Ladim · full story & original photographs",
+  "bookUrl": "book.html?character=xuthar#x-dec06-borrowed-light",
+  "bookLabel": "The Last Witness · Chapters 335–354",
+  "photo": "assets/images/screenshots/WoWScrnShot_120626_141932.webp",
+  "photoCaption": "6 December · 14:19:32 · Morgan speaks of his daughter and forgiveness · Original Full HD",
+  "stops": [
+    {
+      "time": "13:13:54 · photograph",
+      "title": "Company at Raven Hill",
+      "description": "Xuthar meets Raven Valecroft and Agent Potatoe beside the cemetery fence."
+    },
+    {
+      "time": "13:16:58 · photograph",
+      "title": "Mor’Ladim has fallen",
+      "description": "The revenant lies defeated. Raven Valecroft, Willcrest Lightbeard and Agent Potatoe are visible nearby; the image records the aftermath, not the exact killing blow."
+    },
+    {
+      "time": "Quest chain · exact hand-in times unrecorded",
+      "title": "The Daughter Who Lived",
+      "description": "Watcher Ladimore is Sarah, Morgan’s surviving daughter. Her ring becomes the last errand of the chain."
+    },
+    {
+      "time": "14:19:20–14:19:32 · photographs",
+      "title": "A Daughter’s Love · Morgan’s farewell",
+      "description": "The grave lights up, and Morgan’s spirit speaks to Xuthar about his daughter and forgiveness under the Light."
+    },
+    {
+      "time": "15:13:04–15:16:08 · photographs",
+      "title": "Beneath the graves",
+      "description": "Xuthar explores the crypt chambers and passages among stone coffins and fallen skeletal enemies. Proving Your Worth is now officially complete."
+    },
+    {
+      "time": "15:25:35 · photograph",
+      "title": "The road through Raven Hill",
+      "description": "The last supplied image returns to the rain-soaked cemetery. It is the last photographed place, not a live position."
+    },
+    {
+      "time": "6 December · official completions",
+      "title": "Sven’s witness and the cathedral",
+      "description": "Finding the Shadowy Figure, Return to Sven, Proving Your Worth, Seeking Wisdom and The Doomed Fleet advance the investigation. Morbent Fel’s defeat is not recorded."
+    },
+    {
+      "time": "6 December · official completions",
+      "title": "The ordinary duties, and a missing diplomat",
+      "description": "The Night Watch #57 and Eight-Legged Menaces #245 are complete. The Missing Diplomat #1274, #1241, #1242 and #1243 are complete; #1244 remains active."
+    },
+    {
+      "time": "17:51 CET · refreshed official EU snapshot",
+      "title": "Level 29 · 337 completed IDs · 14 active",
+      "description": "Fourteen completions added since the previous site edition. Current tasks include Worgen in the Woods #222, The Night Watch #58, Ogre Thieves #134, Crime and Punishment #377 and The Missing Diplomat #1244."
+    }
+  ]
+});
+const dec05=plans.find(d=>d.date==='2026-12-05');
+if(dec05){dec05.photo='assets/images/screenshots/WoWScrnShot_120526_194027.webp';dec05.photoCaption='5 December · 19:40:27 · The campfire before the next road · Original Full HD';dec05.stops.splice(3,0,{time:'19:40:27–19:41:28 · supplied photographs',title:'The warmth before Raven Hill',description:'Two photographs preserve an evening gathering beside the tents and campfire. These are 5 December images, presented as the prelude to the following day’s Mor’Ladim story.'});}
 return plans;
 })();

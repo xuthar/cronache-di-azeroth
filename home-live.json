@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-06T17:13:09.565Z"
+    "checkedAt": "2026-12-06T19:13:32.288Z"
   },
   "news": [
+    {
+      "title": "New Knight Armor Sets Coming in Patch 12.2",
+      "url": "https://www.wowhead.com/news=384107/new-knight-armor-sets-coming-in-patch-12-2",
+      "category": "PTR",
+      "publishedAt": "2026-12-06T19:00:00.000Z"
+    },
     {
       "title": "Weapon Models in Patch 12.2: Azerite, Void, and Legendary",
       "url": "https://www.wowhead.com/news=384111/weapon-models-in-patch-12-2-azerite-void-and-legendary",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
       "category": "Forever",
       "publishedAt": "2026-12-05T17:00:00.000Z"
-    },
-    {
-      "title": "All Returning PvP Elite Transmog Sets on Patch 12.2 PTR",
-      "url": "https://www.wowhead.com/news=384113/all-returning-pvp-elite-transmog-sets-on-patch-12-2-ptr",
-      "category": "PTR",
-      "publishedAt": "2026-12-05T15:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-06T17:13:09.565Z",
-  "generatedAt": "2026-12-06T17:13:09.484Z",
+  "newsUpdatedAt": "2026-12-06T19:13:32.288Z",
+  "generatedAt": "2026-12-06T19:13:32.259Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sun, 06 Dec 2026 11:12:56 -0600",
+  "newsFeedBuiltAt": "Sun, 06 Dec 2026 13:13:02 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

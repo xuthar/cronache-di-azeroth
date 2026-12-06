@@ -2,7 +2,7 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-06T02:43:59.693Z"
+    "checkedAt": "2026-12-06T10:58:26.872Z"
   },
   "news": [
     {
@@ -30,12 +30,12 @@
       "publishedAt": "2026-12-05T02:51:39.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-06T02:43:59.693Z",
-  "generatedAt": "2026-12-06T02:43:59.505Z",
+  "newsUpdatedAt": "2026-12-06T10:58:26.871Z",
+  "generatedAt": "2026-12-06T10:58:26.862Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sat, 05 Dec 2026 20:43:58 -0600",
+  "newsFeedBuiltAt": "Sun, 06 Dec 2026 04:58:25 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

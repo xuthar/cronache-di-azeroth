@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796521404,
+  "exportedAt": 1796574295,
   "characters": [
     {
       "id": "xuthar",
@@ -17,26 +17,30 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 323,
+      "questsCompleted": 335,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796521404,
+      "checkedAt": 1796574295,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796521404,
-          "inProgressCount": 16,
-          "completedCount": 323,
+          "snapshotAt": 1796574295,
+          "inProgressCount": 15,
+          "completedCount": 335,
           "inProgress": [
             {
               "id": 222,
               "name": "Worgen in the Woods"
             },
             {
-              "id": 228,
-              "name": "Mor'Ladim"
+              "id": 270,
+              "name": "The Doomed Fleet"
+            },
+            {
+              "id": 1243,
+              "name": "The Missing Diplomat"
             },
             {
               "id": 134,
@@ -45,14 +49,6 @@
             {
               "id": 377,
               "name": "Crime and Punishment"
-            },
-            {
-              "id": 453,
-              "name": "Finding the Shadowy Figure"
-            },
-            {
-              "id": 57,
-              "name": "The Night Watch"
             },
             {
               "id": 181,
@@ -71,12 +67,12 @@
               "name": "Power Overwhelming"
             },
             {
-              "id": 245,
-              "name": "Eight-Legged Menaces"
-            },
-            {
               "id": 2926,
               "name": "Gnogaine"
+            },
+            {
+              "id": 58,
+              "name": "The Night Watch"
             },
             {
               "id": 3765,
@@ -124,6 +120,7 @@
             52,
             54,
             56,
+            57,
             59,
             60,
             61,
@@ -223,16 +220,23 @@
             225,
             226,
             227,
+            228,
+            229,
             230,
+            231,
             239,
             240,
             244,
+            245,
             246,
             248,
             249,
             262,
             265,
             266,
+            268,
+            269,
+            323,
             332,
             333,
             334,
@@ -257,9 +261,13 @@
             396,
             399,
             434,
+            453,
             538,
             783,
             1097,
+            1241,
+            1242,
+            1274,
             2040,
             2158,
             2745,
@@ -672,6 +680,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 57,
+              "title": "The Night Watch",
+              "area": "Duskwood",
+              "briefing": "Xuthar, I'm getting reports of an undead infestation in the forest! If you're up to the job, journey to the Raven Hill graveyard and…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 59,
@@ -1565,6 +1582,24 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 228,
+              "title": "Mor'Ladim",
+              "area": "Duskwood",
+              "briefing": "From what my scouts tell me, Mor'Ladim wanders throughout Duskwood, following a strange and meandering path through the cemetery. We buried him out past…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 229,
+              "title": "The Daughter Who Lived",
+              "area": "Duskwood",
+              "briefing": "I should have told you this earlier... How do I put this... Morgan may have believed that his family was all dead, but, in…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 230,
               "title": "Sven's Camp",
               "area": "Duskwood",
@@ -1572,6 +1607,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 231,
+              "title": "A Daughter's Love",
+              "area": "Duskwood",
+              "briefing": "Here, take this and lay it on his grave. Maybe... somehow, he'll know that I'm okay, and that none of us hold him responsible…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 239,
@@ -1599,6 +1643,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 245,
+              "title": "Eight-Legged Menaces",
+              "area": "Duskwood",
+              "briefing": "Hail, priest. Perhaps you've seen those spiders that have taken over the western border? The eight-legged menaces are too much for us to handle,…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 246,
@@ -1653,6 +1706,33 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 268,
+              "title": "Return to Sven",
+              "area": "Duskwood",
+              "briefing": "The book you found was only half finished. I had to leave it at Sven's farm when I fled there... Here. Take my completed…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 269,
+              "title": "Seeking Wisdom",
+              "area": "Duskwood",
+              "briefing": "Go to the city of Stormwind and speak with Bishop Farthing in the Cathedral of Light. Give him Jitters' journal and tell him you…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 323,
+              "title": "Proving Your Worth",
+              "area": "Duskwood",
+              "briefing": "Morbent Fel is a necromancer, and an ally to the dark riders. I would pit you against the power of Morbent Fel, but I…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 332,
@@ -1871,6 +1951,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 453,
+              "title": "Finding the Shadowy Figure",
+              "area": "Duskwood",
+              "briefing": "Good luck, Xuthar. I hope you find the chap, and I hope you find him alive. If he's left the safety of Darkshire then…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 538,
               "title": "Southshore",
               "area": "Stormwind City",
@@ -1896,6 +1985,33 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 1241,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Recently a diplomat was sent to Theramore to meet with Jaina Proudmoore. That diplomat never arrived. I believe the Defias are involved in this…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 1242,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Take this here note to Elling Trias. Don't say nothin' else to him. Just be polite and wait for him to respond. And don't…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 1274,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Excuse me, sir. Bishop DeLavey asked me to approach adventurers that might be able to help him with a delicate matter. If you could…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 2040,
@@ -3329,8 +3445,21 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1796504012,
+          "newlyObservedCompletedIds": [
+            57,
+            228,
+            229,
+            231,
+            245,
+            268,
+            269,
+            323,
+            453,
+            1241,
+            1242,
+            1274
+          ],
+          "comparedWithSnapshotAt": 1796521404,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3346,7 +3475,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796521404
+        "profileCheckedAt": 1796574295
       }
     }
   ],

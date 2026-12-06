@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796574295,
+  "exportedAt": 1796575880,
   "characters": [
     {
       "id": "xuthar",
@@ -17,29 +17,25 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 335,
+      "questsCompleted": 337,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796574295,
+      "checkedAt": 1796575880,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796574295,
-          "inProgressCount": 15,
-          "completedCount": 335,
+          "snapshotAt": 1796575880,
+          "inProgressCount": 14,
+          "completedCount": 337,
           "inProgress": [
             {
               "id": 222,
               "name": "Worgen in the Woods"
             },
             {
-              "id": 270,
-              "name": "The Doomed Fleet"
-            },
-            {
-              "id": 1243,
+              "id": 1244,
               "name": "The Missing Diplomat"
             },
             {
@@ -236,6 +232,7 @@
             266,
             268,
             269,
+            270,
             323,
             332,
             333,
@@ -267,6 +264,7 @@
             1097,
             1241,
             1242,
+            1243,
             1274,
             2040,
             2158,
@@ -688,7 +686,7 @@
               "briefing": "Xuthar, I'm getting reports of an undead infestation in the forest! If you're up to the job, journey to the Raven Hill graveyard and…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 59,
@@ -1588,7 +1586,7 @@
               "briefing": "From what my scouts tell me, Mor'Ladim wanders throughout Duskwood, following a strange and meandering path through the cemetery. We buried him out past…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 229,
@@ -1597,7 +1595,7 @@
               "briefing": "I should have told you this earlier... How do I put this... Morgan may have believed that his family was all dead, but, in…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 230,
@@ -1615,7 +1613,7 @@
               "briefing": "Here, take this and lay it on his grave. Maybe... somehow, he'll know that I'm okay, and that none of us hold him responsible…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 239,
@@ -1651,7 +1649,7 @@
               "briefing": "Hail, priest. Perhaps you've seen those spiders that have taken over the western border? The eight-legged menaces are too much for us to handle,…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 246,
@@ -1714,13 +1712,22 @@
               "briefing": "The book you found was only half finished. I had to leave it at Sven's farm when I fled there... Here. Take my completed…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 269,
               "title": "Seeking Wisdom",
               "area": "Duskwood",
               "briefing": "Go to the city of Stormwind and speak with Bishop Farthing in the Cathedral of Light. Give him Jitters' journal and tell him you…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 270,
+              "title": "The Doomed Fleet",
+              "area": "Duskwood",
+              "briefing": "Years ago, the Third Fleet of Kul'Tiras sunk along the coasts of The Wetlands, an expanse of marsh north of the Dwarven kingdom of…",
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "BlizzardStaticForeverEU"
@@ -1732,7 +1739,7 @@
               "briefing": "Morbent Fel is a necromancer, and an ally to the dark riders. I would pit you against the power of Morbent Fel, but I…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 332,
@@ -1957,7 +1964,7 @@
               "briefing": "Good luck, Xuthar. I hope you find the chap, and I hope you find him alive. If he's left the safety of Darkshire then…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 538,
@@ -1993,13 +2000,22 @@
               "briefing": "Recently a diplomat was sent to Theramore to meet with Jaina Proudmoore. That diplomat never arrived. I believe the Defias are involved in this…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1242,
               "title": "The Missing Diplomat",
               "area": "Stormwind City",
               "briefing": "Take this here note to Elling Trias. Don't say nothin' else to him. Just be polite and wait for him to respond. And don't…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 1243,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Jorgen, you ol' sonuva.... So, that's how it's going to be, huh? All right, I can deal with that. I hope he finds the…",
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "BlizzardStaticForeverEU"
@@ -2011,7 +2027,7 @@
               "briefing": "Excuse me, sir. Bishop DeLavey asked me to approach adventurers that might be able to help him with a delicate matter. If you could…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2040,
@@ -3446,20 +3462,10 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            57,
-            228,
-            229,
-            231,
-            245,
-            268,
-            269,
-            323,
-            453,
-            1241,
-            1242,
-            1274
+            270,
+            1243
           ],
-          "comparedWithSnapshotAt": 1796521404,
+          "comparedWithSnapshotAt": 1796574295,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3475,7 +3481,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796574295
+        "profileCheckedAt": 1796575880
       }
     }
   ],

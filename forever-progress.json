@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796608414,
+  "exportedAt": 1796676560,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796608414,
+      "checkedAt": 1796676560,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796608414,
+          "snapshotAt": 1796676560,
           "inProgressCount": 13,
           "completedCount": 339,
           "inProgress": [
@@ -1557,7 +1557,7 @@
               "briefing": "Your previous accomplishments have convinced me that you are ready to take on the toughest worgen infesting the woods. Of the worgen that have…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 223,
@@ -1566,7 +1566,7 @@
               "briefing": "Here you go, Xuthar. Bring this message to Master Carevin. A few more like you, and we will outnumber the Night Watch! Perhaps then…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 225,
@@ -3477,11 +3477,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            222,
-            223
-          ],
-          "comparedWithSnapshotAt": 1796575880,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1796608414,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3497,7 +3494,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796608414
+        "profileCheckedAt": 1796676560
       }
     }
   ],

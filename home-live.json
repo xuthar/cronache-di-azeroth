@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-06T19:13:32.288Z"
+    "checkedAt": "2026-12-07T01:19:08.867Z"
   },
   "news": [
+    {
+      "title": "Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video",
+      "url": "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
+      "category": "Forever",
+      "publishedAt": "2026-12-07T00:06:56.000Z"
+    },
     {
       "title": "New Knight Armor Sets Coming in Patch 12.2",
       "url": "https://www.wowhead.com/news=384107/new-knight-armor-sets-coming-in-patch-12-2",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384103/winter-veil-decor-available-now-ahead-of-holiday",
       "category": "Live",
       "publishedAt": "2026-12-05T19:00:00.000Z"
-    },
-    {
-      "title": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
-      "category": "Forever",
-      "publishedAt": "2026-12-05T17:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-06T19:13:32.288Z",
-  "generatedAt": "2026-12-06T19:13:32.259Z",
+  "newsUpdatedAt": "2026-12-07T01:19:08.867Z",
+  "generatedAt": "2026-12-07T01:19:08.754Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sun, 06 Dec 2026 13:13:02 -0600",
+  "newsFeedBuiltAt": "Sun, 06 Dec 2026 19:19:06 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

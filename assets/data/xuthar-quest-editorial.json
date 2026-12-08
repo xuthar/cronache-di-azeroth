@@ -654,11 +654,6 @@
       "sourceUrl": "https://guide.wow4ever.se/en/quests/177"
     },
     {
-      "id": 181,
-      "objective": "Recover Zzarc’Vul’s monocle in southern Duskwood and take it to Viktori in Darkshire.",
-      "sourceUrl": "https://guide.wow4ever.se/en/quests/181"
-    },
-    {
       "id": 95250,
       "objective": "Defeat the Baron, take his head and return to Captain Truman inside the ruins.",
       "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/95250"
@@ -799,6 +794,48 @@
       "objective": "Carry Calor’s letter of recommendation to Jonathan Carevin in Darkshire.",
       "source": "Quest briefing paraphrase",
       "sourceUrl": "https://www.wowhead.com/classic/quest=223/worgen-in-the-woods"
+    },
+    {
+      "id": 58,
+      "objective": "Defeat twenty Plague Spreaders near the eastern Raven Hill mausoleum and return to Commander Althea Ebonlocke.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/58/"
+    },
+    {
+      "id": 181,
+      "objective": "Recover Zzarc’Vul’s monocle for Viktori Prism’Antras to complete his astronomical device.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/181/"
+    },
+    {
+      "id": 1244,
+      "objective": "Recover the Defias Docket for Watcher Backus.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/1244/"
+    },
+    {
+      "id": 1245,
+      "objective": "Carry the Defias Docket from Watcher Backus to Elling Trias in Stormwind.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/1245/"
+    },
+    {
+      "id": 1246,
+      "objective": "Follow Trias’s lead and speak with Dashel Stonefist in Stormwind.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/1246/"
+    },
+    {
+      "id": 1447,
+      "objective": "Defeat Dashel Stonefist in Stormwind.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/1447/"
+    },
+    {
+      "id": 1247,
+      "objective": "Return to Elling Trias with Stonefist’s information.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/1247/"
     }
   ],
   "episodes": [
@@ -1944,6 +1981,90 @@
       "teaser": "Calor’s recommendation reaches Jonathan Carevin, closing the four-stage chain.",
       "verifiedByBlizzard": true,
       "sourceNote": "Official Forever EU completion observed 7 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-58",
+      "title": "The Night Watch",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        58
+      ],
+      "bookAnchor": "x-dec08-watch",
+      "teaser": "Defeat twenty Plague Spreaders near the eastern Raven Hill mausoleum and return to Commander Althea Ebonlocke.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-181",
+      "title": "Look to the Stars",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        181
+      ],
+      "bookAnchor": "x-dec08-stars",
+      "teaser": "Recover Zzarc’Vul’s monocle for Viktori Prism’Antras to complete his astronomical device.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-1244",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        1244
+      ],
+      "bookAnchor": "x-dec08-docket",
+      "teaser": "Recover the Defias Docket for Watcher Backus.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-1245",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        1245
+      ],
+      "bookAnchor": "x-dec08-trias",
+      "teaser": "Carry the Defias Docket from Watcher Backus to Elling Trias in Stormwind.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-1246",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        1246
+      ],
+      "bookAnchor": "x-dec08-stonefist",
+      "teaser": "Follow Trias’s lead and speak with Dashel Stonefist in Stormwind.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-1447",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        1447
+      ],
+      "bookAnchor": "x-dec08-stonefist",
+      "teaser": "Defeat Dashel Stonefist in Stormwind.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec08-1247",
+      "title": "The Missing Diplomat",
+      "subtitle": "The Stars Above a City of Secrets",
+      "questIds": [
+        1247
+      ],
+      "bookAnchor": "x-dec08-harbor",
+      "teaser": "Return to Elling Trias with Stonefist’s information.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
     }
   ],
   "recollections": [

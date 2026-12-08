@@ -1002,6 +1002,52 @@ plans.push({
   ],
   "bookAnchor": "x-dec07-worgen-road"
 });
+plans.push({
+  "date": "2026-12-08",
+  "day": "Tuesday, 8 December",
+  "title": "The Stars Above a City of Secrets",
+  "place": "Duskwood · Stormwind (quest context)",
+  "level": "Level 30",
+  "summary": "Seven additional official completions: the final Night Watch and Look to the Stars stages, plus five Missing Diplomat stages. 346 completed IDs and 11 active; the investigation continues at #1248.",
+  "stops": [
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "The Night Watch #58",
+      "description": "Defeat twenty Plague Spreaders near the eastern Raven Hill mausoleum and return to Commander Althea Ebonlocke."
+    },
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "Look to the Stars #181",
+      "description": "Recover Zzarc’Vul’s monocle for Viktori Prism’Antras to complete his astronomical device."
+    },
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "The Missing Diplomat #1244",
+      "description": "Recover the Defias Docket for Watcher Backus."
+    },
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "The Missing Diplomat #1245",
+      "description": "Carry the Defias Docket from Watcher Backus to Elling Trias in Stormwind."
+    },
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "The Missing Diplomat #1246",
+      "description": "Follow Trias’s lead and speak with Dashel Stonefist in Stormwind."
+    },
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "The Missing Diplomat #1447",
+      "description": "Defeat Dashel Stonefist in Stormwind."
+    },
+    {
+      "time": "By 15:21 CET · official snapshot",
+      "title": "The Missing Diplomat #1247",
+      "description": "Return to Elling Trias with Stonefist’s information."
+    }
+  ],
+  "bookAnchor": "x-dec08-watch"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

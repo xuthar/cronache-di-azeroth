@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796676560,
+  "exportedAt": 1796739719,
   "characters": [
     {
       "id": "xuthar",
@@ -17,23 +17,19 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 339,
+      "questsCompleted": 346,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796676560,
+      "checkedAt": 1796739719,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796676560,
-          "inProgressCount": 13,
-          "completedCount": 339,
+          "snapshotAt": 1796739719,
+          "inProgressCount": 11,
+          "completedCount": 346,
           "inProgress": [
-            {
-              "id": 1244,
-              "name": "The Missing Diplomat"
-            },
             {
               "id": 134,
               "name": "Ogre Thieves"
@@ -43,8 +39,8 @@
               "name": "Crime and Punishment"
             },
             {
-              "id": 181,
-              "name": "Look to the Stars"
+              "id": 1248,
+              "name": "The Missing Diplomat"
             },
             {
               "id": 6981,
@@ -61,10 +57,6 @@
             {
               "id": 2926,
               "name": "Gnogaine"
-            },
-            {
-              "id": 58,
-              "name": "The Night Watch"
             },
             {
               "id": 3765,
@@ -113,6 +105,7 @@
             54,
             56,
             57,
+            58,
             59,
             60,
             61,
@@ -206,6 +199,7 @@
             177,
             178,
             180,
+            181,
             214,
             219,
             221,
@@ -263,7 +257,12 @@
             1241,
             1242,
             1243,
+            1244,
+            1245,
+            1246,
+            1247,
             1274,
+            1447,
             2040,
             2158,
             2745,
@@ -685,6 +684,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 58,
+              "title": "The Night Watch",
+              "area": "Duskwood",
+              "briefing": "The situation in Raven Hill is still grim. The safety of Darkshire is in your hands, Xuthar. I don't have enough Watchers to keep…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 59,
@@ -1524,6 +1532,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 181,
+              "title": "Look to the Stars",
+              "area": "Duskwood",
+              "briefing": "Now there is just one more item needed to complete this device. Cog's blueprint calls for a lens of some sort. The only lens…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 214,
               "title": "Red Silk Bandanas",
               "area": "The Deadmines",
@@ -2037,6 +2054,42 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 1244,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Defias activity? Well, there's always some activity; even if they keep to themselves we consider them a threat. But now that I think about…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 1245,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Whoa, this looks way too complex to be something to just lead you astray. I shouldn't even be looking at this stuff. Take it…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 1246,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Yeah, now that I think about it... Dashel... Dashel something... What was his name? FIST! Dashel Stonefist. They call him Fist in some circles--probably…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 1247,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "So yeah... um... I might know something 'bout that meeting at Addle's Stead. Happened a few weeks back I think. I really didn't have…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 1274,
               "title": "The Missing Diplomat",
               "area": "Stormwind City",
@@ -2044,6 +2097,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 1447,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "Yeah, you're obviously not the smartest priest to come into Stormwind, but you're about to be one of the dumbest to never leave. Have…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 2040,
@@ -3477,8 +3539,16 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1796608414,
+          "newlyObservedCompletedIds": [
+            58,
+            181,
+            1244,
+            1245,
+            1246,
+            1247,
+            1447
+          ],
+          "comparedWithSnapshotAt": 1796676560,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3494,7 +3564,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796676560
+        "profileCheckedAt": 1796739719
       }
     }
   ],

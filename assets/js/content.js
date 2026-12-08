@@ -354,6 +354,19 @@ window.CHRONICLES = {
   ],
   "journal": [
     {
+  "id": "diplomat-2026-12-08",
+  "day": "8",
+  "chapter": "8 December 2026 · The Stars Above a City of Secrets",
+  "title": "The Stars Above a City of Secrets",
+  "zone": "Duskwood · Stormwind",
+  "excerpt": "Seven new completed IDs bring the archive to 346. The Night Watch and Look to the Stars are complete; the diplomatic investigation advances to #1248.",
+  "text": [
+    "Althea’s last assignment and Viktori’s final lens are officially complete.",
+    "The Defias Docket leads from Backus to Trias and Stonefist, then back to Trias. The next stage remains active.",
+    "Six new fictional chapters follow these duties. Current location and exact gameplay times are unconfirmed."
+  ]
+},
+    {
   "id": "worgen-2026-12-07",
   "day": "7",
   "chapter": "7 December 2026 · The Teeth of the Unfinished Night",

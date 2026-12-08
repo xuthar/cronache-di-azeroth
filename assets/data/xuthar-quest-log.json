@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-07",
-  "location": "Duskwood · quest context; current location unknown",
+  "recordedAt": "2026-12-08",
+  "location": "Duskwood · Stormwind quest context; current location unknown",
   "source": "Blizzard Forever EU snapshot; historical player reports and screenshots retained",
-  "scope": "Two new completed IDs, level 30; historical evidence retained. Personal ready-for-turn-in convention remains separate.",
+  "scope": "Seven additional official completion IDs and eleven active; historical evidence retained.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -38,14 +38,6 @@
   ],
   "active": [
     {
-      "id": 1244,
-      "name": "The Missing Diplomat",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=1244"
-    },
-    {
       "id": 134,
       "name": "Ogre Thieves",
       "status": "active",
@@ -62,12 +54,12 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=377"
     },
     {
-      "id": 181,
-      "name": "Look to the Stars",
+      "id": 1248,
+      "name": "The Missing Diplomat",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=181"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1248"
     },
     {
       "id": 6981,
@@ -100,14 +92,6 @@
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=2926"
-    },
-    {
-      "id": 58,
-      "name": "The Night Watch",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=58"
     },
     {
       "id": 3765,
@@ -249,7 +233,7 @@
       "note": "Its subsequent hand-in is not independently confirmed."
     }
   ],
-  "snapshotId": "worgen-20261207",
+  "snapshotId": "diplomat-20261208",
   "previousSnapshot": {
     "snapshotId": "elwynn-20261105-camping-101",
     "location": "Elwynn Forest · 43.1, 65.0 (coordinates visible in screenshot)",
@@ -309,7 +293,7 @@
   },
   "characterLevel": 30,
   "characterLevelSource": "BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-12-07T20:49:20.000Z",
+  "characterLevelRecordedAt": "2026-12-08T14:21:59.000Z",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -1399,6 +1383,90 @@
       "dateOfHandIn": null,
       "objective": "Carry Calor’s letter of recommendation to Jonathan Carevin in Darkshire.",
       "bookChapterId": "x-dec07-letter"
+    },
+    {
+      "id": 58,
+      "name": "The Night Watch",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Defeat twenty Plague Spreaders near the eastern Raven Hill mausoleum and return to Commander Althea Ebonlocke.",
+      "bookChapterId": "x-dec08-watch"
+    },
+    {
+      "id": 181,
+      "name": "Look to the Stars",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover Zzarc’Vul’s monocle for Viktori Prism’Antras to complete his astronomical device.",
+      "bookChapterId": "x-dec08-stars"
+    },
+    {
+      "id": 1244,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover the Defias Docket for Watcher Backus.",
+      "bookChapterId": "x-dec08-docket"
+    },
+    {
+      "id": 1245,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Carry the Defias Docket from Watcher Backus to Elling Trias in Stormwind.",
+      "bookChapterId": "x-dec08-trias"
+    },
+    {
+      "id": 1246,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Follow Trias’s lead and speak with Dashel Stonefist in Stormwind.",
+      "bookChapterId": "x-dec08-stonefist"
+    },
+    {
+      "id": 1447,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Defeat Dashel Stonefist in Stormwind.",
+      "bookChapterId": "x-dec08-stonefist"
+    },
+    {
+      "id": 1247,
+      "name": "The Missing Diplomat",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-08T14:21:59.000Z",
+      "dateOfHandIn": null,
+      "objective": "Return to Elling Trias with Stonefist’s information.",
+      "bookChapterId": "x-dec08-harbor"
     }
   ],
   "travelMilestones": [
@@ -2323,7 +2391,7 @@
       "publishedOnSite": true
     }
   ],
-  "latestReportAt": "2026-12-07T20:49:20.000Z",
+  "latestReportAt": "2026-12-08T14:21:59.000Z",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -2725,7 +2793,7 @@
   ],
   "currentSessionId": "lordaeron-20261203",
   "currentSessionStatus": "two-dungeons-complete",
-  "currentChronicleDate": "2026-12-07",
+  "currentChronicleDate": "2026-12-08",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "stalvan-20261129-level28",
   "lastConfirmedLocation": "The last photograph shows both friends and Broken Tooth in the Ruins of Lordaeron. The completed Heartweaver chain ends in Darkshire. The EU feed supplies no current location.",
@@ -9738,15 +9806,11 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1796676560,
+    "checkedAt": 1796739719,
     "level": 30,
-    "completedCount": 339,
-    "activeCount": 13,
+    "completedCount": 346,
+    "activeCount": 11,
     "active": [
-      {
-        "id": 1244,
-        "name": "The Missing Diplomat"
-      },
       {
         "id": 134,
         "name": "Ogre Thieves"
@@ -9756,8 +9820,8 @@
         "name": "Crime and Punishment"
       },
       {
-        "id": 181,
-        "name": "Look to the Stars"
+        "id": 1248,
+        "name": "The Missing Diplomat"
       },
       {
         "id": 6981,
@@ -9774,10 +9838,6 @@
       {
         "id": 2926,
         "name": "Gnogaine"
-      },
-      {
-        "id": 58,
-        "name": "The Night Watch"
       },
       {
         "id": 3765,
@@ -9797,7 +9857,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "8 December 2026 · The Teeth of the Unfinished Night · Chapters 355–360",
+  "lastEditorialUpdate": "8 December 2026 · The Stars Above a City of Secrets · Chapters 361–366",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -11749,5 +11809,131 @@
     "source": "Blizzard official EU live-blizzard branch",
     "sourceUrl": "https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json",
     "note": "Observed by 7 December 21:49 CET; hand-in times and precise location unconfirmed."
+  },
+  "officialQuestAuditDec08": {
+    "previousPublished": {
+      "checkedAt": 1796676560,
+      "level": 30,
+      "completedCount": 339,
+      "activeCount": 13,
+      "active": [
+        {
+          "id": 1244,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 58,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796739719,
+      "level": 30,
+      "completedCount": 346,
+      "activeCount": 11,
+      "active": [
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 1248,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      58,
+      181,
+      1244,
+      1245,
+      1246,
+      1247,
+      1447
+    ],
+    "source": "Blizzard official EU live-blizzard branch",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/47915747749",
+    "note": "8 December 15:21 CET. Exact hand-in times and current location unknown."
   }
 }

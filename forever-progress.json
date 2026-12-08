@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796739719,
+  "exportedAt": 1796758443,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796739719,
+      "checkedAt": 1796758443,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796739719,
+          "snapshotAt": 1796758443,
           "inProgressCount": 11,
           "completedCount": 346,
           "inProgress": [
@@ -692,7 +692,7 @@
               "briefing": "The situation in Raven Hill is still grim. The safety of Darkshire is in your hands, Xuthar. I don't have enough Watchers to keep…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 59,
@@ -1538,7 +1538,7 @@
               "briefing": "Now there is just one more item needed to complete this device. Cog's blueprint calls for a lens of some sort. The only lens…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 214,
@@ -2060,7 +2060,7 @@
               "briefing": "Defias activity? Well, there's always some activity; even if they keep to themselves we consider them a threat. But now that I think about…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1245,
@@ -2069,7 +2069,7 @@
               "briefing": "Whoa, this looks way too complex to be something to just lead you astray. I shouldn't even be looking at this stuff. Take it…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1246,
@@ -2078,7 +2078,7 @@
               "briefing": "Yeah, now that I think about it... Dashel... Dashel something... What was his name? FIST! Dashel Stonefist. They call him Fist in some circles--probably…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1247,
@@ -2087,7 +2087,7 @@
               "briefing": "So yeah... um... I might know something 'bout that meeting at Addle's Stead. Happened a few weeks back I think. I really didn't have…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1274,
@@ -2105,7 +2105,7 @@
               "briefing": "Yeah, you're obviously not the smartest priest to come into Stormwind, but you're about to be one of the dumbest to never leave. Have…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2040,
@@ -3539,16 +3539,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            58,
-            181,
-            1244,
-            1245,
-            1246,
-            1247,
-            1447
-          ],
-          "comparedWithSnapshotAt": 1796676560,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1796739719,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3564,7 +3556,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796739719
+        "profileCheckedAt": 1796758443
       }
     }
   ],

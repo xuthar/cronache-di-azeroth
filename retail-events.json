@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:52:54.185Z",
+  "updatedAt": "2026-12-08T14:10:12.456Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -22,24 +22,6 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=590"
-    },
-    {
-      "id": "wow-event-592-1795503600000@wowlazymacros.com",
-      "title": "World Quest Bonus Event",
-      "startAt": "2026-11-24T07:00:00.000Z",
-      "endAt": "2026-12-01T06:00:00.000Z",
-      "allDay": false,
-      "category": "Bonus events",
-      "url": "https://www.wowhead.com/event=592"
-    },
-    {
-      "id": "wow-event-662-1795507200000@wowlazymacros.com",
-      "title": "PvP Brawl: Southshore vs. Tarren Mill",
-      "startAt": "2026-11-24T08:00:00.000Z",
-      "endAt": "2026-12-01T08:00:00.000Z",
-      "allDay": false,
-      "category": "PvP",
-      "url": "https://www.wowhead.com/event=662"
     },
     {
       "id": "wow-event-563-1796108400000@wowlazymacros.com",

@@ -976,5 +976,32 @@ plans.push({
 });
 const dec05=plans.find(d=>d.date==='2026-12-05');
 if(dec05){dec05.photo='assets/images/screenshots/WoWScrnShot_120526_194027.webp';dec05.photoCaption='5 December · 19:40:27 · The campfire before the next road · Original Full HD';dec05.stops.splice(3,0,{time:'19:40:27–19:41:28 · supplied photographs',title:'The warmth before Raven Hill',description:'Two photographs preserve an evening gathering beside the tents and campfire. These are 5 December images, presented as the prelude to the following day’s Mor’Ladim story.'});}
+plans.push({
+  "date": "2026-12-07",
+  "day": "Monday, 7 December",
+  "title": "The Teeth of the Unfinished Night",
+  "place": "Duskwood · Darkshire (quest context)",
+  "level": "Level 30",
+  "summary": "Two official completions close Worgen in the Woods: Calor’s Nightbane hunt and his recommendation to Jonathan Carevin. Xuthar reaches level 30, with 339 completed IDs and 13 active quests. Editorial update published 8 December.",
+  "stops": [
+    {
+      "time": "By 21:49 CET · official snapshot",
+      "title": "Worgen in the Woods #222",
+      "description": "For Calor in Darkshire, defeat eight Nightbane Vile Fangs and eight Nightbane Tainted Ones."
+    },
+    {
+      "time": "By 21:49 CET · official snapshot",
+      "title": "Worgen in the Woods #223",
+      "description": "Carry Calor’s letter of recommendation to Jonathan Carevin in Darkshire."
+    },
+    {
+      "time": "21:49 CET · official profile",
+      "title": "The thirtieth step",
+      "description": "Level 30, 339 completed IDs, 13 active. Exact hand-in times and current position are not provided."
+    }
+  ],
+  "bookAnchor": "x-dec07-worgen-road"
+});
+plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

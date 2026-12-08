@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -7306,6 +7306,108 @@
           "caption": "6 December · 15:25:35 · The cemetery beyond the crypt · Original 1920 × 1080"
         },
         {
+          "id": "x-dec07-worgen-road",
+          "title": "Where the Dead Leave Off",
+          "place": "Duskwood · The road after Raven Hill",
+          "paragraphs": [
+            "The trouble with returning from a grave was that the world expected you to resume your place in it. The innkeeper wanted payment, the wet cloak wanted drying, and the people of Darkshire wanted to know whether the road was safe. Xuthar could answer the first two demands. The third was beyond him.",
+            "He had carried a daughter's ring through a cemetery and heard a father's voice where he had expected only the wind. There had been a moment of mercy so complete that it seemed unreasonable for another horror to exist beneath the same sky. Yet the trees still stood between Darkshire and the rest of the world, and the worgen still made their homes among them.",
+            "Calor had not called him back to discuss ghosts. The previous encounters with the Nightbane had convinced the man that Xuthar could face the creatures that had settled near the southern caves and mine. The Vile Fangs and the Tainted Ones were the worst of them, he explained. Even from a distance their fires could be seen through the woods.",
+            "Xuthar listened without taking his gloves off. They were damp at the seams. He knew better now than to judge the size of a danger by the simplicity with which it could be described. Sixteen beasts could be counted on a scrap of paper, but every encounter would have to be survived in its own right.",
+            "Before he went, he thought of Carro and the innumerable occasions on which the hunter had noticed something that a priest, preoccupied with the meaning of things, had failed to see. He could almost hear the familiar practical advice: look at the ground before looking for omens in the sky. Xuthar smiled at the memory and made his preparations.",
+            "The grave of Morgan Ladimore was behind him. That did not mean the story was over. It meant that there was another place where someone needed him."
+          ],
+          "chapter": "Chapter 355 · Where the Dead Leave Off",
+          "kind": "fiction",
+          "sessionDate": "2026-12-07",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec07-bonfires",
+          "title": "Fires That Were Not Hearths",
+          "place": "Southern Duskwood · The Nightbane",
+          "paragraphs": [
+            "The first fire he imagined from Calor’s account looked almost inviting. Beyond the trees a reddish glow moved against the stone, and for an instant his mind supplied a cookpot, a bench and a traveller stretching cold hands toward the flames. Then a shape moved between the trunks, too tall and too quick for the scene he had invented.",
+            "Xuthar had spent many nights looking for a hearth. He had slept beneath canvas, listened to rain on the windows at Lakeshire and shared the warmth of a fire with friends who understood the value of silence. The Nightbane fires borrowed the outward shape of those places. They offered no welcome.",
+            "He watched the edge of the clearing in the imagined stillness of the hunt, waiting for the distinction between his own fear and what the forest was telling him. A branch scraping stone was not a footstep. A brief absence of birdsong was not necessarily a warning. A priest who assigned meaning to every noise would soon be exhausted before the fight began.",
+            "The Vile Fangs were the task Calor had set before him, along with the Tainted Ones. The words sounded like a catalogue of afflictions, but the creatures were solid and dangerous, with strength that no sermon could dissolve. Xuthar had to make room in his thoughts for the blunt requirements of survival.",
+            "He remembered the long road from Northshire, where the wolves had seemed the greatest danger a novice could meet. There was a strange continuity in it: the same need to judge distance, the same thudding heart, the same fragile hope that training would hold when called upon.",
+            "When the shadows drew near, he gathered his will. No grand invocation came to mind. Only a brief, stubborn refusal to let the dark decide the fate of everyone who travelled these roads."
+          ],
+          "chapter": "Chapter 356 · Fires That Were Not Hearths",
+          "kind": "fiction",
+          "sessionDate": "2026-12-07",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec07-sixteen",
+          "title": "The Arithmetic of Fear",
+          "place": "Duskwood · Worgen in the Woods",
+          "paragraphs": [
+            "Eight Vile Fangs. Eight Tainted Ones. Calor's instructions were easy to remember, and Xuthar found that the numbers became a kind of railing for the mind. In a place where fear could expand until it filled the entire forest, a finite duty gave him something to hold.",
+            "He did not confuse the Shadow with courage. The power he had learned to summon could make an enemy hesitate, but it could not teach its wielder why he ought to return to a dangerous place. For that, he had to rely on the quieter convictions he had carried since the abbey.",
+            "In the course of the hunt he imagined the people who might never learn his name: a cart driver whose horse shied at the trees, a woman sent to find a missing relative, a watchman who had worked too many nights in succession. He was not fighting to be thanked by them. He was fighting for the possibility that their journeys might end without a story worth telling.",
+            "The work was ugly, and it was tiring. The very idea of another pair of burning eyes beyond the next stone seemed enough to make him wish for an ordinary afternoon spent beside a lake. He promised himself one, though he knew the promise might have to wait.",
+            "At the end of the task the two counts were complete. What mattered was not the order of the encounters, or the appearance of a particularly heroic moment, but that the duty entrusted to him by Calor had been fulfilled.",
+            "He turned his thoughts toward Darkshire. The woods had not become safe, and the darkness had not lifted. But the road back was a road he had earned, and for a little while the difference was sufficient."
+          ],
+          "chapter": "Chapter 357 · The Arithmetic of Fear",
+          "kind": "fiction",
+          "sessionDate": "2026-12-07",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec07-letter",
+          "title": "A Letter Worth More Than Silver",
+          "place": "Darkshire · Calor’s recommendation",
+          "paragraphs": [
+            "Calor's opinion of the priest had changed. The assignments had grown from tests of his ability into something that looked increasingly like trust. The last hunt proved that Xuthar could take on the most dangerous of the Nightbane against whom Calor had sent him.",
+            "The offer that followed was not a new beast to pursue. It was a letter: a recommendation to Master Carevin, a chance to stand more formally with the people resisting the darkness in Duskwood.",
+            "Xuthar accepted it with the peculiar awkwardness he always felt when a stranger praised him. He had met too many people who possessed greater knowledge than he did and too many whose quiet endurance would never earn them a public commendation. A letter could not measure all of that.",
+            "Still, he understood the significance of what was being offered. At Northshire he had arrived as a name on a list, a novice expected to follow instructions. In Darkshire, after the crypts and the roads and the graves, someone was willing to attach his own judgement to that name and entrust it to another man.",
+            "He pictured the folded paper tucked away beside the ledger, and remembered Sarah's ring. One object had borne a daughter's love, the other a living man's confidence. Both depended on a messenger keeping faith with the person who had handed it over.",
+            "Calor's recommendation was not a crown. It was a small responsibility. Xuthar had learned to value small responsibilities."
+          ],
+          "chapter": "Chapter 358 · A Letter Worth More Than Silver",
+          "kind": "fiction",
+          "sessionDate": "2026-12-07",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec07-carevin",
+          "title": "The Man Behind the Recommendation",
+          "place": "Darkshire · Jonathan Carevin",
+          "paragraphs": [
+            "The delivery to Jonathan Carevin brought the Worgen in the Woods chain to its final recorded stage. After the southern fires and the beasts, it seemed almost extraordinary that the last act of the work should be a conversation.",
+            "Xuthar thought about the Night Watch, about those who kept the roads in the face of threats that could not always be seen. Carevin's struggle against the darkness was another part of that defence. Calor's letter gave the priest a place in the effort, however modest, rather than a reason to consider himself above it.",
+            "He imagined speaking of the hunt without embellishing it. He knew what storytellers could do to a fight, how easily a narrow escape could become a deliberate act of genius and the help of other people could disappear from a splendid account. He had no desire to become that sort of hero.",
+            "The memory of Morgan kept returning. A knight who had once done good had become a terror to the people he had wished to protect. No official recommendation, however deserved, could guarantee what a person would become. Every kindness had to be chosen anew.",
+            "By the time the letter had reached its destination, the chain was finished. Yet the diplomat had not been found, the ogres had not all been dealt with, and the preparations against Morbent Fel remained unfinished. Carevin's recognition was not permission to forget any of them.",
+            "Xuthar left the memory of the meeting beside the other names in his book. There was room for Calor there, and for Jonathan Carevin, and for the people who had entrusted their lives to the endurance of Darkshire."
+          ],
+          "chapter": "Chapter 359 · The Man Behind the Recommendation",
+          "kind": "fiction",
+          "sessionDate": "2026-12-07",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec07-thirty",
+          "title": "Thirty Steps from Northshire",
+          "place": "A pause in the journey · Level thirty",
+          "paragraphs": [
+            "Thirty. He had imagined the number from the first days of the journey, though back then it had been so distant that he had scarcely believed it would ever belong to him. The novice in the abbey had worried about the wolves, about money for training, about how much cloth he could fit into a bag. In some ways those worries seemed wonderfully uncomplicated.",
+            "He had since passed through the prisons of Stormwind, the mines of Westfall and the halls beneath the mountains. With Carro he had travelled into places whose names could unsettle an evening of good company. He had watched Gnomeregan's machinery, the old stones of Lordaeron, and the graves at Raven Hill teach different versions of the same lesson: nothing valuable endured without someone caring for it.",
+            "His thirtieth level did not make him the man he had thought he would become when he began. That was the surprising part. He was more capable, certainly, but also more conscious of the things he could not repair. He could carry Sarah's love to Morgan. He could not give them back the years they had lost.",
+            "He wanted to tell Carro about the milestone. He imagined the hunter receiving the news with a crooked smile and some complaint about the time it had taken, before asking where they were going next. That was one of the comforts of friendship: it made even an achievement into an invitation.",
+            "There were still thirteen official tasks waiting in the account of his journey, though he did not think of the world as thirteen neatly bounded problems. There was the missing diplomat, the watchman's duty, the strange shard, the telescope and the distant questions that other roads would raise.",
+            "He closed his book on the number thirty and left the next page clean. The priest who had once left Northshire hoping to see the world had acquired a different hope. He wanted to see it clearly enough that, wherever his road eventually ended, the people he had met would not have vanished from his memory."
+          ],
+          "chapter": "Chapter 360 · Thirty Steps from Northshire",
+          "kind": "fiction",
+          "sessionDate": "2026-12-07",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -7319,7 +7421,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec06-borrowed-light"
+      "latestChapterId": "x-dec07-worgen-road"
     },
     {
       "id": "thorgar",
@@ -7474,5 +7576,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "6 December 2026 · The Father Beneath the Name · Chapters 335–354"
+  "lastEditorialUpdate": "8 December 2026 · The Teeth of the Unfinished Night · Chapters 355–360"
 }

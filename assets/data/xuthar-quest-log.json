@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-06",
-  "location": "Silverpine Forest · Tirisfal Glades",
-  "source": "Blizzard Forever EU, player report and 48 gameplay screenshots",
-  "scope": "Six new official IDs across five Alliance stages. Both faction flags for the crest are preserved. Questie completions stay in the personal ledger.",
+  "recordedAt": "2026-12-07",
+  "location": "Duskwood · quest context; current location unknown",
+  "source": "Blizzard Forever EU snapshot; historical player reports and screenshots retained",
+  "scope": "Two new completed IDs, level 30; historical evidence retained. Personal ready-for-turn-in convention remains separate.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -37,14 +37,6 @@
     }
   ],
   "active": [
-    {
-      "id": 222,
-      "name": "Worgen in the Woods",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=222"
-    },
     {
       "id": 1244,
       "name": "The Missing Diplomat",
@@ -257,7 +249,7 @@
       "note": "Its subsequent hand-in is not independently confirmed."
     }
   ],
-  "snapshotId": "morladim-20261206",
+  "snapshotId": "worgen-20261207",
   "previousSnapshot": {
     "snapshotId": "elwynn-20261105-camping-101",
     "location": "Elwynn Forest · 43.1, 65.0 (coordinates visible in screenshot)",
@@ -315,9 +307,9 @@
       }
     ]
   },
-  "characterLevel": 29,
+  "characterLevel": 30,
   "characterLevelSource": "BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-12-06T16:51:20Z",
+  "characterLevelRecordedAt": "2026-12-07T20:49:20.000Z",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -1383,6 +1375,30 @@
       "dateOfHandIn": null,
       "objective": "Deliver Elling Trias’ sealed note to Watcher Backus in Duskwood.",
       "bookChapterId": "x-dec06-diplomat"
+    },
+    {
+      "id": 222,
+      "name": "Worgen in the Woods",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-07T20:49:20.000Z",
+      "dateOfHandIn": null,
+      "objective": "For Calor in Darkshire, defeat eight Nightbane Vile Fangs and eight Nightbane Tainted Ones.",
+      "bookChapterId": "x-dec07-sixteen"
+    },
+    {
+      "id": 223,
+      "name": "Worgen in the Woods",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-07T20:49:20.000Z",
+      "dateOfHandIn": null,
+      "objective": "Carry Calor’s letter of recommendation to Jonathan Carevin in Darkshire.",
+      "bookChapterId": "x-dec07-letter"
     }
   ],
   "travelMilestones": [
@@ -2307,7 +2323,7 @@
       "publishedOnSite": true
     }
   ],
-  "latestReportAt": "2026-12-06T16:51:20Z",
+  "latestReportAt": "2026-12-07T20:49:20.000Z",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -2709,7 +2725,7 @@
   ],
   "currentSessionId": "lordaeron-20261203",
   "currentSessionStatus": "two-dungeons-complete",
-  "currentChronicleDate": "2026-12-06",
+  "currentChronicleDate": "2026-12-07",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "stalvan-20261129-level28",
   "lastConfirmedLocation": "The last photograph shows both friends and Broken Tooth in the Ruins of Lordaeron. The completed Heartweaver chain ends in Darkshire. The EU feed supplies no current location.",
@@ -9722,15 +9738,11 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1796575880,
-    "level": 29,
-    "completedCount": 337,
-    "activeCount": 14,
+    "checkedAt": 1796676560,
+    "level": 30,
+    "completedCount": 339,
+    "activeCount": 13,
     "active": [
-      {
-        "id": 222,
-        "name": "Worgen in the Woods"
-      },
       {
         "id": 1244,
         "name": "The Missing Diplomat"
@@ -9785,7 +9797,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "6 December 2026 · Mor’Ladim’s fall and Morgan’s farewell · Level 29 · 337 completed quest IDs · 14 active",
+  "lastEditorialUpdate": "8 December 2026 · The Teeth of the Unfinished Night · Chapters 355–360",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -11604,5 +11616,138 @@
       "Agent Potatoe"
     ],
     "rewardChoiceUnconfirmed": true
+  },
+  "officialQuestAuditDec07": {
+    "previousPublished": {
+      "checkedAt": 1796575880,
+      "level": 29,
+      "completedCount": 337,
+      "activeCount": 14,
+      "active": [
+        {
+          "id": 222,
+          "name": "Worgen in the Woods"
+        },
+        {
+          "id": 1244,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 58,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1796676560,
+      "level": 30,
+      "completedCount": 339,
+      "activeCount": 13,
+      "active": [
+        {
+          "id": 1244,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 134,
+          "name": "Ogre Thieves"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 181,
+          "name": "Look to the Stars"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 58,
+          "name": "The Night Watch"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      222,
+      223
+    ],
+    "source": "Blizzard official EU live-blizzard branch",
+    "sourceUrl": "https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json",
+    "note": "Observed by 7 December 21:49 CET; hand-in times and precise location unconfirmed."
   }
 }

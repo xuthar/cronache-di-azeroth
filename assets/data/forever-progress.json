@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796575880,
+  "exportedAt": 1796676560,
   "characters": [
     {
       "id": "xuthar",
@@ -12,28 +12,24 @@
       "ruleset": "Roleplay",
       "race": "Human",
       "className": "Priest",
-      "level": 29,
+      "level": 30,
       "zone": "",
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 337,
+      "questsCompleted": 339,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796575880,
+      "checkedAt": 1796676560,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796575880,
-          "inProgressCount": 14,
-          "completedCount": 337,
+          "snapshotAt": 1796676560,
+          "inProgressCount": 13,
+          "completedCount": 339,
           "inProgress": [
-            {
-              "id": 222,
-              "name": "Worgen in the Woods"
-            },
             {
               "id": 1244,
               "name": "The Missing Diplomat"
@@ -213,6 +209,8 @@
             214,
             219,
             221,
+            222,
+            223,
             225,
             226,
             227,
@@ -1553,6 +1551,24 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 222,
+              "title": "Worgen in the Woods",
+              "area": "Duskwood",
+              "briefing": "Your previous accomplishments have convinced me that you are ready to take on the toughest worgen infesting the woods. Of the worgen that have…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 223,
+              "title": "Worgen in the Woods",
+              "area": "Duskwood",
+              "briefing": "Here you go, Xuthar. Bring this message to Master Carevin. A few more like you, and we will outnumber the Night Watch! Perhaps then…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
               "id": 225,
               "title": "The Weathered Grave",
               "area": "Duskwood",
@@ -1730,7 +1746,7 @@
               "briefing": "Years ago, the Third Fleet of Kul'Tiras sunk along the coasts of The Wetlands, an expanse of marsh north of the Dwarven kingdom of…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 323,
@@ -2018,7 +2034,7 @@
               "briefing": "Jorgen, you ol' sonuva.... So, that's how it's going to be, huh? All right, I can deal with that. I hope he finds the…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1274,
@@ -3461,11 +3477,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            270,
-            1243
-          ],
-          "comparedWithSnapshotAt": 1796574295,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1796608414,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3473,7 +3486,7 @@
           "secondaryCount": 3
         },
         "equipment": {
-          "equippedCount": 14
+          "equippedCount": 15
         },
         "reputations": {
           "trackedCount": 5
@@ -3481,7 +3494,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796575880
+        "profileCheckedAt": 1796676560
       }
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -787,6 +787,18 @@
       "id": 1243,
       "objective": "Deliver Elling Trias’ sealed note to Watcher Backus in Duskwood.",
       "source": "quest-briefing-and-lore-paraphrase"
+    },
+    {
+      "id": 222,
+      "objective": "For Calor in Darkshire, defeat eight Nightbane Vile Fangs and eight Nightbane Tainted Ones.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://db.icy-veins.com/wow-forever/quests/222"
+    },
+    {
+      "id": 223,
+      "objective": "Carry Calor’s letter of recommendation to Jonathan Carevin in Darkshire.",
+      "source": "Quest briefing paraphrase",
+      "sourceUrl": "https://www.wowhead.com/classic/quest=223/worgen-in-the-woods"
     }
   ],
   "episodes": [
@@ -1908,6 +1920,30 @@
       "teaser": "Deliver Elling Trias’ sealed note to Watcher Backus in Duskwood.",
       "verifiedByBlizzard": true,
       "sourceNote": "Official Forever EU completion observed 6 December 2026. Scene order, dialogue and inner thoughts are original fiction."
+    },
+    {
+      "id": "dec07-worgen-222",
+      "title": "The Arithmetic of Fear",
+      "subtitle": "The Teeth of the Unfinished Night",
+      "questIds": [
+        222
+      ],
+      "bookAnchor": "x-dec07-sixteen",
+      "teaser": "Calor entrusts Xuthar with the most dangerous Nightbane worgen in the southern woods.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 7 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec07-worgen-223",
+      "title": "A Letter Worth More Than Silver",
+      "subtitle": "The Teeth of the Unfinished Night",
+      "questIds": [
+        223
+      ],
+      "bookAnchor": "x-dec07-letter",
+      "teaser": "Calor’s recommendation reaches Jonathan Carevin, closing the four-stage chain.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 7 December 2026; scenes are fictional."
     }
   ],
   "recollections": [

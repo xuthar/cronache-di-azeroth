@@ -354,6 +354,19 @@ window.CHRONICLES = {
   ],
   "journal": [
     {
+  "id": "worgen-2026-12-07",
+  "day": "7",
+  "chapter": "7 December 2026 · The Teeth of the Unfinished Night",
+  "title": "The Teeth of the Unfinished Night",
+  "zone": "Duskwood · Darkshire",
+  "excerpt": "Level 30. The final two Worgen in the Woods stages are complete, bringing the official archive to 339 IDs.",
+  "text": [
+    "Calor’s hunt against the Vile Fangs and Tainted Ones is complete. His recommendation to Jonathan Carevin closes the chain.",
+    "The 7 December 21:49 CET profile confirms level 30 and 13 active quests. The Missing Diplomat and The Night Watch remain open.",
+    "Six new fictional chapters follow the road from Morgan’s grave to Carevin’s recognition. No exact hand-in times or live location are inferred."
+  ]
+},
+    {
       "id": "morladim-2026-12-06",
       "day": "6",
       "chapter": "6 December 2026 · The Father Beneath the Name",

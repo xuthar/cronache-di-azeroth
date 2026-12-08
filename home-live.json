@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-08T08:41:08.581Z"
+    "checkedAt": "2026-12-08T14:10:11.431Z"
   },
   "news": [
+    {
+      "title": "New Azerite-Themed Outdoor Armor Sets in Patch 12.2",
+      "url": "https://www.wowhead.com/news=384108/new-azerite-themed-outdoor-armor-sets-in-patch-12-2",
+      "category": "PTR",
+      "publishedAt": "2026-12-08T14:00:00.000Z"
+    },
     {
       "title": "Save Your UI Now - Blizzard Rolling Back UI of ALL Players on Wednesday, December 9th",
       "url": "https://www.wowhead.com/news=384137/save-your-ui-now-blizzard-rolling-back-ui-of-all-players-on-wednesday-december",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
       "category": "WoW",
       "publishedAt": "2026-12-08T02:37:10.000Z"
-    },
-    {
-      "title": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
-      "url": "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
-      "category": "Forever",
-      "publishedAt": "2026-12-08T01:23:29.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-08T08:41:08.581Z",
-  "generatedAt": "2026-12-08T08:41:08.574Z",
+  "newsUpdatedAt": "2026-12-08T14:10:11.431Z",
+  "generatedAt": "2026-12-08T14:10:11.424Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 08 Dec 2026 02:41:07 -0600",
+  "newsFeedBuiltAt": "Tue, 08 Dec 2026 08:10:07 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

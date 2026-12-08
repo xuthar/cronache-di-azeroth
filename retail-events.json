@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:56:07.336Z",
+  "updatedAt": "2026-12-08T01:52:54.185Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -778,6 +778,24 @@
       "allDay": false,
       "category": "PvP",
       "url": "https://www.wowhead.com/event=663"
+    },
+    {
+      "id": "wow-event-479-1812222060000@wowlazymacros.com",
+      "title": "Darkmoon Faire",
+      "startAt": "2027-06-05T19:01:00.000Z",
+      "endAt": "2027-06-12T18:59:00.000Z",
+      "allDay": false,
+      "category": "World events",
+      "url": "https://www.wowhead.com/event=479"
+    },
+    {
+      "id": "wow-event-642-1812240000000@wowlazymacros.com",
+      "title": "Thousand Boat Bash",
+      "startAt": "2027-06-06T00:00:00.000Z",
+      "endAt": "2027-06-09T00:00:00.000Z",
+      "allDay": false,
+      "category": "World events",
+      "url": "https://www.wowhead.com/event=642"
     }
   ]
 }

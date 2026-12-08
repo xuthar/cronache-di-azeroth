@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-08T14:25:08.291Z"
+    "checkedAt": "2026-12-08T20:56:56.751Z"
   },
   "news": [
     {
-      "title": "New Azerite-Themed Outdoor Armor Sets in Patch 12.2",
-      "url": "https://www.wowhead.com/news=384108/new-azerite-themed-outdoor-armor-sets-in-patch-12-2",
+      "title": "Feedback: Midnight Season 3 Dungeon Testing December 8th",
+      "url": "https://www.wowhead.com/news=384143/feedback-midnight-season-3-dungeon-testing-december-8th",
       "category": "PTR",
-      "publishedAt": "2026-12-08T14:00:00.000Z"
+      "publishedAt": "2026-12-08T20:40:42.000Z"
     },
     {
-      "title": "Save Your UI Now - Blizzard Rolling Back UI of ALL Players on Wednesday, December 9th",
-      "url": "https://www.wowhead.com/news=384137/save-your-ui-now-blizzard-rolling-back-ui-of-all-players-on-wednesday-december",
-      "category": "Live",
-      "publishedAt": "2026-12-08T03:14:43.000Z"
+      "title": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
+      "url": "https://www.wowhead.com/news=384145/blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot",
+      "category": "Forever",
+      "publishedAt": "2026-12-08T19:34:26.000Z"
     },
     {
-      "title": "Omnium Folio Fixed and Talebound Gamepad Support - Midnight Patch 12.1.7 Hotfixes for December 7",
-      "url": "https://www.wowhead.com/news=384136/omnium-folio-fixed-and-talebound-gamepad-support-midnight-patch-12-1-7-hotfixes",
-      "category": "Live",
-      "publishedAt": "2026-12-08T02:51:40.000Z"
-    },
-    {
-      "title": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
-      "url": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
+      "title": "Claim New In-Game Rewards by Viewing Account Stats on Timewalking Battle.net Site",
+      "url": "https://www.wowhead.com/news=384144/claim-new-in-game-rewards-by-viewing-account-stats-on-timewalking-battle-net",
       "category": "WoW",
-      "publishedAt": "2026-12-08T02:37:10.000Z"
+      "publishedAt": "2026-12-08T19:04:36.000Z"
+    },
+    {
+      "title": "Recruit-a Friend-Rewards Return in New $50 USD World of Warcraft Celebration Bundle",
+      "url": "https://www.wowhead.com/news=384142/recruit-a-friend-rewards-return-in-new-world-of-warcraft-celebration-bundle",
+      "category": "Live",
+      "publishedAt": "2026-12-08T18:23:26.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-08T14:25:08.291Z",
-  "generatedAt": "2026-12-08T14:25:08.284Z",
+  "newsUpdatedAt": "2026-12-08T20:56:56.751Z",
+  "generatedAt": "2026-12-08T20:56:56.716Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 08 Dec 2026 08:24:52 -0600",
+  "newsFeedBuiltAt": "Tue, 08 Dec 2026 14:56:55 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

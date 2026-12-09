@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-09T05:36:03.317Z"
+    "checkedAt": "2026-12-09T19:25:12.157Z"
   },
   "news": [
     {
-      "title": "Stormshroud Pants Now Available in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever",
-      "category": "Forever",
-      "publishedAt": "2026-12-09T04:10:38.000Z"
-    },
-    {
-      "title": "Massive Crafting Cost Nerfs in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
-      "category": "Forever",
-      "publishedAt": "2026-12-09T02:53:23.000Z"
-    },
-    {
-      "title": "Another Omnium Folio Fix - Midnight Hotfixes for December 8th",
-      "url": "https://www.wowhead.com/news=384154/another-omnium-folio-fix-midnight-hotfixes-for-december-8th",
+      "title": "EU Players Unable to Loot Items if Main Backpack is Full",
+      "url": "https://www.wowhead.com/news=384164/eu-players-unable-to-loot-items-if-main-backpack-is-full",
       "category": "Live",
-      "publishedAt": "2026-12-09T01:21:13.000Z"
+      "publishedAt": "2026-12-09T19:15:30.000Z"
     },
     {
-      "title": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
-      "url": "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
+      "title": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
+      "url": "https://www.wowhead.com/news=384159/forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit",
       "category": "Forever",
-      "publishedAt": "2026-12-09T01:13:08.000Z"
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "title": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-09T16:30:05.000Z"
+    },
+    {
+      "title": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
+      "url": "https://www.wowhead.com/news=384151/new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
+      "category": "PTR",
+      "publishedAt": "2026-12-09T16:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-09T05:36:03.316Z",
-  "generatedAt": "2026-12-09T05:36:03.112Z",
+  "newsUpdatedAt": "2026-12-09T19:25:12.157Z",
+  "generatedAt": "2026-12-09T19:25:12.148Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 08 Dec 2026 23:35:38 -0600",
+  "newsFeedBuiltAt": "Wed, 09 Dec 2026 13:24:49 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

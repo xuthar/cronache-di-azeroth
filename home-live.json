@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-08T20:56:56.751Z"
+    "checkedAt": "2026-12-09T05:36:03.317Z"
   },
   "news": [
     {
-      "title": "Feedback: Midnight Season 3 Dungeon Testing December 8th",
-      "url": "https://www.wowhead.com/news=384143/feedback-midnight-season-3-dungeon-testing-december-8th",
-      "category": "PTR",
-      "publishedAt": "2026-12-08T20:40:42.000Z"
-    },
-    {
-      "title": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
-      "url": "https://www.wowhead.com/news=384145/blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot",
+      "title": "Stormshroud Pants Now Available in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-08T19:34:26.000Z"
+      "publishedAt": "2026-12-09T04:10:38.000Z"
     },
     {
-      "title": "Claim New In-Game Rewards by Viewing Account Stats on Timewalking Battle.net Site",
-      "url": "https://www.wowhead.com/news=384144/claim-new-in-game-rewards-by-viewing-account-stats-on-timewalking-battle-net",
-      "category": "WoW",
-      "publishedAt": "2026-12-08T19:04:36.000Z"
+      "title": "Massive Crafting Cost Nerfs in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-09T02:53:23.000Z"
     },
     {
-      "title": "Recruit-a Friend-Rewards Return in New $50 USD World of Warcraft Celebration Bundle",
-      "url": "https://www.wowhead.com/news=384142/recruit-a-friend-rewards-return-in-new-world-of-warcraft-celebration-bundle",
+      "title": "Another Omnium Folio Fix - Midnight Hotfixes for December 8th",
+      "url": "https://www.wowhead.com/news=384154/another-omnium-folio-fix-midnight-hotfixes-for-december-8th",
       "category": "Live",
-      "publishedAt": "2026-12-08T18:23:26.000Z"
+      "publishedAt": "2026-12-09T01:21:13.000Z"
+    },
+    {
+      "title": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
+      "url": "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
+      "category": "Forever",
+      "publishedAt": "2026-12-09T01:13:08.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-08T20:56:56.751Z",
-  "generatedAt": "2026-12-08T20:56:56.716Z",
+  "newsUpdatedAt": "2026-12-09T05:36:03.316Z",
+  "generatedAt": "2026-12-09T05:36:03.112Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 08 Dec 2026 14:56:55 -0600",
+  "newsFeedBuiltAt": "Tue, 08 Dec 2026 23:35:38 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

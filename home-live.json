@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-09T19:25:12.157Z"
+    "checkedAt": "2026-12-10T08:33:14.568Z"
   },
   "news": [
     {
-      "title": "EU Players Unable to Loot Items if Main Backpack is Full",
-      "url": "https://www.wowhead.com/news=384164/eu-players-unable-to-loot-items-if-main-backpack-is-full",
+      "title": "Emergency Realm Maintenance Tonight for WoW: Forever",
+      "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-10T05:45:05.000Z"
+    },
+    {
+      "title": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
+      "url": "https://www.wowhead.com/news=384173/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9",
       "category": "Live",
-      "publishedAt": "2026-12-09T19:15:30.000Z"
+      "publishedAt": "2026-12-10T04:34:49.000Z"
     },
     {
-      "title": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
-      "url": "https://www.wowhead.com/news=384159/forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit",
+      "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-09T17:00:00.000Z"
+      "publishedAt": "2026-12-10T03:39:34.000Z"
     },
     {
-      "title": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
+      "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-09T16:30:05.000Z"
-    },
-    {
-      "title": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
-      "url": "https://www.wowhead.com/news=384151/new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
-      "category": "PTR",
-      "publishedAt": "2026-12-09T16:00:00.000Z"
+      "publishedAt": "2026-12-10T03:20:45.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-09T19:25:12.157Z",
-  "generatedAt": "2026-12-09T19:25:12.148Z",
+  "newsUpdatedAt": "2026-12-10T08:33:14.568Z",
+  "generatedAt": "2026-12-10T08:33:14.403Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Wed, 09 Dec 2026 13:24:49 -0600",
+  "newsFeedBuiltAt": "Thu, 10 Dec 2026 02:33:14 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

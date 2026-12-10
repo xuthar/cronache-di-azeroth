@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:43:06.231Z",
+  "updatedAt": "2026-12-10T14:20:23.136Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -778,6 +778,24 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=642"
+    },
+    {
+      "id": "wow-event-561-1812441600000@wowlazymacros.com",
+      "title": "Arena Skirmish Bonus Event",
+      "startAt": "2027-06-08T08:00:00.000Z",
+      "endAt": "2027-06-15T07:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=561"
+    },
+    {
+      "id": "wow-event-1240-1812445200000@wowlazymacros.com",
+      "title": "PvP Brawl: Deepwind Dunk",
+      "startAt": "2027-06-08T09:00:00.000Z",
+      "endAt": "2027-06-15T09:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=1240"
     }
   ]
 }

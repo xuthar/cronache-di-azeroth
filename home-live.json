@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-10T08:33:14.568Z"
+    "checkedAt": "2026-12-11T01:58:15.487Z"
   },
   "news": [
     {
-      "title": "Emergency Realm Maintenance Tonight for WoW: Forever",
-      "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+      "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+      "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
       "category": "Forever",
-      "publishedAt": "2026-12-10T05:45:05.000Z"
+      "publishedAt": "2026-12-10T23:22:52.000Z"
     },
     {
-      "title": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
-      "url": "https://www.wowhead.com/news=384173/talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-december-9",
-      "category": "Live",
-      "publishedAt": "2026-12-10T04:34:49.000Z"
+      "title": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
+      "url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
+      "category": "Forever",
+      "publishedAt": "2026-12-10T22:29:54.000Z"
     },
     {
-      "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
+      "title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
+      "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
       "category": "Forever",
-      "publishedAt": "2026-12-10T03:39:34.000Z"
+      "publishedAt": "2026-12-10T21:43:28.000Z"
     },
     {
-      "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
+      "title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
+      "url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
       "category": "Forever",
-      "publishedAt": "2026-12-10T03:20:45.000Z"
+      "publishedAt": "2026-12-10T19:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-10T08:33:14.568Z",
-  "generatedAt": "2026-12-10T08:33:14.403Z",
+  "newsUpdatedAt": "2026-12-11T01:58:15.486Z",
+  "generatedAt": "2026-12-11T01:58:15.304Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 10 Dec 2026 02:33:14 -0600",
+  "newsFeedBuiltAt": "Thu, 10 Dec 2026 19:58:00 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

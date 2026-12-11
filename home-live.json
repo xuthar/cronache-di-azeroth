@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-11T01:58:15.487Z"
+    "checkedAt": "2026-12-11T18:00:08.580Z"
   },
   "news": [
     {
-      "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
-      "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+      "title": "Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever",
+      "url": "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
       "category": "Forever",
-      "publishedAt": "2026-12-10T23:22:52.000Z"
+      "publishedAt": "2026-12-11T17:56:44.000Z"
     },
     {
-      "title": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
-      "url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
-      "category": "Forever",
-      "publishedAt": "2026-12-10T22:29:54.000Z"
+      "title": "New Reusable Augment in Patch 12.2 Costs 100k Gold",
+      "url": "https://www.wowhead.com/news=384162/new-reusable-augment-in-patch-12-2-costs-100k-gold",
+      "category": "PTR",
+      "publishedAt": "2026-12-11T16:00:00.000Z"
     },
     {
-      "title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
-      "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
-      "category": "Forever",
-      "publishedAt": "2026-12-10T21:43:28.000Z"
+      "title": "Text to Speech Now Playing Through Dialogue Sound Channel in Patch 12.1.7",
+      "url": "https://www.wowhead.com/news=384195/text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12-1-7",
+      "category": "Live",
+      "publishedAt": "2026-12-11T14:48:43.000Z"
     },
     {
-      "title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
-      "url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
+      "title": "New Level 60 Only Zone Content Coming in Future Patch",
+      "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
       "category": "Forever",
-      "publishedAt": "2026-12-10T19:00:00.000Z"
+      "publishedAt": "2026-12-11T14:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-11T01:58:15.486Z",
-  "generatedAt": "2026-12-11T01:58:15.304Z",
+  "newsUpdatedAt": "2026-12-11T18:00:08.580Z",
+  "generatedAt": "2026-12-11T18:00:08.570Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 10 Dec 2026 19:58:00 -0600",
+  "newsFeedBuiltAt": "Fri, 11 Dec 2026 12:00:04 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

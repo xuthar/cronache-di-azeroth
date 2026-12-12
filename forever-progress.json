@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797084848,
+  "exportedAt": 1797116929,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797084848,
+      "checkedAt": 1797116929,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797084848,
+          "snapshotAt": 1797116929,
           "inProgressCount": 12,
           "completedCount": 352,
           "inProgress": [
@@ -1251,7 +1251,7 @@
               "briefing": "A few weeks ago I was picking herbs far from my house, and a band of ogres attacked me! I ran, and I was…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 135,
@@ -1431,7 +1431,7 @@
               "briefing": "Take this note to Ello Ebonlocke, the Mayor of Darkshire. He and I are old friends...and when he reads it and discovers what you…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 163,
@@ -1746,7 +1746,7 @@
               "briefing": "Take the note you gave me to Sirra Von'Indi. He's very learned in languages and ancient arts - if anyone here can translate this…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 252,
@@ -1755,7 +1755,7 @@
               "briefing": "Oh my! If what is written on this note is true, then Abercrombie's done something...unspeakable. You better bring the translated note back to Ello.…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 253,
@@ -1764,7 +1764,7 @@
               "briefing": "The Embalmer is a name told in one of our children's stories. He was a kindly alchemist, driven mad by the death of his…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 262,
@@ -2043,7 +2043,7 @@
               "briefing": "I'm almost finished translating that note. If you come back in a few moments I should be done.",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 434,
@@ -3603,15 +3603,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            134,
-            160,
-            251,
-            252,
-            253,
-            401
-          ],
-          "comparedWithSnapshotAt": 1797035615,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1797084848,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3627,7 +3620,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1797084848
+        "profileCheckedAt": 1797116929
       }
     }
   ],

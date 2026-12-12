@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-11T18:00:08.580Z"
+    "checkedAt": "2026-12-12T09:26:17.852Z"
   },
   "news": [
     {
-      "title": "Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever",
-      "url": "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
+      "title": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
+      "url": "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-11T17:56:44.000Z"
+      "publishedAt": "2026-12-12T05:56:26.000Z"
     },
     {
-      "title": "New Reusable Augment in Patch 12.2 Costs 100k Gold",
-      "url": "https://www.wowhead.com/news=384162/new-reusable-augment-in-patch-12-2-costs-100k-gold",
-      "category": "PTR",
-      "publishedAt": "2026-12-11T16:00:00.000Z"
-    },
-    {
-      "title": "Text to Speech Now Playing Through Dialogue Sound Channel in Patch 12.1.7",
-      "url": "https://www.wowhead.com/news=384195/text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12-1-7",
+      "title": "More Talebound Nerfs on Normal Difficulty - Patch 12.1.7 Hotfixes for December 11th",
+      "url": "https://www.wowhead.com/news=384204/more-talebound-nerfs-on-normal-difficulty-patch-12-1-7-hotfixes-for-december",
       "category": "Live",
-      "publishedAt": "2026-12-11T14:48:43.000Z"
+      "publishedAt": "2026-12-12T02:29:25.000Z"
     },
     {
-      "title": "New Level 60 Only Zone Content Coming in Future Patch",
-      "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
+      "title": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
+      "url": "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
       "category": "Forever",
-      "publishedAt": "2026-12-11T14:00:00.000Z"
+      "publishedAt": "2026-12-12T02:24:00.000Z"
+    },
+    {
+      "title": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
+      "url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
+      "category": "Forever",
+      "publishedAt": "2026-12-12T01:37:25.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-11T18:00:08.580Z",
-  "generatedAt": "2026-12-11T18:00:08.570Z",
+  "newsUpdatedAt": "2026-12-12T09:26:17.852Z",
+  "generatedAt": "2026-12-12T09:26:17.645Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 11 Dec 2026 12:00:04 -0600",
+  "newsFeedBuiltAt": "Sat, 12 Dec 2026 03:26:17 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

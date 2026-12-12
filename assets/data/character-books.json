@@ -7731,6 +7731,51 @@
           "maxParagraphsPerLeaf": 4
         },
         {
+          "id": "x-dec12-canal-moon",
+          "title": "A Hook Full of Moonlight",
+          "place": "Stormwind · The canals by lamplight",
+          "paragraphs": [
+            "By the time Xuthar reached the canal, the baker on the corner had turned his loaves cut-side down and gone upstairs. Flour still whitened the step. Somewhere over the water a shutter needed oil; the wind moved it a finger's breadth each time and the hinge complained. He set his rod across his knees, opened the tin of worms and discovered that he had forgotten to bring anything to wipe his hands on.",
+            "The first cast struck the stone lip of the opposite bank. The second landed where the moon lay in the water, a pale oval between the trembling reflections of two lamps. The float took its place there. With the staff beside him and his sleeves rolled back, he could have been anyone waiting for a fish to bite. He had missed that particular freedom.",
+            "An hour passed. He caught a small perch with a torn fin, wet his palms and lowered it back. It stayed in the hollow of his hands until he opened them all the way. Then it was gone. He baited the hook again and watched the lamplight gather on the side of the float.",
+            "A leaf drifted past him towards the bridge. The float went the other way. It stopped beneath a shuttered window, tugged twice, and began to travel towards the stone steps on the far bank. Xuthar raised the rod a little. For an instant he had the very ordinary sensation that somebody on the other end was waiting for him to put it down."
+          ],
+          "chapter": "Chapter 380 · A Hook Full of Moonlight",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
+          "id": "x-dec12-canal-lantern",
+          "title": "The Lamp on the Lower Step",
+          "place": "Stormwind · Beneath a canal bridge",
+          "paragraphs": [
+            "He reeled in enough line to cross the bridge. On the other side, four steps led from the quay into the water. A brass lantern stood on the lowest dry tread. It was lit, though the wick lay curled in an empty cup. A watchman sat a step above it, peeling an apple with the attention of a man who had nearly finished the day's work.",
+            "“Has someone left that burning?” Xuthar asked. The watchman looked where he pointed. “There used to be a lamp on the lower step,” he said. “Someone stole it last autumn.” He offered Xuthar half the apple and went on towards the bridge. Xuthar could hear him eating it until his boots reached the middle of the span.",
+            "The line snagged. Xuthar worked it free with the heel of his boot and brought up a small copper tag, green around the holes where it had once been sewn to something. He held it close to the lantern. TESSA, someone had punched into it, with the last letter cramped against the edge. He knew the care it took to judge that spacing badly: he had done the same thing with the lettering on his first travelling case.",
+            "“Tessa,” he said aloud. Across the canal, one of the dark windows opened. A woman shook crumbs from a cloth and drew it back inside. That alone would have explained the movement he had seen; it did nothing to explain why the lantern at his feet went out at the sound of the name."
+          ],
+          "chapter": "Chapter 381 · The Lamp on the Lower Step",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
+          "id": "x-dec12-canal-name",
+          "title": "What He Left on the Stone",
+          "place": "Stormwind · The last cast",
+          "paragraphs": [
+            "He put the copper tag on the dry step where the lantern had stood. It might have come from a lost satchel, or from the collar of somebody's ill-tempered cat. There was no reason to carry it away under the care of a priest. A person looking for it would come to the canal before they thought to look in his pockets.",
+            "Xuthar sat down and cast once more. The hook slipped through a yellow stitch of lamplight. He ate his half of the apple, found a bruise in the flesh and cut it out with his thumbnail. The moon had climbed above the roofline now, leaving a little room between its reflection and the lights the city put out for its own people.",
+            "He did not see the tag taken. He heard a scrape on stone, and when he turned, there was a brass button in its place. At first he thought it had fallen from a guardsman's coat. Then he noticed the loop of blue thread still caught in the shank. His own cuff had been missing just such a button since Raven Hill. He laid it against the cloth. The colour was a near enough match to trouble him.",
+            "At the bridge he stopped and took out his book. He wrote the name once, at the end of the day's entry, with room after it in case he ever learned whose it was. Then he headed for the inn to mend his cuff. Far behind him a fish broke the surface, and he knew the sound well enough by then to keep walking."
+          ],
+          "chapter": "Chapter 382 · What He Left on the Stone",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -7899,5 +7944,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "12 December 2026 · The Heart That Would Not Die · Chapters 367–379"
+  "lastEditorialUpdate": "12 December 2026 · A Hook Full of Moonlight · Chapters 380–382"
 }

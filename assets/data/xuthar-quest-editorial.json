@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -424,11 +424,6 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=164/deliveries-to-sven"
     },
     {
-      "id": 165,
-      "objective": "Check on Abercrombie near Raven Hill Cemetery.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=165/the-hermit"
-    },
-    {
       "id": 377,
       "objective": "Obtain the Hand of Dextren Ward in the Stormwind Stockade for Millstipe.",
       "sourceUrl": "https://www.wowhead.com/forever/quest=377/crime-and-punishment"
@@ -449,11 +444,6 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=93/dusky-crab-cakes"
     },
     {
-      "id": 148,
-      "objective": "Speak with Madame Eva about Ghost Hair Thread for Abercrombie.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=148/supplies-from-darkshire"
-    },
-    {
       "id": 226,
       "objective": "Defeat twelve Starving Dire Wolves and eight Rabid Dire Wolves for Lars at Sven’s camp.",
       "sourceUrl": "https://www.wowhead.com/forever/quest=226/wolves-at-our-heels"
@@ -464,11 +454,6 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=96137"
     },
     {
-      "id": 149,
-      "objective": "Take the Spectral Comb to Blind Mary south of Darkshire.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=149/ghost-hair-thread"
-    },
-    {
       "id": 95,
       "objective": "Investigate the disturbed soil behind the stump at Sven’s former farm. His camp is the next lead.",
       "sourceUrl": "https://www.wowhead.com/forever/quest=95"
@@ -477,31 +462,6 @@
       "id": 240,
       "objective": "Take the prepared Dusky Crab Cakes back to Jitters in Raven Hill.",
       "sourceUrl": "https://www.wowhead.com/forever/quest=240/return-to-jitters"
-    },
-    {
-      "id": 154,
-      "objective": "Resolve the spectral comb commission associated with Blind Mary's distress.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=154/return-the-comb"
-    },
-    {
-      "id": 157,
-      "objective": "Deliver the ghostly thread, a material associated with spirit-binding and unusual magic.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=157/deliver-the-thread"
-    },
-    {
-      "id": 158,
-      "objective": "Obtain Zombie Juice requested by the hermit; Tavernkeep Smitts at the Scarlet Raven Tavern is the lead.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=158/zombie-juice"
-    },
-    {
-      "id": 156,
-      "objective": "Collect eight Rot Blossoms from skeletal enemies for Tavernkeep Smitts, who needs them to make Zombie Juice.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=156"
-    },
-    {
-      "id": 159,
-      "objective": "Deliver Smitts’s sealed Zombie Juice to Abercrombie at his shack near Raven Hill.",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=159"
     },
     {
       "id": 68,
@@ -836,6 +796,96 @@
       "objective": "Return to Elling Trias with Stonefist’s information.",
       "source": "Forever quest database paraphrase",
       "sourceUrl": "https://questing.wiki/wow-forever/quests/1247/"
+    },
+    {
+      "id": 165,
+      "objective": "Elaine Carevin sends Xuthar to check on Abercrombie near Raven Hill.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/165/"
+    },
+    {
+      "id": 148,
+      "objective": "Ask Madame Eva about the special thread requested by the hermit.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/148/"
+    },
+    {
+      "id": 149,
+      "objective": "Bring Madame Eva’s spectral comb to Blind Mary.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/149/"
+    },
+    {
+      "id": 154,
+      "objective": "Return the comb bearing the spirit’s hair to Madame Eva.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/154/"
+    },
+    {
+      "id": 157,
+      "objective": "Take the prepared ghost hair thread to Abercrombie.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/157/"
+    },
+    {
+      "id": 158,
+      "objective": "Ask Tavernkeep Smitts for the hermit’s unusual drink.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/158/"
+    },
+    {
+      "id": 156,
+      "objective": "Gather eight rot blossoms from skeletal undead for Smitts.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/156/"
+    },
+    {
+      "id": 159,
+      "objective": "Deliver the prepared bottle to the hermit.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/159/"
+    },
+    {
+      "id": 133,
+      "objective": "Bring seven ghoul ribs to Abercrombie for the protective effigy he claims to need.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/133/"
+    },
+    {
+      "id": 134,
+      "objective": "Recover Abercrombie’s stolen crate from the southern ogre mound and return it to him.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/134/"
+    },
+    {
+      "id": 160,
+      "objective": "Carry the hermit’s letter to Lord Ello Ebonlocke in Darkshire.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/160/"
+    },
+    {
+      "id": 251,
+      "objective": "Bring the mayor’s unreadable letter to Sirra Von’Indi for interpretation.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/251/"
+    },
+    {
+      "id": 401,
+      "objective": "Allow Sirra to finish his translation and obtain the result.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/401/"
+    },
+    {
+      "id": 252,
+      "objective": "Return the translated letter to Ello so he can understand the threat.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/252/"
+    },
+    {
+      "id": 253,
+      "objective": "Find Eliza at her grave, recover the Embalmer’s Heart and deliver it to Ello.",
+      "source": "Forever quest database paraphrase",
+      "sourceUrl": "https://questing.wiki/wow-forever/quests/253/"
     }
   ],
   "episodes": [
@@ -2065,6 +2115,78 @@
       "teaser": "Return to Elling Trias with Stonefist’s information.",
       "verifiedByBlizzard": true,
       "sourceNote": "Official Forever EU completion observed 8 December 2026; scenes are fictional."
+    },
+    {
+      "id": "dec12-134",
+      "title": "Ogre Thieves",
+      "subtitle": "The Heart That Would Not Die",
+      "questIds": [
+        134
+      ],
+      "bookAnchor": "x-dec12-crate",
+      "teaser": "Recover Abercrombie’s stolen crate from the southern ogre mound and return it to him.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec12-160",
+      "title": "Note to the Mayor",
+      "subtitle": "The Heart That Would Not Die",
+      "questIds": [
+        160
+      ],
+      "bookAnchor": "x-dec12-letter",
+      "teaser": "Carry the hermit’s letter to Lord Ello Ebonlocke in Darkshire.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec12-251",
+      "title": "Translate Abercrombie's Note",
+      "subtitle": "The Heart That Would Not Die",
+      "questIds": [
+        251
+      ],
+      "bookAnchor": "x-dec12-sirra",
+      "teaser": "Bring the mayor’s unreadable letter to Sirra Von’Indi for interpretation.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec12-401",
+      "title": "Wait for Sirra to Finish",
+      "subtitle": "The Heart That Would Not Die",
+      "questIds": [
+        401
+      ],
+      "bookAnchor": "x-dec12-sirra",
+      "teaser": "Allow Sirra to finish his translation and obtain the result.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec12-252",
+      "title": "Translation to Ello",
+      "subtitle": "The Heart That Would Not Die",
+      "questIds": [
+        252
+      ],
+      "bookAnchor": "x-dec12-revelation",
+      "teaser": "Return the translated letter to Ello so he can understand the threat.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec12-253",
+      "title": "Bride of the Embalmer",
+      "subtitle": "The Heart That Would Not Die",
+      "questIds": [
+        253
+      ],
+      "bookAnchor": "x-dec12-eliza",
+      "teaser": "Find Eliza at her grave, recover the Embalmer’s Heart and deliver it to Ello.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
     }
   ],
   "recollections": [

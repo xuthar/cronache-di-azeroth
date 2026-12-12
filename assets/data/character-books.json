@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -7510,6 +7510,227 @@
           "maxParagraphsPerLeaf": 4
         },
         {
+          "id": "x-dec12-heart-prologue",
+          "title": "The Kindly Man at the Edge of the World",
+          "place": "Duskwood · Memory of the first errand",
+          "paragraphs": [
+            "Long before Xuthar knew the name of the Embalmer, he knew the shape of the path leading to Abercrombie’s door. It wound through trees that seemed to lean away from the little dwelling, as though even the forest disliked the company of a man who had chosen to live so close to the graves.",
+            "Elaine Carevin had spoken of him with the ordinary concern one feels for a neighbour who has ceased to visit. An old man living outside Darkshire might have fallen ill, or found the journey too difficult. There had been no reason then to suspect that the person who needed help would make help dangerous.",
+            "In those first days Xuthar had believed that the intentions of a task could be read from its beginning. He had brought messages to strangers, chased away beasts and carried burdens that other people could no longer manage. There was a quiet happiness in the exchange of trust that made such duties possible.",
+            "He remembered the hermit's voice. It did not sound like the voice of a monster. It was the voice of a person who lived alone and understood the usefulness of a complaint. The request for supplies was perfectly adapted to the sort of priest Xuthar hoped to become.",
+            "Now, after Morgan Ladimore and the daughter who had waited for him, that meeting returned with a different significance. He wished he could walk the path again as the man he had become. Perhaps he would have seen something. But no amount of wisdom acquired afterwards could be sent back along the road.",
+            "The only thing a witness could do with the past was to tell it without removing the parts that made him ashamed."
+          ],
+          "chapter": "Chapter 367 · The Kindly Man at the Edge of the World",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-thread",
+          "title": "A Comb for the Forgotten",
+          "place": "Darkshire · Madame Eva and Blind Mary",
+          "paragraphs": [
+            "Madame Eva’s request had sent him in search of a woman who possessed almost nothing the living could value. Blind Mary remained in the ruins of a farmhouse, bound to a sorrow whose details the passing years had not made easier to understand.",
+            "He carried the spectral comb there as one carries a harmless instrument. In the memory of that visit, the most terrible thing was not a spell or a movement in the shadows. It was the distress of a woman reminded of the appearance she had once possessed, and of a life from which she had become estranged.",
+            "Xuthar had encountered the restless dead before, but the meeting unsettled him. A person could be driven into terror by a thing that would have looked like a kindness to anybody who did not know her history.",
+            "The work that followed seemed small: a comb returned to Madame Eva, an unusual thread made ready, a package for a hermit who said he needed help. He had not yet learned what the thread would become part of.",
+            "After the truth about Abercrombie reached Darkshire, Xuthar remembered Mary with particular tenderness. She had been made useful to a design she could not have understood. He wondered how often the sorrows of people without defenders became materials for the ambitions of those who possessed power.",
+            "He could not undo that visit. But he could refuse to remember it merely as another errand. Mary had been a person before she was the answer to somebody's request."
+          ],
+          "chapter": "Chapter 368 · A Comb for the Forgotten",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-mary",
+          "title": "The Thread That Bound the Dead",
+          "place": "Raven Hill · The first pieces of a terrible design",
+          "paragraphs": [
+            "The thread had seemed almost weightless. Xuthar remembered taking care not to lose it among the ordinary cloth he carried for his tailoring. There was an unsettling familiarity in a material that resembled the means by which he repaired sleeves and made useful garments, yet belonged to a wholly different craft.",
+            "Abercrombie had spoken of its remarkable properties as a collector might speak of a rare herb, and Xuthar had listened. The priest's curiosity had always been one of the ways in which the world drew him beyond the safety of a familiar road.",
+            "At the time, the peculiarities of the hermit's interests had not seemed sufficient reason to refuse him assistance. Duskwood was full of people whose lives would have looked extraordinary anywhere else. How was one to distinguish the eccentricities of a solitary man from the preparations of a dangerous one?",
+            "Later the answer would seem intolerably simple, because later all the pieces would lie next to one another. Before that moment they had been separate objects, separate walks, separate requests.",
+            "He had learned from his own profession that a seam was made by joining small things. One stitch could not reveal the shape of the garment. The person who had chosen the pattern could already see it, however, while the person carrying the thread saw only thread."
+          ],
+          "chapter": "Chapter 369 · The Thread That Bound the Dead",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-juice",
+          "title": "The Bottle from the Scarlet Raven",
+          "place": "Darkshire · Zombie Juice",
+          "paragraphs": [
+            "Tavernkeep Smitts belonged to the world of ordinary necessities. He understood the thirst of travellers and the importance of a room where a person could sit without watching the road. It was a comfort to deal with someone whose work had not been made mysterious by the forest.",
+            "The liquor requested by Abercrombie required rot blossoms, strange flowers associated with the skeletal dead. Xuthar had brought the ingredients to the tavernkeeper, received the prepared bottle and carried it back to the hermit.",
+            "Nothing in the warmth of the tavern suggested the use to which those supplies might be put. A person could prepare a bottle in good faith while another waited in a remote dwelling for the means to accomplish something quite different.",
+            "He thought of the campfires he had shared with Carro. There were few pleasures he valued more than sitting with someone who did not need to be entertained, with the work of the day finished and the warmth of a fire sufficient for the evening. Trust had made those hours possible.",
+            "That was precisely what made Abercrombie's deception so repellent. It drew upon the same ordinary decency that allowed people to live together. Xuthar would not let the Embalmer transform every hearth, every drink and every act of generosity in Duskwood into an object of suspicion."
+          ],
+          "chapter": "Chapter 370 · The Bottle from the Scarlet Raven",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-bones",
+          "title": "Seven Ribs and a Prayer",
+          "place": "Duskwood · Ghoulish Effigy",
+          "paragraphs": [
+            "The hermit's next explanation had concerned protection. Living so far from Darkshire, surrounded by the walking dead, he claimed to need the means of keeping them away. Seven ribs from ghouls would serve that purpose, or so Xuthar had been led to believe.",
+            "The collection had not been pleasant. There was a point at which the language of priesthood seemed inadequate beside the physical reality of the dead. Xuthar had learned to perform necessary duties without taking pleasure in them, but he had never become comfortable with treating a body as an inventory of useful parts.",
+            "Now the earlier request had acquired an uglier meaning. The objects were part of the preparations of a man whose understanding of life and death had departed from anything the priest could accept.",
+            "He sat with the memory rather than trying to disguise it. He had been deceived. That fact did not make him the author of the hermit's design, but neither did it erase the journeys he had made in its service.",
+            "He wondered what he would tell a young priest who came to him with a similar burden. Certainly not that the world required him to know every hidden intention before offering help; nobody could live under such a demand. He would tell him to pay attention when the pattern of requests began to contradict their stated purpose.",
+            "The thought did not absolve him. It gave him something more useful than absolution: a way of carrying the lesson into another encounter, another village, another day."
+          ],
+          "chapter": "Chapter 371 · Seven Ribs and a Prayer",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-crate",
+          "title": "The Crate Beneath the Ogre Hill",
+          "place": "Southern Duskwood · Ogre Thieves",
+          "paragraphs": [
+            "By the time Abercrombie told him about the stolen crate, the old man's requests had become familiar enough that Xuthar could imagine the road before the conversation was finished. Ogres had attacked him, he said. The thieves had returned to their mound in the south, taking what belonged to him.",
+            "The assignment seemed more straightforward than the earlier ones. A stolen possession, a place where it might be recovered, an owner waiting for its return. Xuthar had dealt with ogres before and knew the danger concealed by their apparently clumsy movements.",
+            "Recovering the crate meant completing the last material errand in a long series of services to the hermit. He had not known that it would also bring him to the edge of a revelation.",
+            "There was something almost insulting about the ordinariness of the object. A crate could hold food, tools, clothing or the belongings of a person travelling to a new home. Its outward appearance gave no reliable account of its contents or of the intention of the man who wanted it.",
+            "When he brought it back, the hermit had another task for him. This time there would be no collecting of materials. He was to carry a letter to the mayor of Darkshire.",
+            "Xuthar had carried many letters in his life. Some had brought people together. Some had opened investigations. He had come to think of himself as someone who could be trusted with what passed between one person and another. That confidence was about to become the last instrument in Abercrombie's deception."
+          ],
+          "chapter": "Chapter 372 · The Crate Beneath the Ogre Hill",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-letter",
+          "title": "The Message for Lord Ello",
+          "place": "Darkshire · Note to the Mayor",
+          "paragraphs": [
+            "The letter weighed almost nothing. Abercrombie had invoked an acquaintance with Ello Ebonlocke and spoken as though the mayor ought to know what Xuthar had done for him. There was an air of recognition about the errand, a suggestion that the long journeys were finally being brought to the attention of someone who mattered.",
+            "The priest had no reason to object to recognition, though he had learned not to make it the object of his work. If the mayor could be made aware of an isolated citizen's needs, perhaps the old man would no longer require so many dangerous journeys from strangers.",
+            "At Darkshire, Ello examined the message and found that it could not be understood in the ordinary way. Whatever the hermit intended to communicate, he had not chosen the language in which a neighbour might offer thanks.",
+            "That small failure of understanding changed the atmosphere of the memory. The letter ceased to be a reward for completed duties. It became something that required explanation. Ello turned to the knowledge of Sirra Von'Indi, whose learning had already helped Xuthar to understand the history of Morgan Ladimore.",
+            "Xuthar remembered the other investigation, still unfinished, into the missing diplomat. The Defias Docket had passed through hands that could make sense of connections hidden from him. Once again he was entrusted with paper whose significance belonged to another person's knowledge.",
+            "He had never disliked being a messenger. There was honour in delivering something faithfully. But he began to wonder whether fidelity to a task could sometimes require a person to question the man who had set it."
+          ],
+          "chapter": "Chapter 373 · The Message for Lord Ello",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-sirra",
+          "title": "The Scholar’s Long Silence",
+          "place": "Darkshire · Translation and waiting",
+          "paragraphs": [
+            "Sirra's work required time. It was a curious sensation to have spent so much of the journey moving through danger only to find that the next essential act was waiting. Xuthar had learned patience beside fishing waters and at the bedsides of injured people; this waiting was different.",
+            "He imagined the scholar turning the letter towards the light, pausing over signs whose meaning could not be found in their immediate appearance. The room was full of the ordinary sounds of work: paper, a moving chair, a pen laid aside and taken up again.",
+            "While the translation proceeded, Xuthar remembered the account Sirra had given him of Morgan's life. Knowledge had transformed a nameless terror into a man whose history could be understood. He had hoped that learning the meaning of Abercrombie's message would produce another such change.",
+            "Instead, the message revealed a threat. The language had been concealing something more terrible than the priest's earlier encounters had prepared him to expect. Sirra's alarm gave the old errands a new and dreadful coherence.",
+            "There was a certain humiliation in discovering that other people's understanding had been necessary to show him what he himself had helped to bring about. Xuthar had wanted to believe that experience would make him less easily misled. It had made him stronger, but strength and understanding were not the same thing.",
+            "Sirra's finished work had to go back to Ello. This time there was no comforting belief that the message would be received with thanks."
+          ],
+          "chapter": "Chapter 374 · The Scholar’s Long Silence",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-revelation",
+          "title": "The Mayor and the Name in the Dark",
+          "place": "Darkshire · The Embalmer revealed",
+          "paragraphs": [
+            "Ello Ebonlocke knew the name from stories told to children. There had been a man once, an alchemist whose learning had been used for good, and a wife named Eliza. Her death had made the prospect of a life without her intolerable to him.",
+            "The horror of what followed belonged to the choice he had made in that grief. Through forbidden magic he had transferred his own heart into his dead wife's body. Eliza had returned to a kind of existence that brought hunger rather than restoration, and the man who loved her had kept her beneath the earth.",
+            "Xuthar had thought, after Morgan, that he understood something of the ways in which bereavement could deform a life. But Morgan had lost his family and become a destroyer in his anguish. Abercrombie had attempted to impose his will upon death itself, and had involved other people in the work of his obsession.",
+            "The mayor did not need another messenger. He needed somebody to end the power that threatened Darkshire. The heart that had been placed inside Eliza was the source of that power; retrieving it would break the hold of the Embalmer.",
+            "Xuthar could imagine the terrible simplicity of the instruction. A man had made an instrument of his own heart in the hope of recovering the woman he loved. Now another man would have to carry that same heart away in order to protect the people who were still alive.",
+            "He wished the truth had arrived earlier. But the desire to change the past was the very temptation whose consequences lay before him. Ello had asked him to help Darkshire. This was the duty he could undertake with knowledge, and he meant to do it."
+          ],
+          "chapter": "Chapter 375 · The Mayor and the Name in the Dark",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-grave",
+          "title": "Eliza’s Name beneath the Earth",
+          "place": "Raven Hill · The bride’s grave",
+          "paragraphs": [
+            "Of all the names on the graves at Raven Hill, Eliza's seemed to contain the greatest distance between what a person had been and what another person's choices had made of her. Xuthar did not know what she had thought of the alchemist's work when she was alive. No voice in the story had been permitted to tell him.",
+            "He found himself dwelling upon that absence. Everybody knew the Embalmer's desire. Everybody knew the consequences of his magic. The woman's own wishes had disappeared beneath the more terrible account of a love that refused to accept her death.",
+            "The grave was the destination of the mayor's assignment. There was no gentle errand waiting there, no living daughter who could place a ring in his hand and ask him to deliver a message of love.",
+            "He thought of Sarah and Morgan. When he had carried the ring to the cemetery, it had been an offering freely given. The object now sought was something very different. It had been placed inside a dead woman to make her return, regardless of what that return would mean.",
+            "The priest prepared himself for what he knew he had to do. He had fought beside friends in many difficult places, and the memory of their company had taught him that courage need not mean being without fear. It could also mean refusing to abandon the people for whom a task had to be completed.",
+            "Whatever waited at the grave, he would not approach it thinking of Eliza only as the monster named in an assignment. A person had been denied the peace that death should have brought. He could not restore her life. He could try to end the power that had made her death a prison."
+          ],
+          "chapter": "Chapter 376 · Eliza’s Name beneath the Earth",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-eliza",
+          "title": "Bride of the Embalmer",
+          "place": "Raven Hill · The heart recovered",
+          "paragraphs": [
+            "The encounter with Eliza was the terrible end toward which all the seemingly unrelated journeys had been leading. The priest had carried thread and a comb, flowers and a bottle, bones and a crate. He had delivered a letter that concealed a threat. Now the heart itself was the thing he had been sent to recover.",
+            "He would never be able to describe that duty in a way that made it sound beautiful. There was no beauty in being compelled to face the hunger of a woman whose body had been recalled from death by somebody else's desire.",
+            "In the telling that he made for himself, the Shadow was not a power to be celebrated. It was a dangerous means by which he sought to bring a dangerous enchantment to its end. The prayers he had learned as a novice seemed to belong to the same task as the darker disciplines he had acquired on the road: both had to be governed by the purpose for which he used them.",
+            "The fight came to its necessary conclusion. The object Ello had requested was recovered from Eliza, and the priest had the means of breaking the Embalmer's power. Nothing in that achievement could return the years of the alchemist's former life, or restore the woman whose death had begun the tragedy.",
+            "He imagined the forest falling back into its accustomed stillness, with no voice to offer a verdict on what had taken place. He did not mistake that silence for a promise that every evil in Duskwood had ended.",
+            "One duty remained. The heart had to reach Ello. The people of Darkshire needed protection more than Xuthar needed a moment in which to consider himself victorious."
+          ],
+          "chapter": "Chapter 377 · Bride of the Embalmer",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-ello",
+          "title": "The Heart Returned to Darkshire",
+          "place": "Darkshire · The mayor’s final recognition",
+          "paragraphs": [
+            "Ello received what he had asked for. The heart that sustained the Embalmer's magic could now be used to protect Darkshire against the evil that had threatened it. The mayor's gratitude belonged not only to the recovery of an object but to the closing of a danger that had grown from a great many small acts of trust.",
+            "Xuthar thought of the Watchers he had met, of the exhausted people who had asked him to keep the roads safe, and of Viktori patiently building an instrument with which to look beyond the forest. The village did not exist merely as the background to terrible stories. It existed because those people continued to live in it.",
+            "He was glad that the task had come to its proper end. But the gratitude of the mayor did not make him forget the first visit to Abercrombie, or the distress of Blind Mary, or the helplessness of Eliza in the account of the alchemist's actions.",
+            "He knew how a tale might be told in the future: a priest had defeated an evil creature and saved a village. The account would not necessarily be false, but it would be incomplete. It would leave out the dangerous work of recognising a mistake, the courage required to correct it, and the difficult truth that a hero could be an unwitting participant in the danger he later overcame.",
+            "He would accept the thanks that had been given to him. Refusing them would not make him more useful to the people of Darkshire. Then he would carry the memory onward, in the hope of being a little wiser when another lonely stranger asked him for help.",
+            "The victory belonged to the village. The lesson belonged to him."
+          ],
+          "chapter": "Chapter 378 · The Heart Returned to Darkshire",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
+          "id": "x-dec12-two-graves",
+          "title": "Two Graves, Two Kinds of Love",
+          "place": "A pause after the Embalmer’s defeat",
+          "paragraphs": [
+            "Xuthar could not think of Eliza without thinking of Morgan. They belonged to different tragedies, but the forest had brought their names together in the priest's memory. A ring had been the final object of one story. A heart had been the final object of the other.",
+            "Sarah's ring had asked nothing of the dead man except that he should know his daughter lived. The Embalmer's heart had been the means by which a man demanded the return of somebody who had died. One act had brought a measure of peace. The other had made peace impossible until its power was broken.",
+            "He wished he knew how the stories could be told to children without reducing the people in them to warnings about the dark. Love was not dangerous because it was love. It became dangerous when someone imagined that the needs and wishes of the beloved no longer mattered beside the fear of losing them.",
+            "He considered writing to Carro about the events, then decided that the conversation deserved more than a hurried account. His friend would understand the value of the victory, and would probably remind him that the next road still required supplies, dry clothes and a little common sense.",
+            "The missing diplomat was still somewhere beyond the end of the last known lead. Other duties remained, some near at hand and others pointing towards places he had not yet visited. Nothing in the day's achievement obliged him to pretend that the whole of Duskwood was free from harm.",
+            "He wrote Eliza's name beside Morgan's, not because they had lived the same life, but because both deserved a place in his account that was not limited to the things they had become.",
+            "When he put the pen down, the two names remained. He could not give them another life. He could ensure that in the story he told, they had once been human beings.",
+            "Then Xuthar closed the ledger. There would be other roads, and other stories in which the difference between kindness and wisdom would have to be learned anew."
+          ],
+          "chapter": "Chapter 379 · Two Graves, Two Kinds of Love",
+          "kind": "fiction",
+          "sessionDate": "2026-12-12",
+          "maxParagraphsPerLeaf": 4
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -7523,7 +7744,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec08-watch"
+      "latestChapterId": "x-dec12-heart-prologue"
     },
     {
       "id": "thorgar",
@@ -7678,5 +7899,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "8 December 2026 · The Stars Above a City of Secrets · Chapters 361–366"
+  "lastEditorialUpdate": "12 December 2026 · The Heart That Would Not Die · Chapters 367–379"
 }

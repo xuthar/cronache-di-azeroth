@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1796739719,
+  "exportedAt": 1797084848,
   "characters": [
     {
       "id": "xuthar",
@@ -17,62 +17,66 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 346,
+      "questsCompleted": 352,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1796739719,
+      "checkedAt": 1797084848,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1796739719,
-          "inProgressCount": 11,
-          "completedCount": 346,
+          "snapshotAt": 1797084848,
+          "inProgressCount": 12,
+          "completedCount": 352,
           "inProgress": [
-            {
-              "id": 134,
-              "name": "Ogre Thieves"
-            },
             {
               "id": 377,
               "name": "Crime and Punishment"
             },
             {
-              "id": 1248,
-              "name": "The Missing Diplomat"
+              "id": 690,
+              "name": "Malin's Request"
             },
             {
-              "id": 6981,
-              "name": "The Glowing Shard"
-            },
-            {
-              "id": 971,
-              "name": "Knowledge in the Deeps"
-            },
-            {
-              "id": 92489,
-              "name": "Power Overwhelming"
-            },
-            {
-              "id": 2926,
-              "name": "Gnogaine"
-            },
-            {
-              "id": 3765,
-              "name": "The Corruption Abroad"
+              "id": 94241,
+              "name": "Craftsman's Writ: Dark Leather Tunic"
             },
             {
               "id": 1078,
               "name": "Retrieval for Mauren"
             },
             {
-              "id": 97894,
-              "name": "Business in Auberdine"
+              "id": 3765,
+              "name": "The Corruption Abroad"
             },
             {
-              "id": 94241,
-              "name": "Craftsman's Writ: Dark Leather Tunic"
+              "id": 971,
+              "name": "Knowledge in the Deeps"
+            },
+            {
+              "id": 1301,
+              "name": "James Hyal"
+            },
+            {
+              "id": 1248,
+              "name": "The Missing Diplomat"
+            },
+            {
+              "id": 2926,
+              "name": "Gnogaine"
+            },
+            {
+              "id": 6981,
+              "name": "The Glowing Shard"
+            },
+            {
+              "id": 92489,
+              "name": "Power Overwhelming"
+            },
+            {
+              "id": 97894,
+              "name": "Business in Auberdine"
             }
           ],
           "completedQuestIds": [
@@ -166,6 +170,7 @@
             131,
             132,
             133,
+            134,
             135,
             141,
             142,
@@ -185,6 +190,7 @@
             157,
             158,
             159,
+            160,
             163,
             164,
             165,
@@ -219,6 +225,9 @@
             246,
             248,
             249,
+            251,
+            252,
+            253,
             262,
             265,
             266,
@@ -249,6 +258,7 @@
             395,
             396,
             399,
+            401,
             434,
             453,
             538,
@@ -692,7 +702,7 @@
               "briefing": "The situation in Raven Hill is still grim. The safety of Darkshire is in your hands, Xuthar. I don't have enough Watchers to keep…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 59,
@@ -1235,6 +1245,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 134,
+              "title": "Ogre Thieves",
+              "area": "Duskwood",
+              "briefing": "A few weeks ago I was picking herbs far from my house, and a band of ogres attacked me! I ran, and I was…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 135,
               "title": "The Defias Brotherhood",
               "area": "Westfall",
@@ -1406,6 +1425,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 160,
+              "title": "Note to the Mayor",
+              "area": "Duskwood",
+              "briefing": "Take this note to Ello Ebonlocke, the Mayor of Darkshire. He and I are old friends...and when he reads it and discovers what you…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 163,
               "title": "Raven Hill",
               "area": "Duskwood",
@@ -1538,7 +1566,7 @@
               "briefing": "Now there is just one more item needed to complete this device. Cog's blueprint calls for a lens of some sort. The only lens…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 214,
@@ -1710,6 +1738,33 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 251,
+              "title": "Translate Abercrombie's Note",
+              "area": "Duskwood",
+              "briefing": "Take the note you gave me to Sirra Von'Indi. He's very learned in languages and ancient arts - if anyone here can translate this…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 252,
+              "title": "Translation to Ello",
+              "area": "Duskwood",
+              "briefing": "Oh my! If what is written on this note is true, then Abercrombie's done something...unspeakable. You better bring the translated note back to Ello.…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 253,
+              "title": "Bride of the Embalmer",
+              "area": "Duskwood",
+              "briefing": "The Embalmer is a name told in one of our children's stories. He was a kindly alchemist, driven mad by the death of his…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 262,
@@ -1982,6 +2037,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 401,
+              "title": "Wait for Sirra to Finish",
+              "area": "Duskwood",
+              "briefing": "I'm almost finished translating that note. If you come back in a few moments I should be done.",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 434,
               "title": "The Attack!",
               "area": "Stormwind City",
@@ -2060,7 +2124,7 @@
               "briefing": "Defias activity? Well, there's always some activity; even if they keep to themselves we consider them a threat. But now that I think about…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1245,
@@ -2069,7 +2133,7 @@
               "briefing": "Whoa, this looks way too complex to be something to just lead you astray. I shouldn't even be looking at this stuff. Take it…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1246,
@@ -2078,7 +2142,7 @@
               "briefing": "Yeah, now that I think about it... Dashel... Dashel something... What was his name? FIST! Dashel Stonefist. They call him Fist in some circles--probably…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1247,
@@ -2087,7 +2151,7 @@
               "briefing": "So yeah... um... I might know something 'bout that meeting at Addle's Stead. Happened a few weeks back I think. I really didn't have…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1274,
@@ -2105,7 +2169,7 @@
               "briefing": "Yeah, you're obviously not the smartest priest to come into Stormwind, but you're about to be one of the dumbest to never leave. Have…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 2040,
@@ -3540,15 +3604,14 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            58,
-            181,
-            1244,
-            1245,
-            1246,
-            1247,
-            1447
+            134,
+            160,
+            251,
+            252,
+            253,
+            401
           ],
-          "comparedWithSnapshotAt": 1796676560,
+          "comparedWithSnapshotAt": 1797035615,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3564,7 +3627,7 @@
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1796739719
+        "profileCheckedAt": 1797084848
       }
     }
   ],

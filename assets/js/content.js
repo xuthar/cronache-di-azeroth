@@ -354,6 +354,19 @@ window.CHRONICLES = {
   ],
   "journal": [
     {
+  "id": "embalmer-2026-12-12",
+  "day": "12",
+  "chapter": "12 December 2026 · The Heart That Would Not Die",
+  "title": "The Heart That Would Not Die",
+  "zone": "Duskwood · Raven Hill · Darkshire",
+  "excerpt": "Abercrombie’s long deception reaches its end. All fifteen main stages through Bride of the Embalmer are complete; 352 official quest IDs and 12 active.",
+  "text": [
+    "The crate, the letter and Sirra’s translation reveal the hermit’s true identity. Eliza’s tragedy finally explains the purpose of the heart that sustains the Embalmer’s magic.",
+    "Xuthar brings the heart to Ello Ebonlocke. The 15:14 CET EU refresh confirms six additional completion IDs; the Missing Diplomat #1248 remains active.",
+    "Thirteen new fictional chapters recall the previous nine errands and dramatize the final six stages. Exact gameplay order, companions and reward choice are unconfirmed."
+  ]
+},
+    {
   "id": "diplomat-2026-12-08",
   "day": "8",
   "chapter": "8 December 2026 · The Stars Above a City of Secrets",
@@ -816,6 +829,20 @@ window.CHRONICLES = {
     }
   ],
   "stories": [
+    {
+  "id": "embalmer-two-graves",
+  "title": "Two Graves, Two Kinds of Love",
+  "zone": "Duskwood · Raven Hill",
+  "region": "Eastern Kingdoms",
+  "kind": "The Embalmer · Original roleplay fiction",
+  "excerpt": "One grave received a daughter's ring. From another, a priest carried away a heart. What lay between those two acts was the difference between love and possession.",
+  "text": [
+    "The village had quieted in his memory, and the priest had two names to write. Morgan Ladimore had received the news that his daughter lived. Eliza had been recalled to a life that she had never asked to possess.",
+    "He set a little space between the names. The distance seemed important. Sarah had freely entrusted him with a ring; Abercrombie had used his heart to demand that death give him back what it had taken. The priest had been a messenger in both stories, though only one of them had begun with the truth.",
+    "He had wanted to believe that good intentions made a person safe from the purposes of an evil man. The hermit's errands had taught him otherwise. But he would not abandon kindness simply because somebody had found a way to exploit it. To do so would be to allow the Embalmer to determine the kind of man he became.",
+    "He thought of the little houses in Darkshire and the Watchers who went out at night. Their lives were the answer to the question of what could still be saved. He wrote Eliza's name carefully. Then, on the next line, he wrote the word tomorrow."
+  ]
+},
     {
       "id": "morladim-the-ring",
       "title": "The Space on Her Finger",

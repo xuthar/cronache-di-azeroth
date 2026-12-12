@@ -1048,6 +1048,58 @@ plans.push({
   ],
   "bookAnchor": "x-dec08-watch"
 });
+plans.push({
+  "date": "2026-12-12",
+  "day": "Saturday, 12 December",
+  "title": "The Heart That Would Not Die",
+  "place": "Duskwood · Raven Hill · Darkshire (quest context)",
+  "level": "Level 30",
+  "summary": "The Embalmer’s story reaches its conclusion. Six newly confirmed quest IDs complete all fifteen main stages from The Hermit to Bride of the Embalmer. The Embalmer’s heart is recovered for Ello; Xuthar’s official ledger reaches 352 completed IDs and 12 active.",
+  "stops": [
+    {
+      "time": "By 15:14 CET · official snapshot",
+      "title": "Ogre Thieves #134",
+      "description": "Recover Abercrombie’s stolen crate from the southern ogre mound and return it to him."
+    },
+    {
+      "time": "By 15:14 CET · official snapshot",
+      "title": "Note to the Mayor #160",
+      "description": "Carry the hermit’s letter to Lord Ello Ebonlocke in Darkshire."
+    },
+    {
+      "time": "By 15:14 CET · official snapshot",
+      "title": "Translate Abercrombie's Note #251",
+      "description": "Bring the mayor’s unreadable letter to Sirra Von’Indi for interpretation."
+    },
+    {
+      "time": "By 15:14 CET · official snapshot",
+      "title": "Wait for Sirra to Finish #401",
+      "description": "Allow Sirra to finish his translation and obtain the result."
+    },
+    {
+      "time": "By 15:14 CET · official snapshot",
+      "title": "Translation to Ello #252",
+      "description": "Return the translated letter to Ello so he can understand the threat."
+    },
+    {
+      "time": "By 15:14 CET · official snapshot",
+      "title": "Bride of the Embalmer #253",
+      "description": "Find Eliza at her grave, recover the Embalmer’s Heart and deliver it to Ello."
+    },
+    {
+      "time": "15:14 CET · forced EU refresh",
+      "title": "The Embalmer’s power is broken",
+      "description": "The full fifteen-stage main arc is recorded as complete. Exact hand-in times, reward choice and current location are not provided. Malin’s Request #690 and James Hyal #1301 are newly listed as active."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec12-heart-prologue",
+  "bookLabel": "Read chapters 367–379",
+  "reportUrl": "embalmer-2026-12-12.html",
+  "reportLabel": "The complete Embalmer chronicle",
+  "bookAnchor": "x-dec12-heart-prologue",
+  "photo": "assets/images/screenshots/WoWScrnShot_120626_152535.webp",
+  "photoCaption": "Raven Hill · archive photograph, 6 December 2026 · not the Eliza encounter"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

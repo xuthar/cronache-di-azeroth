@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797116929,
+  "exportedAt": 1797169871,
   "characters": [
     {
       "id": "xuthar",
@@ -17,30 +17,42 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 352,
+      "questsCompleted": 355,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797116929,
+      "checkedAt": 1797169871,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797116929,
-          "inProgressCount": 12,
-          "completedCount": 352,
+          "snapshotAt": 1797169871,
+          "inProgressCount": 21,
+          "completedCount": 355,
           "inProgress": [
+            {
+              "id": 500,
+              "name": "Crushridge Bounty"
+            },
             {
               "id": 377,
               "name": "Crime and Punishment"
             },
             {
-              "id": 690,
-              "name": "Malin's Request"
-            },
-            {
               "id": 94241,
               "name": "Craftsman's Writ: Dark Leather Tunic"
+            },
+            {
+              "id": 555,
+              "name": "Soothing Turtle Bisque"
+            },
+            {
+              "id": 659,
+              "name": "Hints of a New Plague?"
+            },
+            {
+              "id": 565,
+              "name": "Bartolo's Yeti Fur Cloak"
             },
             {
               "id": 1078,
@@ -55,12 +67,24 @@
               "name": "Knowledge in the Deeps"
             },
             {
-              "id": 1301,
-              "name": "James Hyal"
+              "id": 92432,
+              "name": "An Alarming Request"
             },
             {
-              "id": 1248,
-              "name": "The Missing Diplomat"
+              "id": 540,
+              "name": "Preserving Knowledge"
+            },
+            {
+              "id": 505,
+              "name": "Syndicate Assassins"
+            },
+            {
+              "id": 536,
+              "name": "Down the Coast"
+            },
+            {
+              "id": 564,
+              "name": "Costly Menace"
             },
             {
               "id": 2926,
@@ -71,12 +95,24 @@
               "name": "The Glowing Shard"
             },
             {
+              "id": 98459,
+              "name": "A Lack of Virtue"
+            },
+            {
+              "id": 98071,
+              "name": "Brewer's Trade"
+            },
+            {
               "id": 92489,
               "name": "Power Overwhelming"
             },
             {
               "id": 97894,
               "name": "Business in Auberdine"
+            },
+            {
+              "id": 98463,
+              "name": "Talk of the Town"
             }
           ],
           "completedQuestIds": [
@@ -262,6 +298,7 @@
             434,
             453,
             538,
+            690,
             783,
             1097,
             1241,
@@ -271,7 +308,9 @@
             1245,
             1246,
             1247,
+            1248,
             1274,
+            1301,
             1447,
             2040,
             2158,
@@ -2073,6 +2112,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 690,
+              "title": "Malin's Request",
+              "area": "Stormwind City",
+              "briefing": "Greetings, Xuthar. You have the look of an adventurer about you, and I have a task that needs some tending to. Archmage Trelane, my…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 783,
               "title": "A Threat Within",
               "area": "Northshire Valley",
@@ -2154,6 +2202,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 1248,
+              "title": "The Missing Diplomat",
+              "area": "Stormwind City",
+              "briefing": "A contact of mine retired in the Wetlands at the harbor city of Menethil. He should be willing to help on your word alone…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 1274,
               "title": "The Missing Diplomat",
               "area": "Stormwind City",
@@ -2161,6 +2218,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 1301,
+              "title": "James Hyal",
+              "area": "Stormwind City",
+              "briefing": "Before working here at the Blue Recluse, I was trained by one of the best chefs and innkeepers I'd ever met. His name was…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 1447,
@@ -3603,8 +3669,12 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1797084848,
+          "newlyObservedCompletedIds": [
+            690,
+            1248,
+            1301
+          ],
+          "comparedWithSnapshotAt": 1797116929,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3615,12 +3685,12 @@
           "equippedCount": 15
         },
         "reputations": {
-          "trackedCount": 5
+          "trackedCount": 6
         },
         "achievements": {
           "trackedCount": 25
         },
-        "profileCheckedAt": 1797116929
+        "profileCheckedAt": 1797169871
       }
     }
   ],

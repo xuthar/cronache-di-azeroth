@@ -1142,6 +1142,8 @@ plans.push({
   "photo": "assets/images/screenshots/southshore-2026-12-13-123146.webp",
   "photoCaption": "Southshore · original gameplay capture, 12:31:46"
 });
+const cookbookDay = plans.find(day => day.date === "2026-12-13");
+if (cookbookDay) cookbookDay.sideStory = {"id": "sea-crossing-for-supper", "title": "A Sea Crossing for Supper", "summary": "At level 31, Xuthar discovers that a Shadow Priest can still lose an argument with a frying pan. One burnt supper sends him across the Great Sea and into Ashenvale to buy Shandrina’s Expert Cookbook.", "photo": "assets/images/screenshots/cookbook-2026-12-13-201039.webp", "alt": "Xuthar faces Shandrina on a balcony washed in blue light.", "report": "ashenvale-cookbook-2026-12-13.html", "book": "book.html?character=xuthar#x-dec13-supper-ash", "gallery": "gallery.html#cookbook-photos", "record": "Level 31 · 360 completed quest IDs · 18 active · 20:15 CET · Blizzard EU"};
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

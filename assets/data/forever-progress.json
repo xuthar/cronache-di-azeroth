@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797169871,
+  "exportedAt": 1797189358,
   "characters": [
     {
       "id": "xuthar",
@@ -12,23 +12,23 @@
       "ruleset": "Roleplay",
       "race": "Human",
       "className": "Priest",
-      "level": 30,
+      "level": 31,
       "zone": "",
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 355,
+      "questsCompleted": 360,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797169871,
+      "checkedAt": 1797189358,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797169871,
-          "inProgressCount": 21,
-          "completedCount": 355,
+          "snapshotAt": 1797189358,
+          "inProgressCount": 18,
+          "completedCount": 360,
           "inProgress": [
             {
               "id": 500,
@@ -43,10 +43,6 @@
               "name": "Craftsman's Writ: Dark Leather Tunic"
             },
             {
-              "id": 555,
-              "name": "Soothing Turtle Bisque"
-            },
-            {
               "id": 659,
               "name": "Hints of a New Plague?"
             },
@@ -57,10 +53,6 @@
             {
               "id": 1078,
               "name": "Retrieval for Mauren"
-            },
-            {
-              "id": 3765,
-              "name": "The Corruption Abroad"
             },
             {
               "id": 971,
@@ -79,12 +71,12 @@
               "name": "Syndicate Assassins"
             },
             {
-              "id": 536,
-              "name": "Down the Coast"
-            },
-            {
               "id": 564,
               "name": "Costly Menace"
+            },
+            {
+              "id": 559,
+              "name": "Farren's Proof"
             },
             {
               "id": 2926,
@@ -105,10 +97,6 @@
             {
               "id": 92489,
               "name": "Power Overwhelming"
-            },
-            {
-              "id": 97894,
-              "name": "Business in Auberdine"
             },
             {
               "id": 98463,
@@ -297,7 +285,9 @@
             401,
             434,
             453,
+            536,
             538,
+            555,
             690,
             783,
             1097,
@@ -328,6 +318,7 @@
             2952,
             3103,
             3741,
+            3765,
             3903,
             3904,
             3905,
@@ -346,6 +337,7 @@
             6261,
             6281,
             6285,
+            7321,
             78142,
             79008,
             79091,
@@ -434,6 +426,7 @@
             96661,
             97234,
             97237,
+            97894,
             97901,
             97903,
             97904,
@@ -2103,6 +2096,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 536,
+              "title": "Down the Coast",
+              "area": "Hillsbrad Foothills",
+              "briefing": "Transferred from the Stormwind city guard to Southshore, a town that should be abandoned by the looks of it... Smell of the harbor day…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 538,
               "title": "Southshore",
               "area": "Stormwind City",
@@ -2112,13 +2114,22 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 555,
+              "title": "Soothing Turtle Bisque",
+              "area": "Hillsbrad Foothills",
+              "briefing": "If there's one thing you'll learn about Southshore it's that we have some of the best cuisine north of Stormwind! Take my secret recipe…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 690,
               "title": "Malin's Request",
               "area": "Stormwind City",
               "briefing": "Greetings, Xuthar. You have the look of an adventurer about you, and I have a task that needs some tending to. Archmage Trelane, my…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 783,
@@ -2208,7 +2219,7 @@
               "briefing": "A contact of mine retired in the Wetlands at the harbor city of Menethil. He should be willing to help on your word alone…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1274,
@@ -2226,7 +2237,7 @@
               "briefing": "Before working here at the Blue Recluse, I was trained by one of the best chefs and innkeepers I'd ever met. His name was…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 1447,
@@ -2380,6 +2391,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 3765,
+              "title": "The Corruption Abroad",
+              "area": "Stormwind City",
+              "briefing": "Stormwind -- such a bustling hub of activity. I have traveled from afar to seek help. Often it is heard that brave adventurers roam…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 3903,
@@ -2542,6 +2562,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 7321,
+              "title": "Soothing Turtle Bisque",
+              "area": "Cooking",
+              "briefing": "Who says that the undead don't know anything about cooking? Take my secret recipe for Turtle Bisque, for example. I've known folks that would…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 78142,
@@ -3336,6 +3365,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 97894,
+              "title": "Business in Auberdine",
+              "area": "Darkshore",
+              "briefing": "Pleasure to make yer acquaintance! Name's Borgus, of the one and only Steelhand family. You can always count on a Steelhand fer a fair…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 97901,
               "title": "Camping 101: Enchanting",
               "area": "Camping",
@@ -3670,11 +3708,13 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            690,
-            1248,
-            1301
+            536,
+            555,
+            3765,
+            7321,
+            97894
           ],
-          "comparedWithSnapshotAt": 1797116929,
+          "comparedWithSnapshotAt": 1797169871,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3685,12 +3725,12 @@
           "equippedCount": 15
         },
         "reputations": {
-          "trackedCount": 6
+          "trackedCount": 7
         },
         "achievements": {
-          "trackedCount": 25
+          "trackedCount": 27
         },
-        "profileCheckedAt": 1797169871
+        "profileCheckedAt": 1797189358
       }
     }
   ],

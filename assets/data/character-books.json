@@ -7821,6 +7821,57 @@
           "maxParagraphsPerLeaf": 3
         },
         {
+          "id": "x-dec13-supper-ash",
+          "title": "A Supper of Ash",
+          "place": "Hillsbrad Foothills · Southshore",
+          "paragraphs": [
+            "At thirty-one, Xuthar Morvayne had learned to tell the footfall of a man on a bridge from the footfall of a man who wanted to be heard. He had yet to learn when to take a fish off the fire.",
+            "He found this out on the Hillsbrad shore. The fish had been silver when he laid it in the pan. By the time he thought to turn it, the underside had taken on the finish of a church door. He levered it up with his knife. For one promising moment it held together. Then the head dropped into the fire and the rest fell back into the pan.",
+            "‘Is that yours?’ called a woman coming up from the jetty. She had a basket of onions against her hip and had stopped a respectful distance from the smoke. Xuthar said it was. ‘I meant the pan,’ she said.",
+            "She knelt to rescue it. She showed him the white edge of the flesh, where he ought to have watched for a change, and tipped his supper into the ashes. When he asked where a man might learn more than that, she told him about a trader named Shandrina, who kept a cookbook on the other side of the sea.",
+            "He waited for her to mention a nearer copy. She put one onion into his hand and went on her way.",
+            "Xuthar sat a while with the onion. He had meant to get back to the bridge before nightfall. The bit of blue-stitched cloth he had found there was tucked into an inside pocket, and he could feel its hem whenever he bent to pack. By the time he tied the bedroll, he had decided the bridge would have to wait. He was hungry enough to take an onion across the Great Sea and proud enough to insist there was another reason."
+          ],
+          "chapter": "Chapter 386 · A Supper of Ash",
+          "kind": "fiction",
+          "sessionDate": "2026-12-13",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
+          "id": "x-dec13-supper-crossing",
+          "title": "Passage for One Onion",
+          "place": "Southshore · The Great Sea · Auberdine",
+          "paragraphs": [
+            "Back at the Southshore landing, the sails caught the last of the light. The tower across the water had already gone grey. A coil of rope on the jetty looked broad enough to sit on, which he did just as a deckhand came for the end of it. Xuthar stood in a hurry. The onion rolled between his feet, took the slope of a plank and dropped into the deckhand’s palm.",
+            "‘One passenger?’ the man asked. Xuthar held out his hand. ‘Two.’",
+            "Below deck, a lantern swung behind its guard while the ship leaned and righted herself. Xuthar tried peeling his onion with a thumbnail. The woman at the next table watched until he had succeeded in removing a piece of skin no larger than a postage stamp. ‘Have you got anything to go with that?’ she asked. ‘An appetite,’ he said. She considered this and cut him a corner of her bread.",
+            "He offered to repay her once he could cook. She said she had known sailors who spun a shorter tale about debts they never meant to pay. But when she went up on deck she left the heel of the loaf behind, wrapped in a clean scrap of cloth.",
+            "At Auberdine, blue lamps stood along the curved rails of the landing. The place was busy at first: boots drumming on the boards, someone calling back for a bundle left on the ship, a sail still hanging close enough to touch. Later the pier caught the sun low over the water. Xuthar stood beneath an arch and finished the bread. He saved the onion. It was still the only part of supper he knew how to carry.",
+            "The lamps grew farther apart under the trees. Where the stones turned slick, he lit a small flame and held it low, close to his knee. A twig broke on the other side of the path. He put out his light and heard a heavy animal breathe twice. Something scraped at the roots; then the sound moved off. He stood in the dark until the next blue lamp showed through the branches. By then he had decided he would pay whatever a cookbook cost."
+          ],
+          "chapter": "Chapter 387 · Passage for One Onion",
+          "kind": "fiction",
+          "sessionDate": "2026-12-13",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
+          "id": "x-dec13-supper-shandrina",
+          "title": "The Page with the Burnt Corner",
+          "place": "Silverwind Refuge · Ashenvale",
+          "paragraphs": [
+            "At Silverwind Refuge the lake lay below an open balcony. The blue light made the wooden rail look cold enough to frost. Shandrina had a ledger open beside her stock and was finding a place for a jar when Xuthar asked for the Expert Cookbook.",
+            "She looked at the soot on his cuffs. ‘How far did you come?’ ‘Hillsbrad.’ She set down the jar. ‘And what did you burn?’",
+            "He gave her the whole account including the bread and the onion, because by then he felt the onion deserved to be mentioned. Shandrina brought a book from the shelf. One corner was scorched. At his look she ran a finger over the damage and said, ‘Someone opened it too close to the fire. The part worth reading is still there.’",
+            "He paid her and opened the book on the railing. Fish, salt, onions: nothing that should have cost him the breadth of an ocean. On the page opposite, in a small hand, someone had written that when the bubbles grew quiet it was time to lift the pan. He remembered the noise his supper in Hillsbrad had made just before it stopped, and how pleased he had been at the silence.",
+            "Before he left, Shandrina found him a little oil and let him borrow a pan. He sliced what was left of the onion and disturbed it with his knife until she moved the knife out of reach. They stood on the balcony and listened. This time he took the pan off while she was still counting. She tasted one piece and put the rest between them. The onion was soft and sweet at the edges.",
+            "He saved a few pieces for the road. He had bought the book; he had even learned something from it. The bridge in Hillsbrad would still be there when he got back. On the first blank line beneath the recipe he wrote, in the plain hand he used for keeping accounts: The woman on the boat was owed bread."
+          ],
+          "chapter": "Chapter 388 · The Page with the Burnt Corner",
+          "kind": "fiction",
+          "sessionDate": "2026-12-13",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -7834,7 +7885,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec13-hillsbrad-bridge"
+      "latestChapterId": "x-dec13-supper-shandrina"
     },
     {
       "id": "thorgar",
@@ -7989,5 +8040,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "Southshore and Hillsbrad opening · Chapters 383–385"
+  "lastEditorialUpdate": "A Sea Crossing for Supper · Chapters 386–388"
 }

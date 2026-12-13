@@ -1,0 +1,18 @@
+
+.cookbook-dispatch{margin:1.55rem 0;background:#142126;border:1px solid #665747;border-radius:14px;overflow:hidden;display:grid;grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr);color:#e9dfcb}
+.cookbook-copy{padding:clamp(1rem,3vw,2rem);min-width:0}
+.cookbook-copy h2{color:#f3dec0;margin:.35rem 0 .55rem}
+.cookbook-lead{align-self:center;display:block;padding:.8rem}
+.cookbook-lead img,.cookbook-mini img,.cookbook-frames img,.cookbook-chronicle img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.cookbook-stats{color:#ead3a5;font-size:.95rem}
+.cookbook-mini,.cookbook-frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;padding:.85rem}
+.cookbook-mini{grid-column:1/-1;border-top:1px solid #665747;background:#101b20}
+.cookbook-mini a{display:block;color:#ecdabb;min-width:0}
+.cookbook-mini span{display:block;margin:.4rem 0;font-size:.86rem}
+.cookbook-frames{max-width:83rem;margin:0 auto}
+.cookbook-frames .ml-shot{margin:0;min-width:0}
+.cookbook-chronicle{display:grid;grid-template-columns:minmax(0, .7fr) minmax(0, 1fr);align-items:center;gap:1.2rem}
+.cj-side-story{border-top:1px solid #7d6142;margin-top:1.5rem;padding-top:1rem}
+#sea-crossing-for-supper{scroll-margin-top:6rem}
+@media(max-width:720px){.cookbook-dispatch,.cookbook-chronicle{grid-template-columns:1fr}.cookbook-frames{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.cookbook-frames{grid-template-columns:1fr}.cookbook-mini{gap:.4rem}.cookbook-mini span{font-size:.77rem}}

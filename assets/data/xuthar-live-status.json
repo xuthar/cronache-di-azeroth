@@ -4,13 +4,13 @@
   "realm": "Forever EU · RP PvE",
   "status": "unknown",
   "statusConfirmed": false,
-  "zone": "Hillsbrad Foothills",
-  "location": "Last photographed at Southshore and inland · current position unconfirmed",
+  "zone": "Ashenvale",
+  "location": "Silverwind Refuge, Ashenvale · last photographed · current position unconfirmed",
   "coordinates": null,
-  "activity": "Level 30 · 355 completed quest IDs · 21 active",
+  "activity": "Level 31 · 360 completed quest IDs · 18 active",
   "reportedOn": "2026-12-13",
-  "updatedAt": "2026-12-13T13:51:11.000Z",
-  "note": "Four player screenshots record the new journey. The forced Blizzard EU refresh at 14:51 CET supplies quest counts, not live position.",
-  "level": 30,
-  "statusLabel": "LEVEL 30 · HILLSBRAD BEGINS"
+  "updatedAt": "2026-12-13T19:15:58+00:00",
+  "note": "The official refresh confirms level and quest counts. Location comes from the Shandrina screenshot, not the profile API.",
+  "level": 31,
+  "statusLabel": "LEVEL 31 · SILVERWIND REFUGE"
 }

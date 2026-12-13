@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
   "recordedAt": "2026-12-13",
-  "location": "Hillsbrad Foothills · Southshore and the inland road (photographed); live position unconfirmed",
-  "source": "Forced Blizzard Forever EU refresh and four player screenshots",
-  "scope": "Three new official completions; 21 active. Geography is recorded from screenshots, not the profile API.",
+  "location": "Silverwind Refuge, Ashenvale (last photographed); current position unconfirmed",
+  "source": "Forced Blizzard Forever EU refresh and seven player screenshots",
+  "scope": "Five new official completed quest IDs since the afternoon audit; 18 active. Images establish the last photographed setting, not a live location.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -62,14 +62,6 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=94241"
     },
     {
-      "id": 555,
-      "name": "Soothing Turtle Bisque",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=555"
-    },
-    {
       "id": 659,
       "name": "Hints of a New Plague?",
       "status": "active",
@@ -92,14 +84,6 @@
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=1078"
-    },
-    {
-      "id": 3765,
-      "name": "The Corruption Abroad",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=3765"
     },
     {
       "id": 971,
@@ -134,20 +118,20 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=505"
     },
     {
-      "id": 536,
-      "name": "Down the Coast",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=536"
-    },
-    {
       "id": 564,
       "name": "Costly Menace",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=564"
+    },
+    {
+      "id": 559,
+      "name": "Farren's Proof",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=559"
     },
     {
       "id": 2926,
@@ -188,14 +172,6 @@
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=92489"
-    },
-    {
-      "id": 97894,
-      "name": "Business in Auberdine",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=97894"
     },
     {
       "id": 98463,
@@ -2948,7 +2924,7 @@
   "currentChronicleDate": "2026-12-12",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "stalvan-20261129-level28",
-  "lastConfirmedLocation": "Hillsbrad Foothills",
+  "lastConfirmedLocation": "Silverwind Refuge, Ashenvale",
   "currentQuestTrackerLocation": "Zone not shown in tracker; Stockade expedition confirmed by player",
   "previousQuestSnapshot": {
     "snapshotId": "day02-20261106-enticing-offer-153654",
@@ -5263,8 +5239,8 @@
       "narrativeContinuity": "Xuthar has travelled to the western edge of the forest following the Riverpaw hunt; the next full chapter can begin after his entry into Westfall."
     }
   ],
-  "latestPhotographedZone": "Hillsbrad Foothills · Southshore and the inland road",
-  "latestPhotographedAt": "2026-12-13 13:45:52",
+  "latestPhotographedZone": "Silverwind Refuge, Ashenvale",
+  "latestPhotographedAt": "2026-12-13 20:10:39",
   "currentJourney": {
     "date": "2026-12-03",
     "zone": "Tirisfal Glades",
@@ -9958,10 +9934,10 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1797169871,
-    "level": 30,
-    "completedCount": 355,
-    "activeCount": 21,
+    "checkedAt": 1797189358,
+    "level": 31,
+    "completedCount": 360,
+    "activeCount": 18,
     "active": [
       {
         "id": 500,
@@ -9976,10 +9952,6 @@
         "name": "Craftsman's Writ: Dark Leather Tunic"
       },
       {
-        "id": 555,
-        "name": "Soothing Turtle Bisque"
-      },
-      {
         "id": 659,
         "name": "Hints of a New Plague?"
       },
@@ -9990,10 +9962,6 @@
       {
         "id": 1078,
         "name": "Retrieval for Mauren"
-      },
-      {
-        "id": 3765,
-        "name": "The Corruption Abroad"
       },
       {
         "id": 971,
@@ -10012,12 +9980,12 @@
         "name": "Syndicate Assassins"
       },
       {
-        "id": 536,
-        "name": "Down the Coast"
-      },
-      {
         "id": 564,
         "name": "Costly Menace"
+      },
+      {
+        "id": 559,
+        "name": "Farren's Proof"
       },
       {
         "id": 2926,
@@ -10038,10 +10006,6 @@
       {
         "id": 92489,
         "name": "Power Overwhelming"
-      },
-      {
-        "id": 97894,
-        "name": "Business in Auberdine"
       },
       {
         "id": 98463,
@@ -12499,5 +12463,97 @@
     "source": "Blizzard official EU live-blizzard branch · forced refresh",
     "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/49038380804/attempts/2",
     "note": "No exact hand-in times, live position or unreported turn-ins inferred."
+  },
+  "officialQuestAuditDec13Evening": {
+    "verified": {
+      "checkedAt": 1797189358,
+      "level": 31,
+      "completedCount": 360,
+      "activeCount": 18,
+      "active": [
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 505,
+          "name": "Syndicate Assassins"
+        },
+        {
+          "id": 564,
+          "name": "Costly Menace"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 98459,
+          "name": "A Lack of Virtue"
+        },
+        {
+          "id": 98071,
+          "name": "Brewer's Trade"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      536,
+      555,
+      3765,
+      7321,
+      97894
+    ],
+    "source": "Blizzard official EU live-blizzard branch · forced refresh",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/49038380804/attempts/3",
+    "note": "No hand-in times, live position or Cooking skill value inferred."
   }
 }

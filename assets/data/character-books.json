@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "editorialPolicy": "The Last Witness is an evolving fictionalized life story, not an evidence ledger. Quest, level, profession and location information informs internal continuity; do not mention screenshots, user reports, trackers, API responses, sources, or verification within the novel. Do not invent official quest completions, levels or visits; literary dialogue, emotions and ambience may be dramatized. Preserve established chronology and chapter anchors.",
   "volumes": [
     {
@@ -7776,6 +7776,51 @@
           "maxParagraphsPerLeaf": 3
         },
         {
+          "id": "x-dec13-southshore-planks",
+          "title": "The Sound of the Planks",
+          "place": "Hillsbrad Foothills · Southshore",
+          "paragraphs": [
+            "The planks at Southshore made a different sound from the steps along the canals. In Stormwind, water had tapped under the stone as if asking quietly to come in. Here the sea shouldered the pier and salt came up through the gaps. A red banner twisted above the booths. Somebody had set a chipped cup on a bollard, right where any sensible gust would have sent it into the bay. It stayed there while Xuthar watched.",
+            "He had meant to sew the brass button back on in Stormwind. The woman at the inn had lent him a needle, but the loop of blue thread was already knotted. It was tied left over right. His mother had taught him to tie it the other way, and it was a small, irritating fact to have carried so far. He put it away without mending the cuff.",
+            "A fisherman turned a crate upside down and tipped two finger-length fish back through the planks. ‘Not worth the trouble,’ he said, though he crouched to see that both swam. Xuthar stood with him for a while. When he asked about the road inland, the man drew it with a wet finger on the lid: a bend, then a bridge, then another bend. By the time he reached the second bend the first had dried.",
+            "Xuthar unwrapped the book to draw the road properly. It fell open at the entry from Stormwind, where he had left a space beside the name. The fisherman glanced down. His hand stopped in the act of folding his knife. Then he closed it carefully, without looking at Xuthar again."
+          ],
+          "chapter": "Chapter 383 · The Sound of the Planks",
+          "kind": "fiction",
+          "sessionDate": "2026-12-13",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
+          "id": "x-dec13-southshore-ledger",
+          "title": "The Line They Left Blank",
+          "place": "Southshore · Above the harbour",
+          "paragraphs": [
+            "The old harbour ledger was kept in a room that smelled of apples put away too damp. The woman who looked after it turned the pages from the lower corner, where the sea air had curled them. There were cargoes of oats and nails, a missing oar, a debt of three coppers paid in two instalments. One hand had carried the accounts through a winter of rain. Another had returned, months later, to enter the price of a sack.",
+            "‘My father used to say the fighting never reached this room,’ the woman said. She kept her finger on a page where the writing changed in the middle of a cargo. On the left a man had begun to enter five sacks of meal. On the right another hand had written two. ‘It reached this room all right. It just didn’t break any glass.’",
+            "She showed him a loose sheet, a record of people brought in from the road. Each had been given a place to sleep. One line had an empty space where a name should have been. Against it, beside two small holes in the paper, someone had written: blue thread. Xuthar held the button between finger and thumb. It was the right distance across, but of course most buttons were.",
+            "He asked where the sheet had come from. ‘Off a post by the old bridge. That’s as much as my father would say.’ She went back to counting the sacks in the ledger. Outside, two children argued over whose turn it was to ring a small handbell. Xuthar slid the loose sheet back towards her. He had spent enough time in Duskwood to know what could happen when someone took the only copy of a name."
+          ],
+          "chapter": "Chapter 384 · The Line They Left Blank",
+          "kind": "fiction",
+          "sessionDate": "2026-12-13",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
+          "id": "x-dec13-hillsbrad-bridge",
+          "title": "A Bridge Made for Returning",
+          "place": "Hillsbrad Foothills · The inland road",
+          "paragraphs": [
+            "The trees held their autumn colour well beyond the harbour. From the rise he could see a bridge and a narrow fall of water breaking white at the edge of the slope. For a while there was nothing to hear but the water. It was a relief to be offered a sound he did not have to interpret.",
+            "On the near bank, the parapet was polished where people had rested a hand before going over. The far side was much the same. Whoever built it had not known what each traveller would be carrying back. Xuthar leaned over the stones. A nail in the timber below held a little triangle of cloth. It might have come from a sack, except that somebody had stitched its hem in blue.",
+            "He left it where it was. Across the stream a figure passed between two pines, carrying what appeared to be a bundle of dry sticks. Xuthar could have called, but the figure had stopped too, and for a moment each seemed to be waiting for the other to explain why they were there. A pine cone dropped. By the time he looked up, he could still see the pines; he could no longer see the person.",
+            "He took out his book. On the road from the harbour he had thought of filling the space beside the name with what little he had learned. Instead he left it blank and made a fresh entry beneath it: ‘The bridge has wear on both sides.’ Then he went across. He wanted to be in the village before the lamps were lit, and for the first time since leaving Stormwind he was not quite sure which village he meant."
+          ],
+          "chapter": "Chapter 385 · A Bridge Made for Returning",
+          "kind": "fiction",
+          "sessionDate": "2026-12-13",
+          "maxParagraphsPerLeaf": 3
+        },
+        {
           "id": "x-future",
           "chapter": "Epilogue · The Unwritten Road",
           "title": "What the Next Dawn May Bring",
@@ -7789,7 +7834,7 @@
           "link": "chronicle.html"
         }
       ],
-      "latestChapterId": "x-dec12-heart-prologue"
+      "latestChapterId": "x-dec13-hillsbrad-bridge"
     },
     {
       "id": "thorgar",
@@ -7944,5 +7989,5 @@
       ]
     }
   ],
-  "lastEditorialUpdate": "12 December 2026 · A Hook Full of Moonlight · Chapters 380–382"
+  "lastEditorialUpdate": "Southshore and Hillsbrad opening · Chapters 383–385"
 }

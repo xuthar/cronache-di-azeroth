@@ -1,0 +1,12 @@
+/* Southshore dispatch and printable report */
+.southshore-strip,.southshore-report-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1rem 0 0}
+.southshore-strip a{display:block;color:inherit;min-width:0;background:#111f26;border:1px solid #5b5143;border-radius:12px;overflow:hidden;text-decoration:none}
+.southshore-strip img,.southshore-report-photos img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.southshore-strip span{display:block;padding:.6rem .8rem}
+.southshore-report-photos{max-width:90rem;margin:1.2rem auto;padding:0 1rem}
+.southshore-report-photos .ml-shot{margin:0;min-width:0;align-self:start}
+.southshore-quests{columns:2;column-gap:2rem}
+.southshore-quests li{break-inside:avoid}
+.southshore-strip a:focus-visible{outline:2px solid #e6c692;outline-offset:3px}
+@media(max-width:780px){.southshore-strip,.southshore-report-photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.southshore-strip,.southshore-report-photos{grid-template-columns:1fr}.southshore-quests{columns:1}}

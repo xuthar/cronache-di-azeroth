@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-12",
-  "location": "Duskwood · quest context; current location unknown",
-  "source": "Blizzard Forever EU snapshot; historical player reports and screenshots retained",
-  "scope": "Six additional official completion IDs and twelve active. All fifteen main narrative stages through Bride of the Embalmer are complete. Historical evidence retained.",
+  "recordedAt": "2026-12-13",
+  "location": "Hillsbrad Foothills · Southshore and the inland road (photographed); live position unconfirmed",
+  "source": "Forced Blizzard Forever EU refresh and four player screenshots",
+  "scope": "Three new official completions; 21 active. Geography is recorded from screenshots, not the profile API.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -38,6 +38,14 @@
   ],
   "active": [
     {
+      "id": 500,
+      "name": "Crushridge Bounty",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=500"
+    },
+    {
       "id": 377,
       "name": "Crime and Punishment",
       "status": "active",
@@ -46,20 +54,36 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=377"
     },
     {
-      "id": 690,
-      "name": "Malin's Request",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=690"
-    },
-    {
       "id": 94241,
       "name": "Craftsman's Writ: Dark Leather Tunic",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=94241"
+    },
+    {
+      "id": 555,
+      "name": "Soothing Turtle Bisque",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=555"
+    },
+    {
+      "id": 659,
+      "name": "Hints of a New Plague?",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=659"
+    },
+    {
+      "id": 565,
+      "name": "Bartolo's Yeti Fur Cloak",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=565"
     },
     {
       "id": 1078,
@@ -86,20 +110,44 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=971"
     },
     {
-      "id": 1301,
-      "name": "James Hyal",
+      "id": 92432,
+      "name": "An Alarming Request",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=1301"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=92432"
     },
     {
-      "id": 1248,
-      "name": "The Missing Diplomat",
+      "id": 540,
+      "name": "Preserving Knowledge",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=1248"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=540"
+    },
+    {
+      "id": 505,
+      "name": "Syndicate Assassins",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=505"
+    },
+    {
+      "id": 536,
+      "name": "Down the Coast",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=536"
+    },
+    {
+      "id": 564,
+      "name": "Costly Menace",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=564"
     },
     {
       "id": 2926,
@@ -118,6 +166,22 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=6981"
     },
     {
+      "id": 98459,
+      "name": "A Lack of Virtue",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98459"
+    },
+    {
+      "id": 98071,
+      "name": "Brewer's Trade",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98071"
+    },
+    {
       "id": 92489,
       "name": "Power Overwhelming",
       "status": "active",
@@ -132,6 +196,14 @@
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=97894"
+    },
+    {
+      "id": 98463,
+      "name": "Talk of the Town",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98463"
     }
   ],
   "historical": [
@@ -2876,7 +2948,7 @@
   "currentChronicleDate": "2026-12-12",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "stalvan-20261129-level28",
-  "lastConfirmedLocation": "The last photograph shows both friends and Broken Tooth in the Ruins of Lordaeron. The completed Heartweaver chain ends in Darkshire. The EU feed supplies no current location.",
+  "lastConfirmedLocation": "Hillsbrad Foothills",
   "currentQuestTrackerLocation": "Zone not shown in tracker; Stockade expedition confirmed by player",
   "previousQuestSnapshot": {
     "snapshotId": "day02-20261106-enticing-offer-153654",
@@ -5191,8 +5263,8 @@
       "narrativeContinuity": "Xuthar has travelled to the western edge of the forest following the Riverpaw hunt; the next full chapter can begin after his entry into Westfall."
     }
   ],
-  "latestPhotographedZone": "Tirisfal Glades · Ruins of Lordaeron",
-  "latestPhotographedAt": "2026-12-03 20:54:32",
+  "latestPhotographedZone": "Hillsbrad Foothills · Southshore and the inland road",
+  "latestPhotographedAt": "2026-12-13 13:45:52",
   "currentJourney": {
     "date": "2026-12-03",
     "zone": "Tirisfal Glades",
@@ -9886,22 +9958,34 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1797084848,
+    "checkedAt": 1797169871,
     "level": 30,
-    "completedCount": 352,
-    "activeCount": 12,
+    "completedCount": 355,
+    "activeCount": 21,
     "active": [
+      {
+        "id": 500,
+        "name": "Crushridge Bounty"
+      },
       {
         "id": 377,
         "name": "Crime and Punishment"
       },
       {
-        "id": 690,
-        "name": "Malin's Request"
-      },
-      {
         "id": 94241,
         "name": "Craftsman's Writ: Dark Leather Tunic"
+      },
+      {
+        "id": 555,
+        "name": "Soothing Turtle Bisque"
+      },
+      {
+        "id": 659,
+        "name": "Hints of a New Plague?"
+      },
+      {
+        "id": 565,
+        "name": "Bartolo's Yeti Fur Cloak"
       },
       {
         "id": 1078,
@@ -9916,12 +10000,24 @@
         "name": "Knowledge in the Deeps"
       },
       {
-        "id": 1301,
-        "name": "James Hyal"
+        "id": 92432,
+        "name": "An Alarming Request"
       },
       {
-        "id": 1248,
-        "name": "The Missing Diplomat"
+        "id": 540,
+        "name": "Preserving Knowledge"
+      },
+      {
+        "id": 505,
+        "name": "Syndicate Assassins"
+      },
+      {
+        "id": 536,
+        "name": "Down the Coast"
+      },
+      {
+        "id": 564,
+        "name": "Costly Menace"
       },
       {
         "id": 2926,
@@ -9932,16 +10028,28 @@
         "name": "The Glowing Shard"
       },
       {
+        "id": 98459,
+        "name": "A Lack of Virtue"
+      },
+      {
+        "id": 98071,
+        "name": "Brewer's Trade"
+      },
+      {
         "id": 92489,
         "name": "Power Overwhelming"
       },
       {
         "id": 97894,
         "name": "Business in Auberdine"
+      },
+      {
+        "id": 98463,
+        "name": "Talk of the Town"
       }
     ]
   },
-  "lastEditorialUpdate": "12 December 2026 · The Heart That Would Not Die · Chapters 367–379",
+  "lastEditorialUpdate": "2026-12-13",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -12183,5 +12291,213 @@
     "graveInteractionQuest254Recorded": false,
     "reportUrl": "embalmer-2026-12-12.html",
     "bookAnchor": "x-dec12-heart-prologue"
+  },
+  "officialQuestAuditDec13": {
+    "previousPublished": {
+      "checkedAt": 1797116929,
+      "level": 30,
+      "completedCount": 352,
+      "activeCount": 12,
+      "active": [
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 690,
+          "name": "Malin's Request"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 1301,
+          "name": "James Hyal"
+        },
+        {
+          "id": 1248,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1797169871,
+      "level": 30,
+      "completedCount": 355,
+      "activeCount": 21,
+      "active": [
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 555,
+          "name": "Soothing Turtle Bisque"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 3765,
+          "name": "The Corruption Abroad"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 505,
+          "name": "Syndicate Assassins"
+        },
+        {
+          "id": 536,
+          "name": "Down the Coast"
+        },
+        {
+          "id": 564,
+          "name": "Costly Menace"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 98459,
+          "name": "A Lack of Virtue"
+        },
+        {
+          "id": 98071,
+          "name": "Brewer's Trade"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 97894,
+          "name": "Business in Auberdine"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      690,
+      1248,
+      1301
+    ],
+    "newActive": [
+      {
+        "id": 500,
+        "name": "Crushridge Bounty"
+      },
+      {
+        "id": 555,
+        "name": "Soothing Turtle Bisque"
+      },
+      {
+        "id": 659,
+        "name": "Hints of a New Plague?"
+      },
+      {
+        "id": 565,
+        "name": "Bartolo's Yeti Fur Cloak"
+      },
+      {
+        "id": 92432,
+        "name": "An Alarming Request"
+      },
+      {
+        "id": 540,
+        "name": "Preserving Knowledge"
+      },
+      {
+        "id": 505,
+        "name": "Syndicate Assassins"
+      },
+      {
+        "id": 536,
+        "name": "Down the Coast"
+      },
+      {
+        "id": 564,
+        "name": "Costly Menace"
+      },
+      {
+        "id": 98459,
+        "name": "A Lack of Virtue"
+      },
+      {
+        "id": 98071,
+        "name": "Brewer's Trade"
+      },
+      {
+        "id": 98463,
+        "name": "Talk of the Town"
+      }
+    ],
+    "source": "Blizzard official EU live-blizzard branch · forced refresh",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/49038380804/attempts/2",
+    "note": "No exact hand-in times, live position or unreported turn-ins inferred."
   }
 }

@@ -4,13 +4,13 @@
   "realm": "Forever EU · RP PvE",
   "status": "unknown",
   "statusConfirmed": false,
-  "zone": "Duskwood",
-  "location": "Last photographed at Raven Hill · current position unconfirmed",
+  "zone": "Hillsbrad Foothills",
+  "location": "Last photographed at Southshore and inland · current position unconfirmed",
   "coordinates": null,
-  "activity": "Level 30 · Bride of the Embalmer complete · 352 completed quest IDs · 12 active",
-  "reportedOn": "2026-12-12",
-  "updatedAt": "2026-12-12T14:14:08.000Z",
-  "note": "Forced official EU snapshot on 12 December at 15:14 CET. Raven Hill is the last supplied photograph, dated 6 December. Current position and presence are unconfirmed.",
+  "activity": "Level 30 · 355 completed quest IDs · 21 active",
+  "reportedOn": "2026-12-13",
+  "updatedAt": "2026-12-13T13:51:11.000Z",
+  "note": "Four player screenshots record the new journey. The forced Blizzard EU refresh at 14:51 CET supplies quest counts, not live position.",
   "level": 30,
-  "statusLabel": "LEVEL 30 · THE EMBALMER’S POWER BROKEN"
+  "statusLabel": "LEVEL 30 · HILLSBRAD BEGINS"
 }

@@ -1100,6 +1100,48 @@ plans.push({
   "photo": "assets/images/screenshots/WoWScrnShot_120626_152535.webp",
   "photoCaption": "Raven Hill · archive photograph, 6 December 2026 · not the Eliza encounter"
 });
+plans.push({
+  "date": "2026-12-13",
+  "day": "Sunday, 13 December",
+  "title": "Where the Salt Road Begins",
+  "place": "Hillsbrad Foothills · Southshore and the inland road",
+  "level": "Level 30",
+  "summary": "Xuthar’s Hillsbrad adventure opens at Southshore’s wooden harbour, then follows the wooded slopes inland. Level 30 · 355 completed quest IDs · 21 active in the forced EU update.",
+  "stops": [
+    {
+      "time": "12:31:46 · screenshot",
+      "title": "The harbour under the red banner",
+      "description": "Southshore’s harbour looking inland, with a red banner above the wooden pier."
+    },
+    {
+      "time": "12:31:56 · screenshot",
+      "title": "Looking out to sea",
+      "description": "The end of the pier, the bay and a rocky coastline receding into haze."
+    },
+    {
+      "time": "13:45:46 · screenshot",
+      "title": "The bridge below the trees",
+      "description": "From the wooded slope, a narrow river leads towards a low stone bridge."
+    },
+    {
+      "time": "13:45:52 · screenshot",
+      "title": "The way inland",
+      "description": "Xuthar on a grassy hillside among pines, boulders and autumn colour."
+    },
+    {
+      "time": "14:51 CET · forced Blizzard EU refresh",
+      "title": "Level 30 · 355 completed quest IDs · 21 active",
+      "description": "Newly confirmed: Malin’s Request #690; The Missing Diplomat #1248; James Hyal #1301. The Diplomat chain is not marked complete. Twelve newly listed active quests open several threads in and around Hillsbrad."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec13-southshore-planks",
+  "bookLabel": "Read chapters 383–385",
+  "reportUrl": "southshore-2026-12-13.html",
+  "reportLabel": "Read the Southshore report and the history of Hillsbrad",
+  "bookAnchor": "x-dec13-southshore-planks",
+  "photo": "assets/images/screenshots/southshore-2026-12-13-123146.webp",
+  "photoCaption": "Southshore · original gameplay capture, 12:31:46"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

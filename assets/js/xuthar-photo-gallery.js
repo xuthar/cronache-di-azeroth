@@ -541,6 +541,8 @@
   groups.unshift({id:"wailing-caverns-photos",label:"30 November 2026 · The Barrens",heading:"Wailing Caverns · Two knocks for home",kind:"wailing-caverns",note:"21 original Full HD photographs · 20:28:09–22:06:10"});
   groups.unshift(...[{"id": "shadowfang-keep-photos", "label": "3 December 2026 · Silverpine Forest", "heading": "Shadowfang Keep · The high walk", "kind": "shadowfang-keep", "note": "29 original 1920 × 1080 photographs · 19:57:27–20:25:55"}, {"id": "ruins-of-lordaeron-photos", "label": "3 December 2026 · Tirisfal Glades", "heading": "Ruins of Lordaeron · Above the sleeping city", "kind": "ruins-of-lordaeron", "note": "19 original 1920 × 1080 photographs · 20:33:26–20:54:32"}]);
   groups.unshift({"id":"hall-of-thanes-photos","label":"4 December 2026 · Dun Morogh","heading":"The Hall of Thanes · The Oath Beneath the Mountain","kind":"hall-of-thanes","note":"19 original 1920 × 1080 photographs · 19:45:28–20:06:23"});
+  photos.unshift(...[{"src": "assets/images/screenshots/southshore-2026-12-13-123146.webp", "time": "12:31:46", "title": "The harbour under the red banner", "desc": "Southshore’s harbour looking inland, with a red banner above the wooden pier.", "group": "southshore", "anchor": "southshore-123146"}, {"src": "assets/images/screenshots/southshore-2026-12-13-123156.webp", "time": "12:31:56", "title": "Looking out to sea", "desc": "The end of the pier, the bay and a rocky coastline receding into haze.", "group": "southshore", "anchor": "southshore-123156"}, {"src": "assets/images/screenshots/southshore-2026-12-13-134546.webp", "time": "13:45:46", "title": "The bridge below the trees", "desc": "From the wooded slope, a narrow river leads towards a low stone bridge.", "group": "southshore", "anchor": "southshore-134546"}, {"src": "assets/images/screenshots/southshore-2026-12-13-134552.webp", "time": "13:45:52", "title": "The way inland", "desc": "Xuthar on a grassy hillside among pines, boulders and autumn colour.", "group": "southshore", "anchor": "southshore-134552"}]);
+  groups.unshift({id:"southshore-photos",label:"13 December 2026 · Hillsbrad Foothills",heading:"Southshore · Where the Salt Road Begins",kind:"southshore",note:"Four 1920 × 1080 screenshots · harbour and the inland road"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -568,6 +570,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#southshore-photos","Southshore · 13 Dec"],
     ["#hall-of-thanes-photos","The Hall of Thanes · 4 Dec"],
     ["#shadowfang-keep-photos","Shadowfang Keep · 3 Dec"],
     ["#ruins-of-lordaeron-photos","Ruins of Lordaeron · 3 Dec"],

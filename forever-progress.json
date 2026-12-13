@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797189358,
+  "exportedAt": 1797202461,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797189358,
+      "checkedAt": 1797202461,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797189358,
+          "snapshotAt": 1797202461,
           "inProgressCount": 18,
           "completedCount": 360,
           "inProgress": [
@@ -2102,7 +2102,7 @@
               "briefing": "Transferred from the Stormwind city guard to Southshore, a town that should be abandoned by the looks of it... Smell of the harbor day…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 538,
@@ -2120,7 +2120,7 @@
               "briefing": "If there's one thing you'll learn about Southshore it's that we have some of the best cuisine north of Stormwind! Take my secret recipe…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 690,
@@ -2399,7 +2399,7 @@
               "briefing": "Stormwind -- such a bustling hub of activity. I have traveled from afar to seek help. Often it is heard that brave adventurers roam…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 3903,
@@ -2570,7 +2570,7 @@
               "briefing": "Who says that the undead don't know anything about cooking? Take my secret recipe for Turtle Bisque, for example. I've known folks that would…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 78142,
@@ -3371,7 +3371,7 @@
               "briefing": "Pleasure to make yer acquaintance! Name's Borgus, of the one and only Steelhand family. You can always count on a Steelhand fer a fair…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 97901,
@@ -3707,14 +3707,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            536,
-            555,
-            3765,
-            7321,
-            97894
-          ],
-          "comparedWithSnapshotAt": 1797169871,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1797189358,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3730,7 +3724,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1797189358
+        "profileCheckedAt": 1797202461
       }
     }
   ],

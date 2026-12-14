@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-14T05:37:14.434Z"
+    "checkedAt": "2026-12-14T23:25:56.439Z"
   },
   "news": [
     {
-      "title": "Fun, but Needs Tweaks: Holy Paladin Patch 12.2 Tier Set Review",
-      "url": "https://www.wowhead.com/news=384215/fun-but-needs-tweaks-holy-paladin-patch-12-2-tier-set-review",
-      "category": "PTR",
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "title": "Over 350 Items Buffed from Raids and End-Game in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-14T21:07:14.000Z"
     },
     {
-      "title": "Strong, but Not Rotationally Impactful: Devourer Demon Hunter Patch 12.2 Tier Set Review",
-      "url": "https://www.wowhead.com/news=384214/strong-but-not-rotationally-impactful-devourer-demon-hunter-patch-12-2-tier-set",
-      "category": "PTR",
-      "publishedAt": "2026-12-13T15:00:00.000Z"
+      "title": "[FIXED] Players Unable to Log into WoW: Forever After Patch Update",
+      "url": "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
+      "category": "Forever",
+      "publishedAt": "2026-12-14T19:12:06.000Z"
     },
     {
-      "title": "Interesting, but Bugged: Unholy Death Knight Patch 12.2 Tier Set Review",
-      "url": "https://www.wowhead.com/news=384206/interesting-but-bugged-unholy-death-knight-patch-12-2-tier-set-review",
-      "category": "PTR",
-      "publishedAt": "2026-12-12T19:00:00.000Z"
+      "title": "WoW: Midnight Survey Available for Some Players on Battle.net Launcher",
+      "url": "https://www.wowhead.com/news=384219/wow-midnight-survey-available-for-some-players-on-battle-net-launcher",
+      "category": "Live",
+      "publishedAt": "2026-12-14T19:09:46.000Z"
     },
     {
-      "title": "Lackluster Gameplay Implications: Survival Patch 12.2 Tier Set Review",
-      "url": "https://www.wowhead.com/news=384205/lackluster-gameplay-implications-survival-patch-12-2-tier-set-review",
-      "category": "PTR",
-      "publishedAt": "2026-12-12T15:00:00.000Z"
+      "title": "Midnight Patch 12.2 Delayed to Ensure Polished Experience, Breaking Eight Week Patch Cadence",
+      "url": "https://www.wowhead.com/news=384222/midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eight-week",
+      "category": "Live",
+      "publishedAt": "2026-12-14T18:02:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-14T05:37:14.434Z",
-  "generatedAt": "2026-12-14T05:37:14.240Z",
+  "newsUpdatedAt": "2026-12-14T23:25:56.439Z",
+  "generatedAt": "2026-12-14T23:25:56.180Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sun, 13 Dec 2026 23:37:13 -0600",
+  "newsFeedBuiltAt": "Mon, 14 Dec 2026 17:25:26 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

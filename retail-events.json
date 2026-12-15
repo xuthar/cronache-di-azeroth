@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:45:28.076Z",
+  "updatedAt": "2026-12-15T09:59:20.676Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -24,33 +24,6 @@
       "url": "https://www.wowhead.com/event=590"
     },
     {
-      "id": "wow-event-563-1796108400000@wowlazymacros.com",
-      "title": "Battleground Bonus Event",
-      "startAt": "2026-12-01T07:00:00.000Z",
-      "endAt": "2026-12-08T06:00:00.000Z",
-      "allDay": false,
-      "category": "PvP",
-      "url": "https://www.wowhead.com/event=563"
-    },
-    {
-      "id": "wow-event-565-1796108400000@wowlazymacros.com",
-      "title": "Pet Battle Bonus Event",
-      "startAt": "2026-12-01T07:00:00.000Z",
-      "endAt": "2026-12-08T06:00:00.000Z",
-      "allDay": false,
-      "category": "Bonus events",
-      "url": "https://www.wowhead.com/event=565"
-    },
-    {
-      "id": "wow-event-1669-1796108400000@wowlazymacros.com",
-      "title": "Timewalking Dungeon Event",
-      "startAt": "2026-12-01T07:00:00.000Z",
-      "endAt": "2026-12-08T06:00:00.000Z",
-      "allDay": false,
-      "category": "Timewalking",
-      "url": "https://www.wowhead.com/event=1669"
-    },
-    {
       "id": "wow-event-1425-1796108400000@wowlazymacros.com",
       "title": "Turbulent Timeways",
       "startAt": "2026-12-01T07:00:00.000Z",
@@ -60,15 +33,6 @@
       "url": "https://www.wowhead.com/event=1425"
     },
     {
-      "id": "wow-event-1120-1796112000000@wowlazymacros.com",
-      "title": "PvP Brawl: Classic Ashran",
-      "startAt": "2026-12-01T08:00:00.000Z",
-      "endAt": "2026-12-08T08:00:00.000Z",
-      "allDay": false,
-      "category": "PvP",
-      "url": "https://www.wowhead.com/event=1120"
-    },
-    {
       "id": "wow-event-479-1796493660000@wowlazymacros.com",
       "title": "Darkmoon Faire",
       "startAt": "2026-12-05T18:01:00.000Z",
@@ -76,15 +40,6 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=479"
-    },
-    {
-      "id": "wow-event-1052-1796601600000@wowlazymacros.com",
-      "title": "Wanderer's Festival",
-      "startAt": "2026-12-07T00:00:00.000Z",
-      "endAt": "2026-12-08T00:00:00.000Z",
-      "allDay": false,
-      "category": "World events",
-      "url": "https://www.wowhead.com/event=1052"
     },
     {
       "id": "wow-event-667-1796713200000@wowlazymacros.com",

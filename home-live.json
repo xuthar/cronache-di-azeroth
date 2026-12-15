@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-15T17:00:15.722Z"
+    "checkedAt": "2026-12-15T19:03:49.930Z"
   },
   "news": [
     {
-      "title": "Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper's Terrace in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in",
+      "title": "Ice Bear Claims World First 22/22 Raid Tier Completion in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-15T16:15:19.000Z"
+      "publishedAt": "2026-12-15T18:51:15.000Z"
     },
     {
-      "title": "Will It Be Memorable or Boring? Brewmaster Monk Tier Set Review for Patch 12.2",
-      "url": "https://www.wowhead.com/news=384234/will-it-be-memorable-or-boring-brewmaster-monk-tier-set-review-for-patch-12-2",
-      "category": "PTR",
-      "publishedAt": "2026-12-15T16:00:00.000Z"
-    },
-    {
-      "title": "The Shadow Priest Tier Set is in a Great Spot for Patch 12.2",
-      "url": "https://www.wowhead.com/news=384233/the-shadow-priest-tier-set-is-in-a-great-spot-for-patch-12-2",
-      "category": "PTR",
-      "publishedAt": "2026-12-15T14:00:00.000Z"
-    },
-    {
-      "title": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
+      "title": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-15T03:28:18.000Z"
+      "publishedAt": "2026-12-15T18:45:28.000Z"
+    },
+    {
+      "title": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
+      "url": "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
+      "category": "Forever",
+      "publishedAt": "2026-12-15T17:59:55.000Z"
+    },
+    {
+      "title": "Omnium Folio Damage and Healing Massively Buffed with Weekly Reset",
+      "url": "https://www.wowhead.com/news=384240/omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset",
+      "category": "Live",
+      "publishedAt": "2026-12-15T17:53:47.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-15T17:00:15.722Z",
-  "generatedAt": "2026-12-15T17:00:15.713Z",
+  "newsUpdatedAt": "2026-12-15T19:03:49.930Z",
+  "generatedAt": "2026-12-15T19:03:49.923Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 15 Dec 2026 10:59:58 -0600",
+  "newsFeedBuiltAt": "Tue, 15 Dec 2026 13:03:49 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

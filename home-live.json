@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-15T19:03:49.930Z"
+    "checkedAt": "2026-12-16T07:59:21.105Z"
   },
   "news": [
     {
-      "title": "Ice Bear Claims World First 22/22 Raid Tier Completion in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
+      "title": "Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon",
+      "url": "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
       "category": "Forever",
-      "publishedAt": "2026-12-15T18:51:15.000Z"
+      "publishedAt": "2026-12-16T02:14:42.000Z"
     },
     {
-      "title": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
+      "title": "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
+      "url": "https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow",
       "category": "Forever",
-      "publishedAt": "2026-12-15T18:45:28.000Z"
+      "publishedAt": "2026-12-16T01:50:32.000Z"
     },
     {
-      "title": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
-      "url": "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
+      "title": "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
+      "url": "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
       "category": "Forever",
-      "publishedAt": "2026-12-15T17:59:55.000Z"
+      "publishedAt": "2026-12-15T23:59:18.000Z"
     },
     {
-      "title": "Omnium Folio Damage and Healing Massively Buffed with Weekly Reset",
-      "url": "https://www.wowhead.com/news=384240/omnium-folio-damage-and-healing-massively-buffed-with-weekly-reset",
+      "title": "Extra Potions on Extra Life in Talebound - Patch 12.1.7 Hotfixes for December 15",
+      "url": "https://www.wowhead.com/news=384252/extra-potions-on-extra-life-in-talebound-patch-12-2-hotfixes-for-december-15",
       "category": "Live",
-      "publishedAt": "2026-12-15T17:53:47.000Z"
+      "publishedAt": "2026-12-15T23:05:33.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-15T19:03:49.930Z",
-  "generatedAt": "2026-12-15T19:03:49.923Z",
+  "newsUpdatedAt": "2026-12-16T07:59:21.105Z",
+  "generatedAt": "2026-12-16T07:59:21.097Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 15 Dec 2026 13:03:49 -0600",
+  "newsFeedBuiltAt": "Wed, 16 Dec 2026 01:59:20 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-17T19:16:43.730Z"
+    "checkedAt": "2026-12-17T22:54:25.376Z"
   },
   "news": [
+    {
+      "title": "Should WoW: Forever Introduce Raid Consumable Vendors?",
+      "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+      "category": "Forever",
+      "publishedAt": "2026-12-17T21:18:10.000Z"
+    },
     {
       "title": "Previously Removed Shop Mounts Return in Blizzard's \"Build-A-Bundle\"",
       "url": "https://www.wowhead.com/news=384283/previously-removed-shop-mounts-return-in-blizzards-build-a-bundle",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
       "category": "Forever",
       "publishedAt": "2026-12-17T18:12:48.000Z"
-    },
-    {
-      "title": "Midnight Season 2 Achievements and Rewards Being Removed Soon",
-      "url": "https://www.wowhead.com/news=384280/midnight-season-2-achievements-and-rewards-being-removed-soon",
-      "category": "Live",
-      "publishedAt": "2026-12-17T18:08:22.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-17T19:16:43.730Z",
-  "generatedAt": "2026-12-17T19:16:43.718Z",
+  "newsUpdatedAt": "2026-12-17T22:54:25.376Z",
+  "generatedAt": "2026-12-17T22:54:25.370Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 17 Dec 2026 13:16:37 -0600",
+  "newsFeedBuiltAt": "Thu, 17 Dec 2026 16:54:24 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

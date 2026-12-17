@@ -2,9 +2,21 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-17T07:08:48.974Z"
+    "checkedAt": "2026-12-17T14:28:58.857Z"
   },
   "news": [
+    {
+      "title": "Will Void Damage Throw Off the Balance of Balance Druids? Patch 12.2 Tier Set Review",
+      "url": "https://www.wowhead.com/news=384274/will-void-damage-throw-off-the-balance-of-balance-druids-patch-12-2-tier-set",
+      "category": "PTR",
+      "publishedAt": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
+      "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
+      "category": "Forever",
+      "publishedAt": "2026-12-17T07:20:49.000Z"
+    },
     {
       "title": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
       "url": "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
@@ -16,26 +28,14 @@
       "url": "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing",
       "category": "Forever",
       "publishedAt": "2026-12-17T00:17:58.000Z"
-    },
-    {
-      "title": "All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
-      "url": "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
-      "category": "Forever",
-      "publishedAt": "2026-12-16T22:39:23.000Z"
-    },
-    {
-      "title": "Hardcore WoW: Forever Now Available for PTR Testing - Patch 1.60.2 Development Notes",
-      "url": "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
-      "category": "Forever",
-      "publishedAt": "2026-12-16T21:28:55.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-17T07:08:48.974Z",
-  "generatedAt": "2026-12-17T07:08:48.968Z",
+  "newsUpdatedAt": "2026-12-17T14:28:58.856Z",
+  "generatedAt": "2026-12-17T14:28:58.850Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 17 Dec 2026 01:08:48 -0600",
+  "newsFeedBuiltAt": "Thu, 17 Dec 2026 08:28:58 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

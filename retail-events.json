@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:42:01.810Z",
+  "updatedAt": "2026-12-17T12:53:03.155Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -733,6 +733,24 @@
       "allDay": false,
       "category": "PvP",
       "url": "https://www.wowhead.com/event=1240"
+    },
+    {
+      "id": "wow-event-559-1813046400000@wowlazymacros.com",
+      "title": "Outland Timewalking Dungeon Event",
+      "startAt": "2027-06-15T08:00:00.000Z",
+      "endAt": "2027-06-22T07:00:00.000Z",
+      "allDay": false,
+      "category": "Timewalking",
+      "url": "https://www.wowhead.com/event=559"
+    },
+    {
+      "id": "wow-event-1233-1813050000000@wowlazymacros.com",
+      "title": "PvP Brawl: Shado-Pan Showdown",
+      "startAt": "2027-06-15T09:00:00.000Z",
+      "endAt": "2027-06-22T09:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=1233"
     }
   ]
 }

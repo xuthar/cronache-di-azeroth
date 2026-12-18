@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-18T19:51:11.913Z"
+    "checkedAt": "2026-12-18T23:14:01.611Z"
   },
   "news": [
+    {
+      "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
+      "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
+      "category": "PTR",
+      "publishedAt": "2026-12-18T22:45:07.000Z"
+    },
+    {
+      "title": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
+      "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
+      "category": "Forever",
+      "publishedAt": "2026-12-18T22:15:31.000Z"
+    },
+    {
+      "title": "Another Secret Quest Chain Discovered in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-18T22:08:31.000Z"
+    },
     {
       "title": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
       "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
       "category": "Forever",
       "publishedAt": "2026-12-18T19:09:48.000Z"
-    },
-    {
-      "title": "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
-      "category": "Forever",
-      "publishedAt": "2026-12-18T18:32:38.000Z"
-    },
-    {
-      "title": "New Dinosaur Mount and Pet in January 2027 Trading Post Preview",
-      "url": "https://www.wowhead.com/news=384300/new-dinosaur-mount-and-pet-in-january-2027-trading-post-preview",
-      "category": "Live",
-      "publishedAt": "2026-12-18T18:16:09.000Z"
-    },
-    {
-      "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
-      "url": "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
-      "category": "WoW",
-      "publishedAt": "2026-12-18T18:09:20.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-18T19:51:11.913Z",
-  "generatedAt": "2026-12-18T19:51:11.906Z",
+  "newsUpdatedAt": "2026-12-18T23:14:01.610Z",
+  "generatedAt": "2026-12-18T23:14:01.516Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 18 Dec 2026 13:51:05 -0600",
+  "newsFeedBuiltAt": "Fri, 18 Dec 2026 17:13:55 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

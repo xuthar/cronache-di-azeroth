@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-19T02:20:56.691Z"
+    "checkedAt": "2026-12-19T08:13:52.219Z"
   },
   "news": [
+    {
+      "title": "Xbox Announces Warcraft Television Series in Development",
+      "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
+      "category": "WoW",
+      "publishedAt": "2026-12-19T06:24:25.000Z"
+    },
     {
       "title": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
       "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
       "category": "PTR",
       "publishedAt": "2026-12-18T22:45:07.000Z"
-    },
-    {
-      "title": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
-      "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
-      "category": "Forever",
-      "publishedAt": "2026-12-18T22:15:31.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-19T02:20:56.691Z",
-  "generatedAt": "2026-12-19T02:20:56.682Z",
+  "newsUpdatedAt": "2026-12-19T08:13:52.218Z",
+  "generatedAt": "2026-12-19T08:13:51.999Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 18 Dec 2026 20:20:53 -0600",
+  "newsFeedBuiltAt": "Sat, 19 Dec 2026 02:13:51 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

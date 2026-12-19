@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797712877,
+  "exportedAt": 1797721519,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797712877,
+      "checkedAt": 1797721519,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797712877,
+          "snapshotAt": 1797721519,
           "inProgressCount": 15,
           "completedCount": 363,
           "inProgress": [
@@ -2093,7 +2093,7 @@
               "briefing": "I am the new magistrate of Southshore, recently assigned after the assassination of the previous magistrate. The assassins were never found, but through our…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 536,
@@ -2129,7 +2129,7 @@
               "briefing": "Ain't nothin' that irks me more than losin' these here beautiful horses. And believe me, we've lost quite a few between them pesky undead…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 690,
@@ -3596,7 +3596,7 @@
               "briefing": "Worked a bit o' a trade with the Dun Garok brew-kin. We're not the only ones missin' the vineyards of the Fallrook family, it…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98284,
@@ -3725,12 +3725,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            505,
-            564,
-            98071
-          ],
-          "comparedWithSnapshotAt": 1797702109,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1797712877,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3746,7 +3742,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1797712877
+        "profileCheckedAt": 1797721519
       }
     }
   ],

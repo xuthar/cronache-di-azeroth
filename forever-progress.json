@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797686162,
+  "exportedAt": 1797702109,
   "characters": [
     {
       "id": "xuthar",
@@ -22,17 +22,33 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797686162,
+      "checkedAt": 1797702109,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797686162,
+          "snapshotAt": 1797702109,
           "inProgressCount": 18,
           "completedCount": 360,
           "inProgress": [
             {
-              "id": 500,
-              "name": "Crushridge Bounty"
+              "id": 98459,
+              "name": "A Lack of Virtue"
+            },
+            {
+              "id": 98071,
+              "name": "Brewer's Trade"
+            },
+            {
+              "id": 559,
+              "name": "Farren's Proof"
+            },
+            {
+              "id": 565,
+              "name": "Bartolo's Yeti Fur Cloak"
+            },
+            {
+              "id": 1078,
+              "name": "Retrieval for Mauren"
             },
             {
               "id": 377,
@@ -47,20 +63,20 @@
               "name": "Hints of a New Plague?"
             },
             {
-              "id": 565,
-              "name": "Bartolo's Yeti Fur Cloak"
-            },
-            {
-              "id": 1078,
-              "name": "Retrieval for Mauren"
-            },
-            {
               "id": 971,
               "name": "Knowledge in the Deeps"
             },
             {
-              "id": 92432,
-              "name": "An Alarming Request"
+              "id": 98463,
+              "name": "Talk of the Town"
+            },
+            {
+              "id": 92489,
+              "name": "Power Overwhelming"
+            },
+            {
+              "id": 6981,
+              "name": "The Glowing Shard"
             },
             {
               "id": 540,
@@ -71,36 +87,20 @@
               "name": "Syndicate Assassins"
             },
             {
-              "id": 564,
-              "name": "Costly Menace"
-            },
-            {
-              "id": 559,
-              "name": "Farren's Proof"
-            },
-            {
               "id": 2926,
               "name": "Gnogaine"
             },
             {
-              "id": 6981,
-              "name": "The Glowing Shard"
+              "id": 92432,
+              "name": "An Alarming Request"
             },
             {
-              "id": 98459,
-              "name": "A Lack of Virtue"
+              "id": 564,
+              "name": "Costly Menace"
             },
             {
-              "id": 98071,
-              "name": "Brewer's Trade"
-            },
-            {
-              "id": 92489,
-              "name": "Power Overwhelming"
-            },
-            {
-              "id": 98463,
-              "name": "Talk of the Town"
+              "id": 500,
+              "name": "Crushridge Bounty"
             }
           ],
           "completedQuestIds": [
@@ -3708,7 +3708,7 @@
             }
           ],
           "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1797637450,
+          "comparedWithSnapshotAt": 1797686162,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3719,12 +3719,12 @@
           "equippedCount": 15
         },
         "reputations": {
-          "trackedCount": 7
+          "trackedCount": 5
         },
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1797686162
+        "profileCheckedAt": 1797702109
       }
     }
   ],

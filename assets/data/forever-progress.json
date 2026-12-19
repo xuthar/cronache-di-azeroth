@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797189358,
+  "exportedAt": 1797712877,
   "characters": [
     {
       "id": "xuthar",
@@ -17,22 +17,34 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 360,
+      "questsCompleted": 363,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797189358,
+      "checkedAt": 1797712877,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797189358,
-          "inProgressCount": 18,
-          "completedCount": 360,
+          "snapshotAt": 1797712877,
+          "inProgressCount": 15,
+          "completedCount": 363,
           "inProgress": [
             {
-              "id": 500,
-              "name": "Crushridge Bounty"
+              "id": 98459,
+              "name": "A Lack of Virtue"
+            },
+            {
+              "id": 559,
+              "name": "Farren's Proof"
+            },
+            {
+              "id": 565,
+              "name": "Bartolo's Yeti Fur Cloak"
+            },
+            {
+              "id": 1078,
+              "name": "Retrieval for Mauren"
             },
             {
               "id": 377,
@@ -47,60 +59,36 @@
               "name": "Hints of a New Plague?"
             },
             {
-              "id": 565,
-              "name": "Bartolo's Yeti Fur Cloak"
-            },
-            {
-              "id": 1078,
-              "name": "Retrieval for Mauren"
-            },
-            {
               "id": 971,
               "name": "Knowledge in the Deeps"
             },
             {
-              "id": 92432,
-              "name": "An Alarming Request"
-            },
-            {
-              "id": 540,
-              "name": "Preserving Knowledge"
-            },
-            {
-              "id": 505,
-              "name": "Syndicate Assassins"
-            },
-            {
-              "id": 564,
-              "name": "Costly Menace"
-            },
-            {
-              "id": 559,
-              "name": "Farren's Proof"
-            },
-            {
-              "id": 2926,
-              "name": "Gnogaine"
-            },
-            {
-              "id": 6981,
-              "name": "The Glowing Shard"
-            },
-            {
-              "id": 98459,
-              "name": "A Lack of Virtue"
-            },
-            {
-              "id": 98071,
-              "name": "Brewer's Trade"
+              "id": 98463,
+              "name": "Talk of the Town"
             },
             {
               "id": 92489,
               "name": "Power Overwhelming"
             },
             {
-              "id": 98463,
-              "name": "Talk of the Town"
+              "id": 6981,
+              "name": "The Glowing Shard"
+            },
+            {
+              "id": 540,
+              "name": "Preserving Knowledge"
+            },
+            {
+              "id": 2926,
+              "name": "Gnogaine"
+            },
+            {
+              "id": 92432,
+              "name": "An Alarming Request"
+            },
+            {
+              "id": 500,
+              "name": "Crushridge Bounty"
             }
           ],
           "completedQuestIds": [
@@ -285,9 +273,11 @@
             401,
             434,
             453,
+            505,
             536,
             538,
             555,
+            564,
             690,
             783,
             1097,
@@ -450,6 +440,7 @@
             97967,
             97972,
             97973,
+            98071,
             98284,
             98286,
             98372,
@@ -2096,13 +2087,22 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 505,
+              "title": "Syndicate Assassins",
+              "area": "Alterac Mountains",
+              "briefing": "I am the new magistrate of Southshore, recently assigned after the assassination of the previous magistrate. The assassins were never found, but through our…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 536,
               "title": "Down the Coast",
               "area": "Hillsbrad Foothills",
               "briefing": "Transferred from the Stormwind city guard to Southshore, a town that should be abandoned by the looks of it... Smell of the harbor day…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 538,
@@ -2118,6 +2118,15 @@
               "title": "Soothing Turtle Bisque",
               "area": "Hillsbrad Foothills",
               "briefing": "If there's one thing you'll learn about Southshore it's that we have some of the best cuisine north of Stormwind! Take my secret recipe…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 564,
+              "title": "Costly Menace",
+              "area": "Hillsbrad Foothills",
+              "briefing": "Ain't nothin' that irks me more than losin' these here beautiful horses. And believe me, we've lost quite a few between them pesky undead…",
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "BlizzardStaticForeverEU"
@@ -2399,7 +2408,7 @@
               "briefing": "Stormwind -- such a bustling hub of activity. I have traveled from afar to seek help. Often it is heard that brave adventurers roam…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 3903,
@@ -2570,7 +2579,7 @@
               "briefing": "Who says that the undead don't know anything about cooking? Take my secret recipe for Turtle Bisque, for example. I've known folks that would…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 78142,
@@ -3371,7 +3380,7 @@
               "briefing": "Pleasure to make yer acquaintance! Name's Borgus, of the one and only Steelhand family. You can always count on a Steelhand fer a fair…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 97901,
@@ -3581,6 +3590,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 98071,
+              "title": "Brewer's Trade",
+              "area": "Hillsbrad Foothills",
+              "briefing": "Worked a bit o' a trade with the Dun Garok brew-kin. We're not the only ones missin' the vineyards of the Fallrook family, it…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 98284,
               "title": "Camping 101: Enchanting",
               "area": "Camping",
@@ -3708,13 +3726,11 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            536,
-            555,
-            3765,
-            7321,
-            97894
+            505,
+            564,
+            98071
           ],
-          "comparedWithSnapshotAt": 1797169871,
+          "comparedWithSnapshotAt": 1797702109,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3725,12 +3741,12 @@
           "equippedCount": 15
         },
         "reputations": {
-          "trackedCount": 7
+          "trackedCount": 5
         },
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1797189358
+        "profileCheckedAt": 1797712877
       }
     }
   ],

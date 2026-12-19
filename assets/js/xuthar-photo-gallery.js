@@ -545,6 +545,60 @@
   groups.unshift({id:"southshore-photos",label:"13 December 2026 · Hillsbrad Foothills",heading:"Southshore · Where the Salt Road Begins",kind:"southshore",note:"Four 1920 × 1080 screenshots · harbour and the inland road"});
   photos.unshift(...[{"src": "assets/images/screenshots/cookbook-2026-12-13-191917.webp", "time": "19:19:17", "title": "A sail off the pier", "desc": "A ship with gold sails approaches a wooden pier beneath a red banner.", "group": "cookbook", "anchor": "cookbook-191917"}, {"src": "assets/images/screenshots/cookbook-2026-12-13-191947.webp", "time": "19:19:47", "title": "Below deck", "desc": "Lanterns light the wooden tables, ropes and beams below deck.", "group": "cookbook", "anchor": "cookbook-191947"}, {"src": "assets/images/screenshots/cookbook-2026-12-13-192202.webp", "time": "19:22:02", "title": "Blue lights at the landing", "desc": "Blue lamps line a busy pier in the haze.", "group": "cookbook", "anchor": "cookbook-192202"}, {"src": "assets/images/screenshots/cookbook-2026-12-13-192747.webp", "time": "19:27:47", "title": "The last light over the water", "desc": "An empty stretch of pier framed by an arch and the low orange sun.", "group": "cookbook", "anchor": "cookbook-192747"}, {"src": "assets/images/screenshots/cookbook-2026-12-13-193459.webp", "time": "19:34:59", "title": "The first lamps in the woods", "desc": "A blue lamp stands by the dark forest path.", "group": "cookbook", "anchor": "cookbook-193459"}, {"src": "assets/images/screenshots/cookbook-2026-12-13-195753.webp", "time": "19:57:53", "title": "A light of his own", "desc": "An orange flame lights the stones beneath Xuthar on the forest road.", "group": "cookbook", "anchor": "cookbook-195753"}, {"src": "assets/images/screenshots/cookbook-2026-12-13-201039.webp", "time": "20:10:39", "title": "Shandrina at Silverwind Refuge", "desc": "Xuthar faces Shandrina on a balcony washed in blue light.", "group": "cookbook", "anchor": "cookbook-201039"}]);
   groups.unshift({id:"cookbook-photos",label:"13 December 2026 · Evening voyage",heading:"A Sea Crossing for Supper",kind:"cookbook",note:"Seven Full HD screenshots · the crossing, the forest road and Shandrina"});
+  photos.unshift(...[
+  {
+    "time": "20:33:43",
+    "src": "assets/images/screenshots/hillsbrad-2026-12-19-203343.webp",
+    "title": "A lion on the ridge",
+    "desc": "A Mountain Lion stands against the orange sky above Xuthar.",
+    "group": "hillsbrad-night",
+    "anchor": "hillsbrad-night-203343",
+    "dateLabel": "19 Dec"
+  },
+  {
+    "time": "20:34:23",
+    "src": "assets/images/screenshots/hillsbrad-2026-12-19-203423.webp",
+    "title": "Roofs below the ridge",
+    "desc": "Blue roofs and autumn trees fill the valley beyond the fallen lion.",
+    "group": "hillsbrad-night",
+    "anchor": "hillsbrad-night-203423",
+    "dateLabel": "19 Dec"
+  },
+  {
+    "time": "20:34:27",
+    "src": "assets/images/screenshots/hillsbrad-2026-12-19-203427.webp",
+    "title": "The last of the sunset",
+    "desc": "The same hillside from a wider angle, with red pines and the valley below.",
+    "group": "hillsbrad-night",
+    "anchor": "hillsbrad-night-203427",
+    "dateLabel": "19 Dec"
+  },
+  {
+    "time": "21:16:10",
+    "src": "assets/images/screenshots/hillsbrad-2026-12-19-211610.webp",
+    "title": "A lantern between the pines",
+    "desc": "Snow drifts through the dark trees; a distant lantern and the blue tip of Xuthar’s staff are still visible.",
+    "group": "hillsbrad-night",
+    "anchor": "hillsbrad-night-211610",
+    "dateLabel": "19 Dec"
+  },
+  {
+    "time": "21:21:21",
+    "src": "assets/images/screenshots/hillsbrad-2026-12-19-212121.webp",
+    "title": "Fire among the stones",
+    "desc": "Xuthar approaches a fire and a canvas shelter on the dark slope.",
+    "group": "hillsbrad-night",
+    "anchor": "hillsbrad-night-212121",
+    "dateLabel": "19 Dec"
+  }
+]);
+  groups.unshift({
+  "id": "hillsbrad-night-photos",
+  "label": "19 December 2026 · Hillsbrad and the Alterac road",
+  "heading": "The Last Light on the Ridge",
+  "kind": "hillsbrad-night",
+  "note": "Five Full HD gameplay captures · sunset, snowfall and a campfire"
+});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -572,6 +626,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#hillsbrad-night-photos","Hillsbrad after dark · 19 Dec"],
     ["#cookbook-photos","The cookbook voyage · 13 Dec"],
     ["#southshore-photos","Southshore · 13 Dec"],
     ["#hall-of-thanes-photos","The Hall of Thanes · 4 Dec"],

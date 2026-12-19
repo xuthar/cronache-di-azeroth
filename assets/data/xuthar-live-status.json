@@ -4,13 +4,13 @@
   "realm": "Forever EU · RP PvE",
   "status": "unknown",
   "statusConfirmed": false,
-  "zone": "Ashenvale",
-  "location": "Silverwind Refuge, Ashenvale · last photographed · current position unconfirmed",
+  "zone": "Hillsbrad Foothills",
+  "location": "Evening report from Hillsbrad and the Alterac road · current position unconfirmed",
   "coordinates": null,
-  "activity": "Level 31 · 360 completed quest IDs · 18 active",
-  "reportedOn": "2026-12-13",
-  "updatedAt": "2026-12-13T19:15:58+00:00",
-  "note": "The official refresh confirms level and quest counts. Location comes from the Shandrina screenshot, not the profile API.",
+  "activity": "Level 31 · 363 completed quest IDs · 15 active",
+  "reportedOn": "2026-12-19",
+  "updatedAt": "2026-12-19T20:41:17Z",
+  "note": "Five original gameplay photographs. Forced Blizzard EU refresh confirms three quest completions, not live position.",
   "level": 31,
-  "statusLabel": "LEVEL 31 · SILVERWIND REFUGE"
+  "statusLabel": "LEVEL 31 · HILLSBRAD AFTER DARK"
 }

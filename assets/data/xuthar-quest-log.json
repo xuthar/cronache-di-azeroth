@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-13",
-  "location": "Silverwind Refuge, Ashenvale (last photographed); current position unconfirmed",
-  "source": "Forced Blizzard Forever EU refresh and seven player screenshots",
-  "scope": "Five new official completed quest IDs since the afternoon audit; 18 active. Images establish the last photographed setting, not a live location.",
+  "recordedAt": "2026-12-19",
+  "location": "Hillsbrad and the Alterac road in the evening report; live position unconfirmed",
+  "source": "Forced Blizzard EU sync and five original gameplay captures",
+  "scope": "Three new official completions; 15 active. Screenshots do not establish coordinates or hand-in times.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -38,12 +38,36 @@
   ],
   "active": [
     {
-      "id": 500,
-      "name": "Crushridge Bounty",
+      "id": 98459,
+      "name": "A Lack of Virtue",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=500"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98459"
+    },
+    {
+      "id": 559,
+      "name": "Farren's Proof",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=559"
+    },
+    {
+      "id": 565,
+      "name": "Bartolo's Yeti Fur Cloak",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=565"
+    },
+    {
+      "id": 1078,
+      "name": "Retrieval for Mauren",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1078"
     },
     {
       "id": 377,
@@ -70,22 +94,6 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=659"
     },
     {
-      "id": 565,
-      "name": "Bartolo's Yeti Fur Cloak",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=565"
-    },
-    {
-      "id": 1078,
-      "name": "Retrieval for Mauren",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=1078"
-    },
-    {
       "id": 971,
       "name": "Knowledge in the Deeps",
       "status": "active",
@@ -94,76 +102,12 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=971"
     },
     {
-      "id": 92432,
-      "name": "An Alarming Request",
+      "id": 98463,
+      "name": "Talk of the Town",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=92432"
-    },
-    {
-      "id": 540,
-      "name": "Preserving Knowledge",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=540"
-    },
-    {
-      "id": 505,
-      "name": "Syndicate Assassins",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=505"
-    },
-    {
-      "id": 564,
-      "name": "Costly Menace",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=564"
-    },
-    {
-      "id": 559,
-      "name": "Farren's Proof",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=559"
-    },
-    {
-      "id": 2926,
-      "name": "Gnogaine",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=2926"
-    },
-    {
-      "id": 6981,
-      "name": "The Glowing Shard",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=6981"
-    },
-    {
-      "id": 98459,
-      "name": "A Lack of Virtue",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=98459"
-    },
-    {
-      "id": 98071,
-      "name": "Brewer's Trade",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=98071"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98463"
     },
     {
       "id": 92489,
@@ -174,12 +118,44 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=92489"
     },
     {
-      "id": 98463,
-      "name": "Talk of the Town",
+      "id": 6981,
+      "name": "The Glowing Shard",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=98463"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=6981"
+    },
+    {
+      "id": 540,
+      "name": "Preserving Knowledge",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=540"
+    },
+    {
+      "id": 2926,
+      "name": "Gnogaine",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2926"
+    },
+    {
+      "id": 92432,
+      "name": "An Alarming Request",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=92432"
+    },
+    {
+      "id": 500,
+      "name": "Crushridge Bounty",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=500"
     }
   ],
   "historical": [
@@ -5239,8 +5215,8 @@
       "narrativeContinuity": "Xuthar has travelled to the western edge of the forest following the Riverpaw hunt; the next full chapter can begin after his entry into Westfall."
     }
   ],
-  "latestPhotographedZone": "Silverwind Refuge, Ashenvale",
-  "latestPhotographedAt": "2026-12-13 20:10:39",
+  "latestPhotographedZone": "Hillsbrad & the road toward Alterac",
+  "latestPhotographedAt": "2026-12-19 21:21:21",
   "currentJourney": {
     "date": "2026-12-03",
     "zone": "Tirisfal Glades",
@@ -9934,14 +9910,26 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1797189358,
+    "checkedAt": 1797712877,
     "level": 31,
-    "completedCount": 360,
-    "activeCount": 18,
+    "completedCount": 363,
+    "activeCount": 15,
     "active": [
       {
-        "id": 500,
-        "name": "Crushridge Bounty"
+        "id": 98459,
+        "name": "A Lack of Virtue"
+      },
+      {
+        "id": 559,
+        "name": "Farren's Proof"
+      },
+      {
+        "id": 565,
+        "name": "Bartolo's Yeti Fur Cloak"
+      },
+      {
+        "id": 1078,
+        "name": "Retrieval for Mauren"
       },
       {
         "id": 377,
@@ -9956,64 +9944,40 @@
         "name": "Hints of a New Plague?"
       },
       {
-        "id": 565,
-        "name": "Bartolo's Yeti Fur Cloak"
-      },
-      {
-        "id": 1078,
-        "name": "Retrieval for Mauren"
-      },
-      {
         "id": 971,
         "name": "Knowledge in the Deeps"
       },
       {
-        "id": 92432,
-        "name": "An Alarming Request"
-      },
-      {
-        "id": 540,
-        "name": "Preserving Knowledge"
-      },
-      {
-        "id": 505,
-        "name": "Syndicate Assassins"
-      },
-      {
-        "id": 564,
-        "name": "Costly Menace"
-      },
-      {
-        "id": 559,
-        "name": "Farren's Proof"
-      },
-      {
-        "id": 2926,
-        "name": "Gnogaine"
-      },
-      {
-        "id": 6981,
-        "name": "The Glowing Shard"
-      },
-      {
-        "id": 98459,
-        "name": "A Lack of Virtue"
-      },
-      {
-        "id": 98071,
-        "name": "Brewer's Trade"
+        "id": 98463,
+        "name": "Talk of the Town"
       },
       {
         "id": 92489,
         "name": "Power Overwhelming"
       },
       {
-        "id": 98463,
-        "name": "Talk of the Town"
+        "id": 6981,
+        "name": "The Glowing Shard"
+      },
+      {
+        "id": 540,
+        "name": "Preserving Knowledge"
+      },
+      {
+        "id": 2926,
+        "name": "Gnogaine"
+      },
+      {
+        "id": 92432,
+        "name": "An Alarming Request"
+      },
+      {
+        "id": 500,
+        "name": "Crushridge Bounty"
       }
     ]
   },
-  "lastEditorialUpdate": "2026-12-13",
+  "lastEditorialUpdate": "2026-12-19",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -12555,5 +12519,164 @@
     "source": "Blizzard official EU live-blizzard branch · forced refresh",
     "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/49038380804/attempts/3",
     "note": "No hand-in times, live position or Cooking skill value inferred."
+  },
+  "officialQuestAuditDec19": {
+    "previousPublished": {
+      "checkedAt": 1797702109,
+      "level": 31,
+      "completedCount": 360,
+      "activeCount": 18,
+      "active": [
+        {
+          "id": 98459,
+          "name": "A Lack of Virtue"
+        },
+        {
+          "id": 98071,
+          "name": "Brewer's Trade"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 505,
+          "name": "Syndicate Assassins"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 564,
+          "name": "Costly Menace"
+        },
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1797712877,
+      "level": 31,
+      "completedCount": 363,
+      "activeCount": 15,
+      "active": [
+        {
+          "id": 98459,
+          "name": "A Lack of Virtue"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      505,
+      564,
+      98071
+    ],
+    "newActive": [],
+    "source": "Blizzard official EU live-blizzard · forced refresh",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/50518762504/attempts/2",
+    "note": "Completion verified, exact hand-in times and scene locations not inferred."
   }
 }

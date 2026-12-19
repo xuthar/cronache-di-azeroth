@@ -1144,6 +1144,53 @@ plans.push({
 });
 const cookbookDay = plans.find(day => day.date === "2026-12-13");
 if (cookbookDay) cookbookDay.sideStory = {"id": "sea-crossing-for-supper", "title": "A Sea Crossing for Supper", "summary": "At level 31, Xuthar discovers that a Shadow Priest can still lose an argument with a frying pan. One burnt supper sends him across the Great Sea and into Ashenvale to buy Shandrina’s Expert Cookbook.", "photo": "assets/images/screenshots/cookbook-2026-12-13-201039.webp", "alt": "Xuthar faces Shandrina on a balcony washed in blue light.", "report": "ashenvale-cookbook-2026-12-13.html", "book": "book.html?character=xuthar#x-dec13-supper-ash", "gallery": "gallery.html#cookbook-photos", "record": "Level 31 · 360 completed quest IDs · 18 active · 20:15 CET · Blizzard EU"};
+plans.push({
+  "date": "2026-12-19",
+  "day": "Saturday, 19 December",
+  "title": "The Last Light on the Ridge",
+  "place": "Hillsbrad & the road toward Alterac",
+  "level": "Level 31",
+  "summary": "A mountain lion above the blue roofs, snow between the pines and a single fire on the dark slope. Three assignments are now confirmed complete: Costly Menace, Syndicate Assassins and Brewer’s Trade.",
+  "stops": [
+    {
+      "time": "20:33:43 · screenshot",
+      "title": "A lion on the ridge",
+      "description": "A Mountain Lion stands against the orange sky above Xuthar."
+    },
+    {
+      "time": "20:34:23 · screenshot",
+      "title": "Roofs below the ridge",
+      "description": "Blue roofs and autumn trees fill the valley beyond the fallen lion."
+    },
+    {
+      "time": "20:34:27 · screenshot",
+      "title": "The last of the sunset",
+      "description": "The same hillside from a wider angle, with red pines and the valley below."
+    },
+    {
+      "time": "21:16:10 · screenshot",
+      "title": "A lantern between the pines",
+      "description": "Snow drifts through the dark trees; a distant lantern and the blue tip of Xuthar’s staff are still visible."
+    },
+    {
+      "time": "21:21:21 · screenshot",
+      "title": "Fire among the stones",
+      "description": "Xuthar approaches a fire and a canvas shelter on the dark slope."
+    },
+    {
+      "time": "21:41 CET · Blizzard EU refresh",
+      "title": "Level 31 · 363 completed quest IDs · 15 active",
+      "description": "Newly confirmed: Costly Menace #564, Syndicate Assassins #505 and Brewer’s Trade #98071. No exact hand-in times or live location supplied."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec19-lion-ridge",
+  "bookLabel": "Read chapters 389–391",
+  "reportUrl": "hillsbrad-2026-12-19.html",
+  "reportLabel": "Read the full Hillsbrad dispatch",
+  "bookAnchor": "x-dec19-lion-ridge",
+  "photo": "assets/images/screenshots/hillsbrad-2026-12-19-203423.webp",
+  "photoCaption": "Above the valley · original gameplay capture, 20:34:23"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

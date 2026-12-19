@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:56:53.802Z",
+  "updatedAt": "2026-12-19T20:44:26.906Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -13,15 +13,6 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=1425"
-    },
-    {
-      "id": "wow-event-479-1796493660000@wowlazymacros.com",
-      "title": "Darkmoon Faire",
-      "startAt": "2026-12-05T18:01:00.000Z",
-      "endAt": "2026-12-12T17:59:00.000Z",
-      "allDay": false,
-      "category": "World events",
-      "url": "https://www.wowhead.com/event=479"
     },
     {
       "id": "wow-event-667-1796713200000@wowlazymacros.com",

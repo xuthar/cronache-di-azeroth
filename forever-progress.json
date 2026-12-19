@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1797702109,
+  "exportedAt": 1797712877,
   "characters": [
     {
       "id": "xuthar",
@@ -17,26 +17,22 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 360,
+      "questsCompleted": 363,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1797702109,
+      "checkedAt": 1797712877,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1797702109,
-          "inProgressCount": 18,
-          "completedCount": 360,
+          "snapshotAt": 1797712877,
+          "inProgressCount": 15,
+          "completedCount": 363,
           "inProgress": [
             {
               "id": 98459,
               "name": "A Lack of Virtue"
-            },
-            {
-              "id": 98071,
-              "name": "Brewer's Trade"
             },
             {
               "id": 559,
@@ -83,20 +79,12 @@
               "name": "Preserving Knowledge"
             },
             {
-              "id": 505,
-              "name": "Syndicate Assassins"
-            },
-            {
               "id": 2926,
               "name": "Gnogaine"
             },
             {
               "id": 92432,
               "name": "An Alarming Request"
-            },
-            {
-              "id": 564,
-              "name": "Costly Menace"
             },
             {
               "id": 500,
@@ -285,9 +273,11 @@
             401,
             434,
             453,
+            505,
             536,
             538,
             555,
+            564,
             690,
             783,
             1097,
@@ -450,6 +440,7 @@
             97967,
             97972,
             97973,
+            98071,
             98284,
             98286,
             98372,
@@ -2096,6 +2087,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 505,
+              "title": "Syndicate Assassins",
+              "area": "Alterac Mountains",
+              "briefing": "I am the new magistrate of Southshore, recently assigned after the assassination of the previous magistrate. The assassins were never found, but through our…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 536,
               "title": "Down the Coast",
               "area": "Hillsbrad Foothills",
@@ -2121,6 +2121,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 564,
+              "title": "Costly Menace",
+              "area": "Hillsbrad Foothills",
+              "briefing": "Ain't nothin' that irks me more than losin' these here beautiful horses. And believe me, we've lost quite a few between them pesky undead…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 690,
@@ -3581,6 +3590,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 98071,
+              "title": "Brewer's Trade",
+              "area": "Hillsbrad Foothills",
+              "briefing": "Worked a bit o' a trade with the Dun Garok brew-kin. We're not the only ones missin' the vineyards of the Fallrook family, it…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 98284,
               "title": "Camping 101: Enchanting",
               "area": "Camping",
@@ -3707,8 +3725,12 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1797686162,
+          "newlyObservedCompletedIds": [
+            505,
+            564,
+            98071
+          ],
+          "comparedWithSnapshotAt": 1797702109,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3724,7 +3746,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1797702109
+        "profileCheckedAt": 1797712877
       }
     }
   ],

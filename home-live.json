@@ -2,9 +2,21 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-18T23:14:01.611Z"
+    "checkedAt": "2026-12-19T02:20:56.691Z"
   },
   "news": [
+    {
+      "title": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
+      "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
+      "category": "Forever",
+      "publishedAt": "2026-12-19T01:52:49.000Z"
+    },
+    {
+      "title": "Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team",
+      "url": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
+      "category": "Forever",
+      "publishedAt": "2026-12-19T01:28:19.000Z"
+    },
     {
       "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
       "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
@@ -16,26 +28,14 @@
       "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
       "category": "Forever",
       "publishedAt": "2026-12-18T22:15:31.000Z"
-    },
-    {
-      "title": "Another Secret Quest Chain Discovered in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
-      "category": "Forever",
-      "publishedAt": "2026-12-18T22:08:31.000Z"
-    },
-    {
-      "title": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
-      "category": "Forever",
-      "publishedAt": "2026-12-18T19:09:48.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-18T23:14:01.610Z",
-  "generatedAt": "2026-12-18T23:14:01.516Z",
+  "newsUpdatedAt": "2026-12-19T02:20:56.691Z",
+  "generatedAt": "2026-12-19T02:20:56.682Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Fri, 18 Dec 2026 17:13:55 -0600",
+  "newsFeedBuiltAt": "Fri, 18 Dec 2026 20:20:53 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

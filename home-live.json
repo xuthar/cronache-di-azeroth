@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-19T14:22:13.356Z"
+    "checkedAt": "2026-12-19T18:39:02.475Z"
   },
   "news": [
+    {
+      "title": "Astalor Nemesis Boss Preview on Patch 12.2 PTR",
+      "url": "https://www.wowhead.com/news=384175/astalor-nemesis-boss-preview-on-patch-12-2-ptr",
+      "category": "PTR",
+      "publishedAt": "2026-12-19T15:00:00.000Z"
+    },
     {
       "title": "Xbox Announces Warcraft Television Series in Development",
       "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
       "category": "Forever",
       "publishedAt": "2026-12-19T01:28:19.000Z"
-    },
-    {
-      "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
-      "url": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
-      "category": "PTR",
-      "publishedAt": "2026-12-18T22:45:07.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-19T14:22:13.356Z",
-  "generatedAt": "2026-12-19T14:22:13.347Z",
+  "newsUpdatedAt": "2026-12-19T18:39:02.475Z",
+  "generatedAt": "2026-12-19T18:39:02.467Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sat, 19 Dec 2026 08:22:12 -0600",
+  "newsFeedBuiltAt": "Sat, 19 Dec 2026 12:39:02 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-20T10:57:10.483Z"
+    "checkedAt": "2026-12-20T16:04:18.085Z"
   },
   "news": [
+    {
+      "title": "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
+      "url": "https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions",
+      "category": "WoW",
+      "publishedAt": "2026-12-20T15:00:00.000Z"
+    },
     {
       "title": "Naga, Titan, and Kirin Tor Decor Available with Four New Endeavors in Patch 12.2",
       "url": "https://www.wowhead.com/news=384231/naga-titan-and-kirin-tor-decor-available-with-four-new-endeavors-in-patch-12-2",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
       "category": "WoW",
       "publishedAt": "2026-12-19T06:24:25.000Z"
-    },
-    {
-      "title": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
-      "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
-      "category": "Forever",
-      "publishedAt": "2026-12-19T01:52:49.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-20T10:57:10.482Z",
-  "generatedAt": "2026-12-20T10:57:10.474Z",
+  "newsUpdatedAt": "2026-12-20T16:04:18.085Z",
+  "generatedAt": "2026-12-20T16:04:18.013Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Sun, 20 Dec 2026 04:57:09 -0600",
+  "newsFeedBuiltAt": "Sun, 20 Dec 2026 10:04:17 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

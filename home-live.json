@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-21T09:38:44.124Z"
+    "checkedAt": "2026-12-21T19:32:39.152Z"
   },
   "news": [
+    {
+      "title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
+      "category": "Forever",
+      "publishedAt": "2026-12-21T18:59:46.000Z"
+    },
+    {
+      "title": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
+      "url": "https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-21T18:18:59.000Z"
+    },
+    {
+      "title": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
+      "url": "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
+      "category": "Forever",
+      "publishedAt": "2026-12-21T15:00:00.000Z"
+    },
     {
       "title": "New Health Potions and Vantus Rune Profession Recipes in Patch 12.2",
       "url": "https://www.wowhead.com/news=384225/new-health-potions-and-vantus-rune-profession-recipes-in-patch-12-2",
       "category": "PTR",
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "title": "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
-      "url": "https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions",
-      "category": "WoW",
-      "publishedAt": "2026-12-20T15:00:00.000Z"
-    },
-    {
-      "title": "Naga, Titan, and Kirin Tor Decor Available with Four New Endeavors in Patch 12.2",
-      "url": "https://www.wowhead.com/news=384231/naga-titan-and-kirin-tor-decor-available-with-four-new-endeavors-in-patch-12-2",
-      "category": "PTR",
-      "publishedAt": "2026-12-19T19:00:00.000Z"
-    },
-    {
-      "title": "Astalor Nemesis Boss Preview on Patch 12.2 PTR",
-      "url": "https://www.wowhead.com/news=384175/astalor-nemesis-boss-preview-on-patch-12-2-ptr",
-      "category": "PTR",
-      "publishedAt": "2026-12-19T15:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-21T09:38:44.124Z",
-  "generatedAt": "2026-12-21T09:38:44.117Z",
+  "newsUpdatedAt": "2026-12-21T19:32:39.152Z",
+  "generatedAt": "2026-12-21T19:32:39.032Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Mon, 21 Dec 2026 03:38:43 -0600",
+  "newsFeedBuiltAt": "Mon, 21 Dec 2026 13:32:28 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

@@ -2,40 +2,40 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-22T15:49:34.942Z"
+    "checkedAt": "2026-12-22T21:06:05.120Z"
   },
   "news": [
     {
-      "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
+      "title": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
       "category": "Forever",
-      "publishedAt": "2026-12-22T15:00:00.000Z"
+      "publishedAt": "2026-12-22T20:31:02.000Z"
     },
     {
-      "title": "A Very Strong Throwback: Restoration Shaman Tier Set Review for Patch 12.2",
-      "url": "https://www.wowhead.com/news=384322/a-very-strong-throwback-restoration-shaman-tier-set-review-for-patch-12-2",
+      "title": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
+      "url": "https://www.wowhead.com/news=384333/more-class-tuning-and-profession-changes-patch-12-2-ptr-development-notes",
       "category": "PTR",
-      "publishedAt": "2026-12-22T14:00:00.000Z"
+      "publishedAt": "2026-12-22T20:07:44.000Z"
     },
     {
-      "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
+      "title": "All Mythic+ Season 3 Dungeons Available for Testing - Weekly Tuning Changes",
+      "url": "https://www.wowhead.com/news=384331/all-mythic-season-3-dungeons-available-for-testing-weekly-tuning-changes",
+      "category": "PTR",
+      "publishedAt": "2026-12-22T19:51:21.000Z"
+    },
+    {
+      "title": "Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix",
+      "url": "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix",
       "category": "Forever",
-      "publishedAt": "2026-12-22T02:58:16.000Z"
-    },
-    {
-      "title": "Bonus Rolls from Talebound Fix - Patch 12.1.7 Hotfixes for December 21st",
-      "url": "https://www.wowhead.com/news=384320/bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st",
-      "category": "Live",
-      "publishedAt": "2026-12-22T01:19:52.000Z"
+      "publishedAt": "2026-12-22T19:20:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-22T15:49:34.941Z",
-  "generatedAt": "2026-12-22T15:49:34.722Z",
+  "newsUpdatedAt": "2026-12-22T21:06:05.120Z",
+  "generatedAt": "2026-12-22T21:06:05.111Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 22 Dec 2026 09:49:29 -0600",
+  "newsFeedBuiltAt": "Tue, 22 Dec 2026 15:06:04 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

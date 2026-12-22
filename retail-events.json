@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:26:28.680Z",
+  "updatedAt": "2026-12-22T13:52:36.109Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -13,24 +13,6 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=1425"
-    },
-    {
-      "id": "wow-event-667-1796713200000@wowlazymacros.com",
-      "title": "PvP Brawl: Packed House",
-      "startAt": "2026-12-08T07:00:00.000Z",
-      "endAt": "2026-12-15T07:00:00.000Z",
-      "allDay": false,
-      "category": "PvP",
-      "url": "https://www.wowhead.com/event=667"
-    },
-    {
-      "id": "wow-event-1703-1796713200000@wowlazymacros.com",
-      "title": "Timewalking Dungeon Event",
-      "startAt": "2026-12-08T07:00:00.000Z",
-      "endAt": "2026-12-15T06:00:00.000Z",
-      "allDay": false,
-      "category": "Timewalking",
-      "url": "https://www.wowhead.com/event=1703"
     },
     {
       "id": "wow-event-1559-1797318000000@wowlazymacros.com",

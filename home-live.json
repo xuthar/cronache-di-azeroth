@@ -2,9 +2,21 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-22T08:04:40.917Z"
+    "checkedAt": "2026-12-22T15:49:34.942Z"
   },
   "news": [
+    {
+      "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
+      "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
+      "category": "Forever",
+      "publishedAt": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "title": "A Very Strong Throwback: Restoration Shaman Tier Set Review for Patch 12.2",
+      "url": "https://www.wowhead.com/news=384322/a-very-strong-throwback-restoration-shaman-tier-set-review-for-patch-12-2",
+      "category": "PTR",
+      "publishedAt": "2026-12-22T14:00:00.000Z"
+    },
     {
       "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
       "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
@@ -16,26 +28,14 @@
       "url": "https://www.wowhead.com/news=384320/bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st",
       "category": "Live",
       "publishedAt": "2026-12-22T01:19:52.000Z"
-    },
-    {
-      "title": "Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever",
-      "category": "Forever",
-      "publishedAt": "2026-12-21T22:40:30.000Z"
-    },
-    {
-      "title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
-      "url": "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
-      "category": "Forever",
-      "publishedAt": "2026-12-21T18:59:46.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-22T08:04:40.917Z",
-  "generatedAt": "2026-12-22T08:04:40.909Z",
+  "newsUpdatedAt": "2026-12-22T15:49:34.941Z",
+  "generatedAt": "2026-12-22T15:49:34.722Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 22 Dec 2026 02:04:38 -0600",
+  "newsFeedBuiltAt": "Tue, 22 Dec 2026 09:49:29 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

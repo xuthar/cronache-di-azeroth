@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:56:02.489Z",
+  "updatedAt": "2026-12-24T13:42:34.934Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -733,6 +733,24 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=341"
+    },
+    {
+      "id": "wow-event-592-1813651200000@wowlazymacros.com",
+      "title": "World Quest Bonus Event",
+      "startAt": "2027-06-22T08:00:00.000Z",
+      "endAt": "2027-06-29T07:00:00.000Z",
+      "allDay": false,
+      "category": "Bonus events",
+      "url": "https://www.wowhead.com/event=592"
+    },
+    {
+      "id": "wow-event-664-1813654800000@wowlazymacros.com",
+      "title": "PvP Brawl: Warsong Scramble",
+      "startAt": "2027-06-22T09:00:00.000Z",
+      "endAt": "2027-06-29T09:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=664"
     }
   ]
 }

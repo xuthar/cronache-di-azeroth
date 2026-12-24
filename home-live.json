@@ -2,9 +2,21 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-24T14:57:38.293Z"
+    "checkedAt": "2026-12-24T20:02:19.158Z"
   },
   "news": [
+    {
+      "title": "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
+      "url": "https://www.wowhead.com/news=384346/prot-paladins-tier-is-simple-but-strong-in-patch-12-2",
+      "category": "PTR",
+      "publishedAt": "2026-12-24T20:00:00.000Z"
+    },
+    {
+      "title": "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
+      "url": "https://www.wowhead.com/news=384345/set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set-review",
+      "category": "PTR",
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
     {
       "title": "All New Toys in Patch 12.2 - New Azerite Elemental Transform Toy",
       "url": "https://www.wowhead.com/news=384315/all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy",
@@ -16,26 +28,14 @@
       "url": "https://www.wowhead.com/news=384339/the-best-2-set-in-years-havoc-demon-hunter-tier-set-review-for-patch-12-2",
       "category": "PTR",
       "publishedAt": "2026-12-23T16:00:00.000Z"
-    },
-    {
-      "title": "WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested",
-      "url": "https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people",
-      "category": "WoW",
-      "publishedAt": "2026-12-23T15:00:00.000Z"
-    },
-    {
-      "title": "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
-      "url": "https://www.wowhead.com/news=384338/less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for-patch-12",
-      "category": "PTR",
-      "publishedAt": "2026-12-23T14:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T14:57:38.293Z",
-  "generatedAt": "2026-12-24T14:57:38.284Z",
+  "newsUpdatedAt": "2026-12-24T20:02:19.158Z",
+  "generatedAt": "2026-12-24T20:02:19.151Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Thu, 24 Dec 2026 08:57:37 -0600",
+  "newsFeedBuiltAt": "Thu, 24 Dec 2026 14:01:56 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

@@ -1,0 +1,20 @@
+/* Compact harbour invitation · New Year's Eve */
+.booty-newyear{margin-block:1rem 1.5rem;scroll-margin-top:94px}
+.booty-banner{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2.4rem);padding:clamp(1rem,2vw,1.5rem);border:1px solid #aa8555;border-radius:12px;background:radial-gradient(ellipse at 92% 10%,#342b4c 0,transparent 58%),linear-gradient(115deg,#112c31,#0d1828 62%,#24243b);box-shadow:0 10px 24px #0005;color:#f3e7d0}
+.booty-sparks{position:absolute;z-index:-1;right:0;top:0;width:min(42%,380px);height:auto;opacity:.38;pointer-events:none}
+.booty-copy,.booty-countdown{min-width:0}
+.booty-kicker{display:block;color:#ffcf80;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.booty-banner h2{color:#f9edda;font-family:var(--serif,Georgia,serif);font-size:clamp(1.5rem,2.7vw,2.1rem);line-height:1.13;margin:.3rem 0 .45rem}
+.booty-banner h2 em{color:#f2ca84}
+.booty-banner p{margin:.35rem 0;font-size:.92rem;line-height:1.5}
+.booty-date{display:flex;align-items:baseline;gap:.4rem .6rem;flex-wrap:wrap;color:#f4ce91}
+.booty-date span:last-child{color:#e0e6ea;font-size:.8rem}
+.booty-countdown{text-align:center;background:#09121edb;border:1px solid #b3976455;border-radius:9px;padding:.65rem .6rem}
+.booty-banner .booty-timer-title{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#f6cb84;margin:0 0 .6rem;font-weight:700}
+.booty-digits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem}
+.booty-digits>div{background:#203244;border:1px solid #c0a37666;border-radius:6px;padding:.35rem .1rem;min-width:0}
+.booty-digits strong{display:block;font:700 clamp(1.35rem,3vw,2rem)/1.2 var(--serif,Georgia,serif);font-variant-numeric:tabular-nums;color:#fff4d8}
+.booty-digits span{display:block;font-size:.67rem;color:#d5dde3;line-height:1.25}
+.booty-banner .booty-status{font-size:.72rem;color:#cdd6dc;margin:.55rem 0 0}
+.booty-newyear.is-new-year .booty-timer-title{color:#9ce7c9}
+@media(max-width:720px){.booty-banner{grid-template-columns:1fr;gap:.7rem}.booty-sparks{width:64%;opacity:.25}.booty-countdown{max-width:100%}}

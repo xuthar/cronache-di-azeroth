@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1798157859,
+  "exportedAt": 1798210175,
   "characters": [
     {
       "id": "xuthar",
@@ -17,34 +17,22 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 363,
+      "questsCompleted": 368,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1798157859,
+      "checkedAt": 1798210175,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1798157859,
+          "snapshotAt": 1798210175,
           "inProgressCount": 15,
-          "completedCount": 363,
+          "completedCount": 368,
           "inProgress": [
             {
-              "id": 98459,
-              "name": "A Lack of Virtue"
-            },
-            {
-              "id": 559,
-              "name": "Farren's Proof"
-            },
-            {
-              "id": 565,
-              "name": "Bartolo's Yeti Fur Cloak"
-            },
-            {
-              "id": 1078,
-              "name": "Retrieval for Mauren"
+              "id": 500,
+              "name": "Crushridge Bounty"
             },
             {
               "id": 377,
@@ -59,36 +47,48 @@
               "name": "Hints of a New Plague?"
             },
             {
+              "id": 565,
+              "name": "Bartolo's Yeti Fur Cloak"
+            },
+            {
+              "id": 1078,
+              "name": "Retrieval for Mauren"
+            },
+            {
               "id": 971,
               "name": "Knowledge in the Deeps"
-            },
-            {
-              "id": 98463,
-              "name": "Talk of the Town"
-            },
-            {
-              "id": 92489,
-              "name": "Power Overwhelming"
-            },
-            {
-              "id": 6981,
-              "name": "The Glowing Shard"
-            },
-            {
-              "id": 540,
-              "name": "Preserving Knowledge"
-            },
-            {
-              "id": 2926,
-              "name": "Gnogaine"
             },
             {
               "id": 92432,
               "name": "An Alarming Request"
             },
             {
-              "id": 500,
-              "name": "Crushridge Bounty"
+              "id": 540,
+              "name": "Preserving Knowledge"
+            },
+            {
+              "id": 559,
+              "name": "Farren's Proof"
+            },
+            {
+              "id": 2926,
+              "name": "Gnogaine"
+            },
+            {
+              "id": 6981,
+              "name": "The Glowing Shard"
+            },
+            {
+              "id": 98459,
+              "name": "A Lack of Virtue"
+            },
+            {
+              "id": 92489,
+              "name": "Power Overwhelming"
+            },
+            {
+              "id": 98463,
+              "name": "Talk of the Town"
             }
           ],
           "completedQuestIds": [
@@ -328,6 +328,10 @@
             6281,
             6285,
             7321,
+            8744,
+            8767,
+            8768,
+            8803,
             78142,
             79008,
             79091,
@@ -454,7 +458,8 @@
             99129,
             99130,
             99131,
-            99143
+            99143,
+            99145
           ],
           "completedQuestDetails": [
             {
@@ -2582,6 +2587,42 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 8744,
+              "title": "A Carefully Wrapped Present",
+              "area": "Seasonal",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 8767,
+              "title": "A Gently Shaken Gift",
+              "area": "Seasonal",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 8768,
+              "title": "A Gaily Wrapped Present",
+              "area": "Seasonal",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 8803,
+              "title": "A Festive Gift",
+              "area": "Seasonal",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 78142,
               "title": "Bewitchments and Glamours",
               "area": "Special",
@@ -3723,10 +3764,25 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 99145,
+              "title": "A Winter Veil Gift",
+              "area": "Seasonal",
+              "briefing": null,
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [],
-          "comparedWithSnapshotAt": 1798142485,
+          "newlyObservedCompletedIds": [
+            8744,
+            8767,
+            8768,
+            8803,
+            99145
+          ],
+          "comparedWithSnapshotAt": 1798157859,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3742,7 +3798,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1798157859
+        "profileCheckedAt": 1798210175
       }
     }
   ],

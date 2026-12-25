@@ -1191,6 +1191,38 @@ plans.push({
   "photo": "assets/images/screenshots/hillsbrad-2026-12-19-203423.webp",
   "photoCaption": "Above the valley · original gameplay capture, 20:34:23"
 });
+plans.push({
+  "date": "2026-12-25",
+  "day": "Friday, 25 December",
+  "title": "A Hearth for Every Traveller",
+  "place": "Ironforge · Winter Veil",
+  "level": "A holiday interlude",
+  "summary": "Three Christmas Day photographs record a busy festive gathering around Greatfather Winter, the evergreen and piles of presents. The Last Witness imagines Xuthar taking a well-earned rest with Carro and friends, sharing food and laughter beside a fire.",
+  "stops": [
+    {
+      "time": "12:57:55 · screenshot",
+      "title": "A crowd beneath the evergreen",
+      "description": "Greatfather Winter sits beside wrapped presents, a tree with coloured lights and a crowd of adventurers; a huge striped mount passes in the foreground."
+    },
+    {
+      "time": "12:58:06 · screenshot",
+      "title": "An audience with Greatfather Winter",
+      "description": "Xuthar faces the bearded Greatfather Winter, seated before red-and-green gift boxes amid the festive gathering."
+    },
+    {
+      "time": "12:58:28 · screenshot",
+      "title": "A dwarven hall dressed for the feast",
+      "description": "A wide view of the decorated hall, golden stonework, the towering evergreen and the gathering around the gift stalls."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec25-greatfather-winter",
+  "bookLabel": "Read chapters 392–393",
+  "reportUrl": "winter-veil-2026-12-25.html",
+  "reportLabel": "Read the Christmas special",
+  "bookAnchor": "x-dec25-greatfather-winter",
+  "photo": "assets/images/screenshots/winter-veil-2026-12-25-125806.webp",
+  "photoCaption": "Greatfather Winter · original gameplay capture, 12:58:06"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

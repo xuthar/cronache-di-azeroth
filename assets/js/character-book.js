@@ -352,6 +352,25 @@
       }
       return data;
     })
+    .then(async data=>{
+      try {
+        const response=await fetch('assets/data/winter-veil-chapters.json?v=20261225-winter-veil',{cache:'no-cache'});
+        if(!response.ok) return data;
+        const extra=await response.json();
+        const volume=data.volumes?.find(v=>v.id==='xuthar');
+        if(!volume || !Array.isArray(extra) || !extra.length || extra.some(p=>!p.id||!Array.isArray(p.paragraphs))) return data;
+        const existing=new Set(volume.pages.map(p=>p.id));
+        const additions=extra.filter(p=>!existing.has(p.id));
+        if(additions.length){
+          const epilogue=volume.pages.findIndex(p=>p.id==='x-future');
+          volume.pages.splice(epilogue===-1?volume.pages.length:epilogue,0,...additions);
+        }
+        if(['x-dec13-supper-shandrina','x-dec19-dun-garok-hops'].includes(volume.latestChapterId)) volume.latestChapterId=extra.at(-1).id;
+      } catch(error) {
+        console.warn('Winter Veil chapter supplement unavailable; loading the existing volume.',error);
+      }
+      return data;
+    })
     .then(data=>{
       if(data.schemaVersion!==1||!Array.isArray(data.volumes))throw Error('Unsupported book catalogue');
       const linkedChapter=Boolean(location.hash);

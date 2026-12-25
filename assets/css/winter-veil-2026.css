@@ -1,0 +1,15 @@
+/* Winter Veil · a warm hearth amid the gold and blue of Azeroth */
+.wv-special{--wv-gold:#e7bc73;--wv-red:#8e3737;--wv-green:#193d32;scroll-margin-top:94px}
+.wv-special .north-heading,.wv-special .ml-heading{border-top:1px solid #bf9754;padding-top:1.1rem}
+.wv-special .north-line,.wv-special .north-tag,.wv-special .eyebrow,.wv-special .ml-kicker{color:#f4cd8d}
+.wv-special .north-card,.wv-special.ml-feature,.wv-special .wv-chapter{background:radial-gradient(ellipse at 10% 0%,#6b392c44,transparent 58%),linear-gradient(130deg,#142c28,#16272d 55%,#332329);border:1px solid #ab794c;border-radius:12px;box-shadow:0 12px 30px #0005}
+.wv-special .north-heading h2 em,.wv-special .ml-heading h1 em{color:#ffd69b}
+.wv-special .north-tag{border-color:#b78151}
+.wv-special .southshore-strip a,.wv-special .ml-shot{border-color:#8f704d}
+.wv-special .wv-chapter{padding:clamp(1rem,3vw,2rem);margin:1.5rem auto;color:#e8e2d4}
+.wv-special .wv-chapter h2{color:#ffe0a6}
+.wv-special .wv-chapter p{line-height:1.85;max-width:76ch}
+.wv-special .wv-ornament{color:#eac484;letter-spacing:.3em;text-align:center;margin:1.6rem 0}
+.wv-special .wv-note{color:#c6c7c1;border-left:3px solid #bb945c;padding-left:1rem}
+.wv-special .wv-chapter a{color:#ffd69b}
+@media(max-width:650px){.wv-special .wv-chapter{padding:1rem}.wv-special .north-heading h2{overflow-wrap:anywhere}}

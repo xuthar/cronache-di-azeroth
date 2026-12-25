@@ -599,6 +599,39 @@
   "kind": "hillsbrad-night",
   "note": "Five Full HD gameplay captures · sunset, snowfall and a campfire"
 });
+  photos.unshift(...[
+  {
+    "time": "12:57:55",
+    "title": "A crowd beneath the evergreen",
+    "desc": "Greatfather Winter sits beside wrapped presents, a tree with coloured lights and a crowd of adventurers; a huge striped mount passes in the foreground.",
+    "n": "125755",
+    "src": "assets/images/screenshots/winter-veil-2026-12-25-125755.webp",
+    "group": "winter-veil-2026",
+    "anchor": "winter-veil-125755",
+    "dateLabel": "25 Dec"
+  },
+  {
+    "time": "12:58:06",
+    "title": "An audience with Greatfather Winter",
+    "desc": "Xuthar faces the bearded Greatfather Winter, seated before red-and-green gift boxes amid the festive gathering.",
+    "n": "125806",
+    "src": "assets/images/screenshots/winter-veil-2026-12-25-125806.webp",
+    "group": "winter-veil-2026",
+    "anchor": "winter-veil-125806",
+    "dateLabel": "25 Dec"
+  },
+  {
+    "time": "12:58:28",
+    "title": "A dwarven hall dressed for the feast",
+    "desc": "A wide view of the decorated hall, golden stonework, the towering evergreen and the gathering around the gift stalls.",
+    "n": "125828",
+    "src": "assets/images/screenshots/winter-veil-2026-12-25-125828.webp",
+    "group": "winter-veil-2026",
+    "anchor": "winter-veil-125828",
+    "dateLabel": "25 Dec"
+  }
+]);
+  groups.unshift({"id":"winter-veil-photos","label":"25 December 2026 · Feast of Winter Veil","heading":"A Hearth for Every Traveller","kind":"winter-veil-2026","note":"Three Full HD gameplay photographs · Greatfather Winter and the Christmas festivities"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";
@@ -626,6 +659,7 @@
   const nav=make("nav","xg-tabs");
   nav.setAttribute("aria-label","Photo collections");
   for(const [anchor,label] of [
+    ["#winter-veil-photos","Winter Veil · 25 Dec"],
     ["#hillsbrad-night-photos","Hillsbrad after dark · 19 Dec"],
     ["#cookbook-photos","The cookbook voyage · 13 Dec"],
     ["#southshore-photos","Southshore · 13 Dec"],

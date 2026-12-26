@@ -252,3 +252,5 @@ async function main(){
   console.log('Validated '+profiles.length+' official profile(s); isolated branch publication permitted.');
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1;});
+
+// Refresh requested 2026-12-26 after the Wetlands journey; importer unchanged.

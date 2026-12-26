@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1798294422,
+  "exportedAt": 1798324003,
   "characters": [
     {
       "id": "xuthar",
@@ -17,30 +17,30 @@
       "subzone": "",
       "xp": null,
       "xpMax": null,
-      "questsCompleted": 376,
+      "questsCompleted": 385,
       "zones": null,
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1798294422,
+      "checkedAt": 1798324003,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1798294422,
-          "inProgressCount": 17,
-          "completedCount": 376,
+          "snapshotAt": 1798324003,
+          "inProgressCount": 22,
+          "completedCount": 385,
           "inProgress": [
             {
               "id": 500,
               "name": "Crushridge Bounty"
             },
             {
-              "id": 279,
-              "name": "Claws from the Deep"
+              "id": 322,
+              "name": "Blessed Arm"
             },
             {
-              "id": 98059,
-              "name": "Hillsbrad's Hoard"
+              "id": 305,
+              "name": "In Search of the Excavation Team"
             },
             {
               "id": 377,
@@ -79,8 +79,16 @@
               "name": "Preserving Knowledge"
             },
             {
+              "id": 1249,
+              "name": "The Missing Diplomat"
+            },
+            {
               "id": 559,
               "name": "Farren's Proof"
+            },
+            {
+              "id": 1302,
+              "name": "James Hyal"
             },
             {
               "id": 2926,
@@ -93,6 +101,18 @@
             {
               "id": 92489,
               "name": "Power Overwhelming"
+            },
+            {
+              "id": 94230,
+              "name": "Craftsman's Writ: Explosive Sheep"
+            },
+            {
+              "id": 95647,
+              "name": "Lost in the Thicket Things"
+            },
+            {
+              "id": 98282,
+              "name": "Alchemical Hazards"
             },
             {
               "id": 98463,
@@ -254,7 +274,12 @@
             268,
             269,
             270,
+            279,
+            288,
+            289,
+            321,
             323,
+            324,
             332,
             333,
             334,
@@ -281,6 +306,9 @@
             401,
             434,
             453,
+            463,
+            470,
+            472,
             505,
             536,
             538,
@@ -459,6 +487,7 @@
             97967,
             97972,
             97973,
+            98059,
             98071,
             98284,
             98286,
@@ -1865,6 +1894,42 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 279,
+              "title": "Claws from the Deep",
+              "area": "Wetlands",
+              "briefing": "Murlocs are crawling out from the deep waters and building their villages on the coastline. They are harassing our fishers and merchants and must…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 288,
+              "title": "The Third Fleet",
+              "area": "Wetlands",
+              "briefing": "I was once First Mate on the Wave Mistress, ship-of-the-line in the Kul Tiras Third Fleet. The Doomed Fleet. Doomed, for on its last…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 289,
+              "title": "The Cursed Crew",
+              "area": "Wetlands",
+              "briefing": "I am the sole survivor of the ill-fated Third Fleet of Kul Tiras, wrecked off the coast to the north. But although I'm the…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 321,
+              "title": "Lightforge Iron",
+              "area": "Duskwood",
+              "briefing": "The shipwrecks off the shore here are the doomed Third Fleet of Kul'Tiras, burned and sunk by Red Dragons during the last Great War.…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 323,
               "title": "Proving Your Worth",
               "area": "Duskwood",
@@ -1872,6 +1937,15 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 324,
+              "title": "The Lost Ingots",
+              "area": "Duskwood",
+              "briefing": "Having grabbed the single lightforge ingot from the waterlogged chest, it is clear that murlocs have stolen the rest. Hunt the murloc raiders near…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 332,
@@ -2106,6 +2180,33 @@
               "objective": null,
               "objectiveSource": null,
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
+            },
+            {
+              "id": 463,
+              "title": "The Greenwarden",
+              "area": "Wetlands",
+              "briefing": "You've heard of the Greenwarden? You're not looking for him, are you? Well I say you're crazy if you are, but who am I…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 470,
+              "title": "Digging Through the Ooze",
+              "area": "Wetlands",
+              "briefing": "On my weekly visit to Ironbeard's Tomb I was attacked by dreadful, dripping oozes! Naturally, I panicked. I threw my bag at one, but…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
+              "id": 472,
+              "title": "Fall of Dun Modr",
+              "area": "Wetlands",
+              "briefing": "Dun Modr has fallen to the Dark Iron Dwarves! My wounds are grave, priest. Most of the regiment was killed! The Dark Iron thugs…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
             },
             {
               "id": 505,
@@ -2600,7 +2701,7 @@
               "briefing": "Have a wondrous Winter Veil, friend! Be sure to say hello to Greatfather Winter! If you've been nice this year, you'll receive wondrous treats…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 7023,
@@ -2609,7 +2710,7 @@
               "briefing": "Have a wondrous Winter Veil, friend! Be sure to say hello to Greatfather Winter, who's currently in Ironforge! If you've been nice this year,…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 7025,
@@ -2618,7 +2719,7 @@
               "briefing": "Hey, can you do Greatfather Winter a favor, um, little boy? Not to needlessly talk about myself in the third person, but Greatfather Winter…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 7042,
@@ -2627,7 +2728,7 @@
               "briefing": "Listen... not to shatter the magic of the season here, but Smokywood Pastures could use some assistance - the kind you adventuring types are…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 7062,
@@ -2636,7 +2737,7 @@
               "briefing": "Gifts, treats, presents... bah, I say! Those goblins pollute the true meaning of this season - the Feast of Winter Veil. This is a…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 7063,
@@ -2645,7 +2746,7 @@
               "briefing": "Here - if you are interested in learning more about the Feast of Winter Veil, read this book. While I think our recognition of…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 7321,
@@ -2699,7 +2800,7 @@
               "briefing": "I hear Greatfather Winter - with the generous support of Smokeywood Pastures - has put presents for everyone under the tree in Ironforge. I…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 78142,
@@ -3710,6 +3811,15 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
+              "id": 98059,
+              "title": "Hillsbrad's Hoard",
+              "area": "Hillsbrad Foothills",
+              "briefing": "Hillsbrad's council hasn't answered our new magistrate's letters. The last word I pried out of a passing merchant from the town did little to…",
+              "objective": null,
+              "objectiveSource": null,
+              "metadataSource": "BlizzardStaticForeverEU"
+            },
+            {
               "id": 98071,
               "title": "Brewer's Trade",
               "area": "Hillsbrad Foothills",
@@ -3788,7 +3898,7 @@
               "briefing": "Bart Tidewater's a no-good cheapskate, I tell ya! \"Captain of the Maiden's Virtue\" he calls himself. That ship's sailed as far as a rock…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98824,
@@ -3864,16 +3974,17 @@
             }
           ],
           "newlyObservedCompletedIds": [
-            7022,
-            7023,
-            7025,
-            7042,
-            7062,
-            7063,
-            8827,
-            98459
+            279,
+            288,
+            289,
+            321,
+            324,
+            463,
+            470,
+            472,
+            98059
           ],
-          "comparedWithSnapshotAt": 1798243504,
+          "comparedWithSnapshotAt": 1798294422,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -3889,7 +4000,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1798294422
+        "profileCheckedAt": 1798324003
       }
     }
   ],

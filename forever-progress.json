@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1798324003,
+  "exportedAt": 1798328524,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1798324003,
+      "checkedAt": 1798328524,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1798324003,
+          "snapshotAt": 1798328524,
           "inProgressCount": 22,
           "completedCount": 385,
           "inProgress": [
@@ -1900,7 +1900,7 @@
               "briefing": "Murlocs are crawling out from the deep waters and building their villages on the coastline. They are harassing our fishers and merchants and must…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 288,
@@ -1909,7 +1909,7 @@
               "briefing": "I was once First Mate on the Wave Mistress, ship-of-the-line in the Kul Tiras Third Fleet. The Doomed Fleet. Doomed, for on its last…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 289,
@@ -1918,7 +1918,7 @@
               "briefing": "I am the sole survivor of the ill-fated Third Fleet of Kul Tiras, wrecked off the coast to the north. But although I'm the…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 321,
@@ -1927,7 +1927,7 @@
               "briefing": "The shipwrecks off the shore here are the doomed Third Fleet of Kul'Tiras, burned and sunk by Red Dragons during the last Great War.…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 323,
@@ -1945,7 +1945,7 @@
               "briefing": "Having grabbed the single lightforge ingot from the waterlogged chest, it is clear that murlocs have stolen the rest. Hunt the murloc raiders near…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 332,
@@ -2188,7 +2188,7 @@
               "briefing": "You've heard of the Greenwarden? You're not looking for him, are you? Well I say you're crazy if you are, but who am I…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 470,
@@ -2197,7 +2197,7 @@
               "briefing": "On my weekly visit to Ironbeard's Tomb I was attacked by dreadful, dripping oozes! Naturally, I panicked. I threw my bag at one, but…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 472,
@@ -2206,7 +2206,7 @@
               "briefing": "Dun Modr has fallen to the Dark Iron Dwarves! My wounds are grave, priest. Most of the regiment was killed! The Dark Iron thugs…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 505,
@@ -3817,7 +3817,7 @@
               "briefing": "Hillsbrad's council hasn't answered our new magistrate's letters. The last word I pried out of a passing merchant from the town did little to…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98071,
@@ -3973,18 +3973,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            279,
-            288,
-            289,
-            321,
-            324,
-            463,
-            470,
-            472,
-            98059
-          ],
-          "comparedWithSnapshotAt": 1798294422,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1798324003,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -4000,7 +3990,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1798324003
+        "profileCheckedAt": 1798328524
       }
     }
   ],

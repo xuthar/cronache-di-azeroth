@@ -7,7 +7,7 @@
   const mount=document.getElementById('quests-archive');
   if(!mount)return;
   const feed='https://raw.githubusercontent.com/xuthar/cronache-di-azeroth/live-blizzard/forever-progress.json';
-  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261219-hillsbrad-night';
+  const editorialPath='assets/data/xuthar-quest-editorial.json?v=20261226-wetlands';
   const sourceLink='https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/xuthar-morvayne';
   const make=(tag,cls,value)=>{
     const el=document.createElement(tag);
@@ -210,7 +210,85 @@
     const completed=new Set(quests.completedQuestIds.filter(Number.isInteger));
     const playerConfirmed=new Set((manual?.confirmedCompleted||[]).filter(q=>q.confirmationType==='explicit-player-report'||q.confirmationType==='completed-by-user-convention').map(q=>q.id));
     const notesById=new Map((editorial?.objectives||[]).filter(x=>Number.isInteger(x.id)).map(x=>[x.id,x]));
-    const episodeList=Array.isArray(editorial?.episodes)?editorial.episodes:[];
+    const episodeList=[...(Array.isArray(editorial?.episodes)?editorial.episodes:[]),...[
+  {
+    "id": "dec26-wetlands-394",
+    "title": "The Port That Kept Its Dead",
+    "subtitle": "Where the Tide Remembers",
+    "questIds": [
+      98459,
+      288
+    ],
+    "bookAnchor": "x-dec26-the-port-that-kept-its-dead",
+    "teaser": "Menethil did not smell of the sea alone. It smelled of tar, wet rope, fish scales, and the particular kind of smoke that clung to the coat of a man who had slept beside a fire without taking it off. Beyond the …",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 26 December 2026; narrative scenes are original fiction."
+  },
+  {
+    "id": "dec26-wetlands-395",
+    "title": "The Iron That Remembered Light",
+    "subtitle": "Where the Tide Remembers",
+    "questIds": [
+      279,
+      321,
+      324
+    ],
+    "bookAnchor": "x-dec26-iron-that-remembered-light",
+    "teaser": "Glorin Steelbrow spoke about Lightforge Iron as a smith might speak about an old friend. Sven’s struggle in Duskwood had led to this commission: to find the sacred metal from the doomed ships, then carry it onw…",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 26 December 2026; narrative scenes are original fiction."
+  },
+  {
+    "id": "dec26-wetlands-396",
+    "title": "A Snuffbox for the Dead",
+    "subtitle": "Where the Tide Remembers",
+    "questIds": [
+      289
+    ],
+    "bookAnchor": "x-dec26-a-snuffbox-for-the-dead",
+    "teaser": "Night made the wrecks more truthful. In the afternoon, the broken hulls had looked like unfortunate accidents left behind by a storm. Under the moon they became the remains of a fleet. A torn sail hung from its…",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 26 December 2026; narrative scenes are original fiction."
+  },
+  {
+    "id": "dec26-wetlands-397",
+    "title": "The Road of Two Lanterns",
+    "subtitle": "Where the Tide Remembers",
+    "questIds": [
+      463,
+      470,
+      472,
+      98059
+    ],
+    "bookAnchor": "x-dec26-the-road-of-two-lanterns",
+    "teaser": "The road eastward ran between enormous trees whose branches seemed permanently to have been dipped in the clouds. Rain fell in long straight lines. On either side of the stones the earth was so saturated that a…",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 26 December 2026; narrative scenes are original fiction."
+  },
+  {
+    "id": "dec26-wetlands-398",
+    "title": "A Star in the Rain",
+    "subtitle": "Where the Tide Remembers",
+    "questIds": [
+      7022,
+      7023,
+      7025,
+      7042,
+      7062,
+      7063,
+      8744,
+      8767,
+      8768,
+      8803,
+      8827,
+      99145
+    ],
+    "bookAnchor": "x-dec26-a-star-in-the-rain",
+    "teaser": "By the time Xuthar reached the last lamps, the road was no longer a road so much as a band of shining stones between the dark trees. The rain had found the single place in the lining of his cloak through which …",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 26 December 2026; narrative scenes are original fiction."
+  }
+]];
     const recollections = new Map();
     for (const memory of editorial?.recollections || []) {
       for (const id of memory.questIds) recollections.set(id, memory.text);
@@ -302,12 +380,12 @@
       })
       .then(data => ({data, cached:false}))
       .catch(async () => {
-        const response = await fetch('assets/data/forever-progress.json?v=20261219-hillsbrad-night', {cache:'no-cache'});
+        const response = await fetch('assets/data/forever-progress.json?v=20261226-wetlands', {cache:'no-cache'});
         if (!response.ok) throw Error('Archived feed unavailable');
         return {data:await response.json(), cached:true};
       }),
     fetch(editorialPath,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch('assets/data/xuthar-quest-log.json?v=20261219-hillsbrad-night',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
+    fetch('assets/data/xuthar-quest-log.json?v=20261226-wetlands',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
   ]).then(([snapshot,editorial,manual])=>render(snapshot.data,editorial,manual,snapshot.cached))
     .catch(async()=>{mount.replaceChildren(
       make('p','qm-error','The verified Blizzard quest archive is temporarily unavailable. Previous manually recorded adventures remain in the Living Book.')

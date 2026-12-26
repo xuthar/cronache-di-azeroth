@@ -632,6 +632,89 @@
   }
 ]);
   groups.unshift({"id":"winter-veil-photos","label":"25 December 2026 · Feast of Winter Veil","heading":"A Hearth for Every Traveller","kind":"winter-veil-2026","note":"Three Full HD gameplay photographs · Greatfather Winter and the Christmas festivities"});
+  photos.unshift(...[
+  {
+    "n": "173209",
+    "title": "The golden harbour",
+    "desc": "A warm reflection crosses the bay beneath the sailing ships; brightly coloured murlocs lie on the grassy shore and broken timbers protrude from the water.",
+    "time": "17:32:09",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-173209.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-173209",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "213423",
+    "title": "Bluegill Marsh at night",
+    "desc": "Bluegill murlocs and their reed huts stand beside a dark channel; the blue tip of Xuthar’s staff lights the foreground.",
+    "time": "21:34:23",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-213423.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-213423",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "214312",
+    "title": "The broken hulls",
+    "desc": "The silhouettes of stranded ships rise beyond the Bluegill huts, under moonlit water and a deep blue sky.",
+    "time": "21:43:12",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-214312.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-214312",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "215310",
+    "title": "Into the drowned fleet",
+    "desc": "Xuthar is in the water near an exposed shipwreck; other adventurers are visible beyond him.",
+    "time": "21:53:10",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-215310.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-215310",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "221036",
+    "title": "Lanterns in the Green Belt",
+    "desc": "A rain-soaked stone road winds between huge trees, with warm lights ahead and creatures along the grassy margins.",
+    "time": "22:10:36",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-221036.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-221036",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "221345",
+    "title": "A place of remembrance",
+    "desc": "A small walled cemetery stands against the rainy hillside, its entrance marked by two fires.",
+    "time": "22:13:45",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-221345.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-221345",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "221628",
+    "title": "A road returning to the harbour",
+    "desc": "Rain falls across an empty cobbled road, punctuated by a lantern and the blue glow of Xuthar’s staff.",
+    "time": "22:16:28",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-221628.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-221628",
+    "dateLabel": "26 Dec"
+  },
+  {
+    "n": "222129",
+    "title": "Winter Veil in the rain",
+    "desc": "An evergreen topped by a gold star stands beside a glowing Wonderform apparatus and its Smokywood Pastures attendant.",
+    "time": "22:21:29",
+    "src": "assets/images/screenshots/wetlands-2026-12-26-222129.jpg",
+    "group": "wetlands-dec26",
+    "anchor": "wetlands-222129",
+    "dateLabel": "26 Dec"
+  }
+]);
+  groups.unshift({"id":"wetlands-dec26-photos","label":"26 December 2026 · Wetlands and Menethil Harbor","heading":"Where the Tide Remembers","kind":"wetlands-dec26","note":"Eight Full HD gameplay photographs · golden harbour, Bluegill Marsh, drowned ships, rainy roads and the Winter Veil tree"});
   const main = document.querySelector("#main");
   if(!main)return;
   main.className="xg-main";

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-19",
-  "location": "Hillsbrad and the Alterac road in the evening report; live position unconfirmed",
-  "source": "Forced Blizzard EU sync and five original gameplay captures",
-  "scope": "Three new official completions; 15 active. Screenshots do not establish coordinates or hand-in times.",
+  "recordedAt": "2026-12-26",
+  "location": "Wetlands and Menethil Harbor in player-supplied photographs; exact live position unconfirmed",
+  "source": "Forced Blizzard EU sync and eight Wetlands gameplay captures",
+  "scope": "22 additional official completed IDs since 24 December, nine since afternoon 26 December; 22 active. No exact hand-in times inferred.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -38,36 +38,28 @@
   ],
   "active": [
     {
-      "id": 98459,
-      "name": "A Lack of Virtue",
+      "id": 500,
+      "name": "Crushridge Bounty",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=98459"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=500"
     },
     {
-      "id": 559,
-      "name": "Farren's Proof",
+      "id": 322,
+      "name": "Blessed Arm",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=559"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=322"
     },
     {
-      "id": 565,
-      "name": "Bartolo's Yeti Fur Cloak",
+      "id": 305,
+      "name": "In Search of the Excavation Team",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=565"
-    },
-    {
-      "id": 1078,
-      "name": "Retrieval for Mauren",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=1078"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=305"
     },
     {
       "id": 377,
@@ -94,52 +86,28 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=659"
     },
     {
+      "id": 565,
+      "name": "Bartolo's Yeti Fur Cloak",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=565"
+    },
+    {
+      "id": 1078,
+      "name": "Retrieval for Mauren",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1078"
+    },
+    {
       "id": 971,
       "name": "Knowledge in the Deeps",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=971"
-    },
-    {
-      "id": 98463,
-      "name": "Talk of the Town",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=98463"
-    },
-    {
-      "id": 92489,
-      "name": "Power Overwhelming",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=92489"
-    },
-    {
-      "id": 6981,
-      "name": "The Glowing Shard",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=6981"
-    },
-    {
-      "id": 540,
-      "name": "Preserving Knowledge",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=540"
-    },
-    {
-      "id": 2926,
-      "name": "Gnogaine",
-      "status": "active",
-      "readyForTurnIn": false,
-      "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=2926"
     },
     {
       "id": 92432,
@@ -150,12 +118,100 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=92432"
     },
     {
-      "id": 500,
-      "name": "Crushridge Bounty",
+      "id": 1050,
+      "name": "Mythology of the Titans",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
-      "sourceUrl": "https://www.wowhead.com/forever/quest=500"
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1050"
+    },
+    {
+      "id": 540,
+      "name": "Preserving Knowledge",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=540"
+    },
+    {
+      "id": 1249,
+      "name": "The Missing Diplomat",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1249"
+    },
+    {
+      "id": 559,
+      "name": "Farren's Proof",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=559"
+    },
+    {
+      "id": 1302,
+      "name": "James Hyal",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1302"
+    },
+    {
+      "id": 2926,
+      "name": "Gnogaine",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=2926"
+    },
+    {
+      "id": 6981,
+      "name": "The Glowing Shard",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=6981"
+    },
+    {
+      "id": 92489,
+      "name": "Power Overwhelming",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=92489"
+    },
+    {
+      "id": 94230,
+      "name": "Craftsman's Writ: Explosive Sheep",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=94230"
+    },
+    {
+      "id": 95647,
+      "name": "Lost in the Thicket Things",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=95647"
+    },
+    {
+      "id": 98282,
+      "name": "Alchemical Hazards",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98282"
+    },
+    {
+      "id": 98463,
+      "name": "Talk of the Town",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98463"
     }
   ],
   "historical": [
@@ -323,9 +379,9 @@
       }
     ]
   },
-  "characterLevel": 30,
+  "characterLevel": 32,
   "characterLevelSource": "BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-12-12T14:14:08.000Z",
+  "characterLevelRecordedAt": "2026-12-26T22:26:43.000Z",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -1571,6 +1627,270 @@
       "dateOfHandIn": null,
       "objective": "Find Eliza at her grave, recover the Embalmer’s Heart and deliver it to Ello.",
       "bookChapterId": "x-dec12-eliza"
+    },
+    {
+      "id": 279,
+      "name": "Claws from the Deep",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Protect the coastal merchants and fishing people from Gobbler and the Bluegill murlocs.",
+      "bookChapterId": "x-dec26-iron-that-remembered-light"
+    },
+    {
+      "id": 288,
+      "name": "The Third Fleet",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Bring honeymead to Fitzsimmons in Menethil and hear the fate of the Third Fleet.",
+      "bookChapterId": "x-dec26-the-port-that-kept-its-dead"
+    },
+    {
+      "id": 289,
+      "name": "The Cursed Crew",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Confront the cursed sailors and marines from the wrecks and return Snellig’s snuffbox to Fitzsimmons.",
+      "bookChapterId": "x-dec26-a-snuffbox-for-the-dead"
+    },
+    {
+      "id": 321,
+      "name": "Lightforge Iron",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Search the Flying Osprey wreck and investigate the waterlogged chest for Lightforge Iron.",
+      "bookChapterId": "x-dec26-iron-that-remembered-light"
+    },
+    {
+      "id": 324,
+      "name": "The Lost Ingots",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover the missing Lightforge Ingots from the Bluegill raiders and return them to Glorin Steelbrow.",
+      "bookChapterId": "x-dec26-iron-that-remembered-light"
+    },
+    {
+      "id": 463,
+      "name": "The Greenwarden",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Seek out Rethiel the Greenwarden in the Green Belt.",
+      "bookChapterId": "x-dec26-the-road-of-two-lanterns"
+    },
+    {
+      "id": 470,
+      "name": "Digging Through the Ooze",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover Sida’s lost satchel from the oozes around Ironbeard’s Tomb.",
+      "bookChapterId": "x-dec26-the-road-of-two-lanterns"
+    },
+    {
+      "id": 472,
+      "name": "Fall of Dun Modr",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Bring news of Harlo Barnaby to Longbraid near the fallen town of Dun Modr.",
+      "bookChapterId": "x-dec26-the-road-of-two-lanterns"
+    },
+    {
+      "id": 7022,
+      "name": "Greatfather Winter is Here!",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Visit Greatfather Winter during the seasonal celebration.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 7023,
+      "name": "Greatfather Winter is Here!",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Visit Greatfather Winter in Ironforge during the seasonal celebration.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 7025,
+      "name": "Treats for Greatfather Winter",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Bring the seasonal treats requested by Greatfather Winter.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 7042,
+      "name": "Stolen Winter Veil Treats",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Respond to the Smokywood Pastures report of missing holiday treats; this is the recorded quest, not proof of every subsequent event stage.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 7062,
+      "name": "The Reason for the Season",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Speak to Historian Karnik about the meaning of the Feast of Winter Veil.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 7063,
+      "name": "The Feast of Winter Veil",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Continue the festival’s lore with the history of the Feast of Winter Veil.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 8744,
+      "name": "A Carefully Wrapped Present",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Open the seasonal Carefully Wrapped Present.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 8767,
+      "name": "A Gently Shaken Gift",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Open the seasonal Gently Shaken Gift.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 8768,
+      "name": "A Gaily Wrapped Present",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Open the seasonal Gaily Wrapped Present.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 8803,
+      "name": "A Festive Gift",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Open the seasonal Festive Gift.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 8827,
+      "name": "Winter's Presents",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Visit the holiday presents placed beneath the Winter Veil tree.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 98059,
+      "name": "Hillsbrad's Hoard",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T22:26:43.000Z",
+      "dateOfHandIn": null,
+      "objective": "Place the sealed company request on the bookkeeping table in the Hillsbrad town hall and return to the captain.",
+      "bookChapterId": "x-dec26-the-road-of-two-lanterns"
+    },
+    {
+      "id": 98459,
+      "name": "A Lack of Virtue",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Carry Tom Half-fish Wilson’s gift to Bart Tidewater in Menethil Harbor.",
+      "bookChapterId": "x-dec26-the-port-that-kept-its-dead"
+    },
+    {
+      "id": 99145,
+      "name": "A Winter Veil Gift",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-26T14:13:42.000Z",
+      "dateOfHandIn": null,
+      "objective": "Claim the seasonal Winter Veil Gift; exact contents not recorded.",
+      "bookChapterId": "x-dec26-a-star-in-the-rain"
     }
   ],
   "travelMilestones": [
@@ -1688,44 +2008,72 @@
     "evidence": "Four player-supplied screenshots"
   },
   "previousLatestSnapshot": {
-    "snapshotId": "northshire-goldshire-20261105-113639",
-    "location": "Northshire Valley · 48.2, 42.9 at 11:36; later screenshots show the approach into Goldshire",
-    "readyForTurnIn": [],
+    "checkedAt": 1797712877,
+    "level": 31,
+    "completedCount": 363,
+    "activeCount": 15,
     "active": [
       {
-        "id": "grape-manifest",
-        "name": "Grape Manifest",
-        "level": "4",
-        "status": "active",
-        "progress": "Bring the Grape Manifest to Brother Neals",
-        "objective": "Bring the Grape Manifest to Brother Neals in Northshire Abbey"
+        "id": 98459,
+        "name": "A Lack of Virtue"
       },
       {
-        "id": "the-adventurer",
-        "name": "The Adventurer",
-        "level": "6",
-        "status": "active",
-        "progress": "Speak to Sam Sarsparilla near Goldshire",
-        "objective": "Speak to Sam Sarsparilla near Goldshire"
+        "id": 559,
+        "name": "Farren's Proof"
       },
       {
-        "id": "report-to-goldshire",
-        "name": "Report to Goldshire",
-        "level": "5",
-        "status": "active",
-        "progress": "Take Marshal McBride's Documents to Marshal Dughan in Goldshire",
-        "objective": "Take Marshal McBride's Documents to Marshal Dughan in Goldshire"
+        "id": 565,
+        "name": "Bartolo's Yeti Fur Cloak"
       },
       {
-        "id": "in-favor-of-the-light",
-        "name": "In Favor of the Light",
-        "level": "4",
-        "status": "active",
-        "progress": "Speak to Priestess Josetta in Elwynn Forest",
-        "objective": "Speak to Priestess Josetta in Elwynn Forest"
+        "id": 1078,
+        "name": "Retrieval for Mauren"
+      },
+      {
+        "id": 377,
+        "name": "Crime and Punishment"
+      },
+      {
+        "id": 94241,
+        "name": "Craftsman's Writ: Dark Leather Tunic"
+      },
+      {
+        "id": 659,
+        "name": "Hints of a New Plague?"
+      },
+      {
+        "id": 971,
+        "name": "Knowledge in the Deeps"
+      },
+      {
+        "id": 98463,
+        "name": "Talk of the Town"
+      },
+      {
+        "id": 92489,
+        "name": "Power Overwhelming"
+      },
+      {
+        "id": 6981,
+        "name": "The Glowing Shard"
+      },
+      {
+        "id": 540,
+        "name": "Preserving Knowledge"
+      },
+      {
+        "id": 2926,
+        "name": "Gnogaine"
+      },
+      {
+        "id": 92432,
+        "name": "An Alarming Request"
+      },
+      {
+        "id": 500,
+        "name": "Crushridge Bounty"
       }
-    ],
-    "scope": "Last quest tracker dates from before the inn visit. Four later photos establish the visit to Lion's Pride Inn and a seated rest, without proving any quest turn-in, profession training, hearthstone binding or further level gain."
+    ]
   },
   "previousEveningSnapshot": {
     "snapshotId": "elwynn-20261105-1916",
@@ -2493,9 +2841,81 @@
       "time": "20:54:32",
       "uploadedByPlayer": true,
       "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_173209.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-173209.jpg",
+      "description": "A warm reflection crosses the bay beneath the sailing ships; brightly coloured murlocs lie on the grassy shore and broken timbers protrude from the water.",
+      "date": "2026-12-26",
+      "time": "17:32:09",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_213423.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-213423.jpg",
+      "description": "Bluegill murlocs and their reed huts stand beside a dark channel; the blue tip of Xuthar’s staff lights the foreground.",
+      "date": "2026-12-26",
+      "time": "21:34:23",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_214312.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-214312.jpg",
+      "description": "The silhouettes of stranded ships rise beyond the Bluegill huts, under moonlit water and a deep blue sky.",
+      "date": "2026-12-26",
+      "time": "21:43:12",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_215310.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-215310.jpg",
+      "description": "Xuthar is in the water near an exposed shipwreck; other adventurers are visible beyond him.",
+      "date": "2026-12-26",
+      "time": "21:53:10",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_221036.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-221036.jpg",
+      "description": "A rain-soaked stone road winds between huge trees, with warm lights ahead and creatures along the grassy margins.",
+      "date": "2026-12-26",
+      "time": "22:10:36",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_221345.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-221345.jpg",
+      "description": "A small walled cemetery stands against the rainy hillside, its entrance marked by two fires.",
+      "date": "2026-12-26",
+      "time": "22:13:45",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_221628.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-221628.jpg",
+      "description": "Rain falls across an empty cobbled road, punctuated by a lantern and the blue glow of Xuthar’s staff.",
+      "date": "2026-12-26",
+      "time": "22:16:28",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
+    },
+    {
+      "filename": "WoWScrnShot_122626_222129.jpg",
+      "path": "assets/images/screenshots/wetlands-2026-12-26-222129.jpg",
+      "description": "An evergreen topped by a gold star stands beside a glowing Wonderform apparatus and its Smokywood Pastures attendant.",
+      "date": "2026-12-26",
+      "time": "22:21:29",
+      "uploadedByPlayer": true,
+      "publishedOnSite": true
     }
   ],
-  "latestReportAt": "2026-12-12T14:14:08.000Z",
+  "latestReportAt": "2026-12-26T22:26:43.000Z",
   "previousStormwindSnapshot": {
     "snapshotId": "stormwind-20261105-202423",
     "location": "Stormwind City · Trade District · 63.1, 74.6",
@@ -2897,7 +3317,7 @@
   ],
   "currentSessionId": "lordaeron-20261203",
   "currentSessionStatus": "two-dungeons-complete",
-  "currentChronicleDate": "2026-12-12",
+  "currentChronicleDate": "2026-12-26",
   "dayTwoOpeningNote": "Xuthar Camera works according to screenshot + chat. Camp near Goldshire, then Crystal Lake for Fishing and Murloc encounters. As of 15:27 Fishing ready for turn-in; Bottles 4/6 Shiny Junk; A Net Disaster 2/7 Half-Eaten Fish. Last character level confirmed 8. Four retrospective in-game diary screenshots add level 5–8 encounters, the first bag, green robes, Sandriana, near-death moments and a newly shown 6 November death; quest progress remains as previously recorded. Latest 18:41 quest tracker: ten active quests; no confirmed new quest turn-in; level 9 directly confirmed by player, earlier missing quests remain unverified. Level 10 directly reported on 6 November evening. Previous 18:41 quest tracker remains the most recent; no mission outcome can be inferred from the level-up. Public Armory and API reading remain unverified.",
   "previousQuestSnapshotId": "stalvan-20261129-level28",
   "lastConfirmedLocation": "Silverwind Refuge, Ashenvale",
@@ -5215,14 +5635,14 @@
       "narrativeContinuity": "Xuthar has travelled to the western edge of the forest following the Riverpaw hunt; the next full chapter can begin after his entry into Westfall."
     }
   ],
-  "latestPhotographedZone": "Hillsbrad & the road toward Alterac",
-  "latestPhotographedAt": "2026-12-19 21:21:21",
+  "latestPhotographedZone": "Wetlands · Menethil Harbor and the Lost Fleet",
+  "latestPhotographedAt": "2026-12-26 22:21:29",
   "currentJourney": {
-    "date": "2026-12-03",
-    "zone": "Tirisfal Glades",
-    "location": "Ruins of Lordaeron · last photograph",
-    "activity": "Xuthar and Carro cleared Shadowfang Keep and the Ruins of Lordaeron",
-    "bookAnchor": "x-dec03-rule"
+    "date": "2026-12-26",
+    "zone": "Wetlands",
+    "location": "Menethil Harbor and Wetlands scenery · player-reported expedition, live position unknown",
+    "activity": "Wetlands questing; nine additional official quest completions since the afternoon",
+    "bookAnchor": "x-dec26-the-port-that-kept-its-dead"
   },
   "currentEquipmentReports": [
     {
@@ -9910,26 +10330,22 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1797712877,
-    "level": 31,
-    "completedCount": 363,
-    "activeCount": 15,
+    "checkedAt": 1798324003,
+    "level": 32,
+    "completedCount": 385,
+    "activeCount": 22,
     "active": [
       {
-        "id": 98459,
-        "name": "A Lack of Virtue"
+        "id": 500,
+        "name": "Crushridge Bounty"
       },
       {
-        "id": 559,
-        "name": "Farren's Proof"
+        "id": 322,
+        "name": "Blessed Arm"
       },
       {
-        "id": 565,
-        "name": "Bartolo's Yeti Fur Cloak"
-      },
-      {
-        "id": 1078,
-        "name": "Retrieval for Mauren"
+        "id": 305,
+        "name": "In Search of the Excavation Team"
       },
       {
         "id": 377,
@@ -9944,40 +10360,72 @@
         "name": "Hints of a New Plague?"
       },
       {
+        "id": 565,
+        "name": "Bartolo's Yeti Fur Cloak"
+      },
+      {
+        "id": 1078,
+        "name": "Retrieval for Mauren"
+      },
+      {
         "id": 971,
         "name": "Knowledge in the Deeps"
-      },
-      {
-        "id": 98463,
-        "name": "Talk of the Town"
-      },
-      {
-        "id": 92489,
-        "name": "Power Overwhelming"
-      },
-      {
-        "id": 6981,
-        "name": "The Glowing Shard"
-      },
-      {
-        "id": 540,
-        "name": "Preserving Knowledge"
-      },
-      {
-        "id": 2926,
-        "name": "Gnogaine"
       },
       {
         "id": 92432,
         "name": "An Alarming Request"
       },
       {
-        "id": 500,
-        "name": "Crushridge Bounty"
+        "id": 1050,
+        "name": "Mythology of the Titans"
+      },
+      {
+        "id": 540,
+        "name": "Preserving Knowledge"
+      },
+      {
+        "id": 1249,
+        "name": "The Missing Diplomat"
+      },
+      {
+        "id": 559,
+        "name": "Farren's Proof"
+      },
+      {
+        "id": 1302,
+        "name": "James Hyal"
+      },
+      {
+        "id": 2926,
+        "name": "Gnogaine"
+      },
+      {
+        "id": 6981,
+        "name": "The Glowing Shard"
+      },
+      {
+        "id": 92489,
+        "name": "Power Overwhelming"
+      },
+      {
+        "id": 94230,
+        "name": "Craftsman's Writ: Explosive Sheep"
+      },
+      {
+        "id": 95647,
+        "name": "Lost in the Thicket Things"
+      },
+      {
+        "id": 98282,
+        "name": "Alchemical Hazards"
+      },
+      {
+        "id": 98463,
+        "name": "Talk of the Town"
       }
     ]
   },
-  "lastEditorialUpdate": "2026-12-19",
+  "lastEditorialUpdate": "2026-12-26",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -12678,5 +13126,319 @@
     "source": "Blizzard official EU live-blizzard · forced refresh",
     "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/50518762504/attempts/2",
     "note": "Completion verified, exact hand-in times and scene locations not inferred."
+  },
+  "officialQuestAuditDec26": {
+    "previousPublished": {
+      "checkedAt": 1798142485,
+      "level": 32,
+      "completedCount": 363,
+      "activeCount": 15,
+      "active": [
+        {
+          "id": 98459,
+          "name": "A Lack of Virtue"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        }
+      ]
+    },
+    "afternoon": {
+      "checkedAt": 1798294422,
+      "level": 32,
+      "completedCount": 376,
+      "activeCount": 17,
+      "active": [
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 279,
+          "name": "Claws from the Deep"
+        },
+        {
+          "id": 98059,
+          "name": "Hillsbrad's Hoard"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 1050,
+          "name": "Mythology of the Titans"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1798324003,
+      "level": 32,
+      "completedCount": 385,
+      "activeCount": 22,
+      "active": [
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 322,
+          "name": "Blessed Arm"
+        },
+        {
+          "id": 305,
+          "name": "In Search of the Excavation Team"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 1050,
+          "name": "Mythology of the Titans"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 1249,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 1302,
+          "name": "James Hyal"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 94230,
+          "name": "Craftsman's Writ: Explosive Sheep"
+        },
+        {
+          "id": 95647,
+          "name": "Lost in the Thicket Things"
+        },
+        {
+          "id": 98282,
+          "name": "Alchemical Hazards"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      279,
+      288,
+      289,
+      321,
+      324,
+      463,
+      470,
+      472,
+      7022,
+      7023,
+      7025,
+      7042,
+      7062,
+      7063,
+      8744,
+      8767,
+      8768,
+      8803,
+      8827,
+      98059,
+      98459,
+      99145
+    ],
+    "newCompletedSinceAfternoon": [
+      279,
+      288,
+      289,
+      321,
+      324,
+      463,
+      470,
+      472,
+      98059
+    ],
+    "newActive": [
+      {
+        "id": 322,
+        "name": "Blessed Arm"
+      },
+      {
+        "id": 305,
+        "name": "In Search of the Excavation Team"
+      },
+      {
+        "id": 1050,
+        "name": "Mythology of the Titans"
+      },
+      {
+        "id": 1249,
+        "name": "The Missing Diplomat"
+      },
+      {
+        "id": 1302,
+        "name": "James Hyal"
+      },
+      {
+        "id": 94230,
+        "name": "Craftsman's Writ: Explosive Sheep"
+      },
+      {
+        "id": 95647,
+        "name": "Lost in the Thicket Things"
+      },
+      {
+        "id": 98282,
+        "name": "Alchemical Hazards"
+      }
+    ],
+    "source": "Blizzard official EU live-blizzard · forced refresh",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/52017960792",
+    "note": "22 completions observed since 24 December, 13 already present at the afternoon check and nine additional at 23:26 CET. The API does not provide completion times or precise location. Eight photographs are player-supplied Wetlands scenery. Exact quest hand-in order, rewards and combat details are not inferred."
   }
 }

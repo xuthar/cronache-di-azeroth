@@ -1223,6 +1223,63 @@ plans.push({
   "photo": "assets/images/screenshots/winter-veil-2026-12-25-125806.webp",
   "photoCaption": "Greatfather Winter · original gameplay capture, 12:58:06"
 });
+plans.push({
+  "date": "2026-12-26",
+  "day": "Saturday, 26 December",
+  "title": "Where the Tide Remembers",
+  "place": "Wetlands · Menethil Harbor · The Lost Fleet · Green Belt",
+  "level": "Level 32 · 385 completed quest IDs · 22 active",
+  "summary": "The sea beyond Menethil is golden in the afternoon and ink-blue after dark. Between the Bluegill marsh, the burned ships of Kul Tiras and the rain-soaked road past the graves, Xuthar discovers how much of a kingdom's history can be carried in a handful of iron, a sailor’s keepsake and a letter. The official sync at 23:26 CET confirmed nine new completions since the afternoon and 22 since 24 December; the fictional sequence is separate from the verified record.",
+  "stops": [
+    {
+      "time": "17:32:09 · screenshot",
+      "title": "The golden harbour",
+      "description": "A warm reflection crosses the bay beneath the sailing ships; brightly coloured murlocs lie on the grassy shore and broken timbers protrude from the water."
+    },
+    {
+      "time": "21:34:23 · screenshot",
+      "title": "Bluegill Marsh at night",
+      "description": "Bluegill murlocs and their reed huts stand beside a dark channel; the blue tip of Xuthar’s staff lights the foreground."
+    },
+    {
+      "time": "21:43:12 · screenshot",
+      "title": "The broken hulls",
+      "description": "The silhouettes of stranded ships rise beyond the Bluegill huts, under moonlit water and a deep blue sky."
+    },
+    {
+      "time": "21:53:10 · screenshot",
+      "title": "Into the drowned fleet",
+      "description": "Xuthar is in the water near an exposed shipwreck; other adventurers are visible beyond him."
+    },
+    {
+      "time": "22:10:36 · screenshot",
+      "title": "Lanterns in the Green Belt",
+      "description": "A rain-soaked stone road winds between huge trees, with warm lights ahead and creatures along the grassy margins."
+    },
+    {
+      "time": "22:13:45 · screenshot",
+      "title": "A place of remembrance",
+      "description": "A small walled cemetery stands against the rainy hillside, its entrance marked by two fires."
+    },
+    {
+      "time": "22:16:28 · screenshot",
+      "title": "A road returning to the harbour",
+      "description": "Rain falls across an empty cobbled road, punctuated by a lantern and the blue glow of Xuthar’s staff."
+    },
+    {
+      "time": "22:21:29 · screenshot",
+      "title": "Winter Veil in the rain",
+      "description": "An evergreen topped by a gold star stands beside a glowing Wonderform apparatus and its Smokywood Pastures attendant."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec26-the-port-that-kept-its-dead",
+  "bookLabel": "Read chapters 394–398",
+  "reportUrl": "wetlands-2026-12-26.html",
+  "reportLabel": "Read the Wetlands dispatch",
+  "bookAnchor": "x-dec26-the-port-that-kept-its-dead",
+  "photo": "assets/images/screenshots/wetlands-2026-12-26-173209.jpg",
+  "photoCaption": "The golden harbour · original gameplay capture, 17:32:09"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

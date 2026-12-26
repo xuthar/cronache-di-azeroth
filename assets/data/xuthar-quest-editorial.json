@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-26",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -886,6 +886,116 @@
       "objective": "Find Eliza at her grave, recover the Embalmer’s Heart and deliver it to Ello.",
       "source": "Forever quest database paraphrase",
       "sourceUrl": "https://questing.wiki/wow-forever/quests/253/"
+    },
+    {
+      "id": 279,
+      "objective": "Protect the coastal merchants and fishing people from Gobbler and the Bluegill murlocs.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 288,
+      "objective": "Bring honeymead to Fitzsimmons in Menethil and hear the fate of the Third Fleet.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 289,
+      "objective": "Confront the cursed sailors and marines from the wrecks and return Snellig’s snuffbox to Fitzsimmons.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 321,
+      "objective": "Search the Flying Osprey wreck and investigate the waterlogged chest for Lightforge Iron.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 324,
+      "objective": "Recover the missing Lightforge Ingots from the Bluegill raiders and return them to Glorin Steelbrow.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 463,
+      "objective": "Seek out Rethiel the Greenwarden in the Green Belt.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 470,
+      "objective": "Recover Sida’s lost satchel from the oozes around Ironbeard’s Tomb.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 472,
+      "objective": "Bring news of Harlo Barnaby to Longbraid near the fallen town of Dun Modr.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 7022,
+      "objective": "Visit Greatfather Winter during the seasonal celebration.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 7023,
+      "objective": "Visit Greatfather Winter in Ironforge during the seasonal celebration.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 7025,
+      "objective": "Bring the seasonal treats requested by Greatfather Winter.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 7042,
+      "objective": "Respond to the Smokywood Pastures report of missing holiday treats; this is the recorded quest, not proof of every subsequent event stage.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 7062,
+      "objective": "Speak to Historian Karnik about the meaning of the Feast of Winter Veil.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 7063,
+      "objective": "Continue the festival’s lore with the history of the Feast of Winter Veil.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 8744,
+      "objective": "Open the seasonal Carefully Wrapped Present.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 8767,
+      "objective": "Open the seasonal Gently Shaken Gift.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 8768,
+      "objective": "Open the seasonal Gaily Wrapped Present.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 8803,
+      "objective": "Open the seasonal Festive Gift.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 8827,
+      "objective": "Visit the holiday presents placed beneath the Winter Veil tree.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 98059,
+      "objective": "Place the sealed company request on the bookkeeping table in the Hillsbrad town hall and return to the captain.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 98459,
+      "objective": "Carry Tom Half-fish Wilson’s gift to Bart Tidewater in Menethil Harbor.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 99145,
+      "objective": "Claim the seasonal Winter Veil Gift; exact contents not recorded.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
     }
   ],
   "episodes": [

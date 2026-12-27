@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "language": "en",
   "sourcePolicy": "Completed quest status and IDs are authoritative only when present in the verified EU Blizzard profile. Quest briefing excerpts come from Blizzard static-forever-eu. Objective summaries below are editorial paraphrases of the official briefing and/or prior player screenshots, not a server-side objective checklist. Exact completion dates and rewards are not inferred. Episodes are original roleplay fiction inspired by verified quest names and context, not records of actual gameplay. General assignment summaries are paraphrases of quest context and are not the exact in-game objective checklist.",
   "objectives": [
@@ -995,6 +995,51 @@
     {
       "id": 99145,
       "objective": "Claim the seasonal Winter Veil Gift; exact contents not recorded.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 281,
+      "objective": "Recover the cargo of the Blind Princess from the murloc raiders.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 284,
+      "objective": "Search the nearby murloc hovels for the missing Menethil Statuette.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 285,
+      "objective": "Continue inspecting the hovels for a clue to the statuette.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 286,
+      "objective": "Recover the silver statuette from its straw-packed barrel.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 290,
+      "objective": "Recover the mysterious object linked to the curse of the fleet; cleansing is a separate active quest.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 292,
+      "objective": "Recover the cursed Eye of Paleth from its chest.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 484,
+      "objective": "Obtain young crocolisk skins for James Halloran's tanning trade.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 98189,
+      "objective": "Return the Menethil Statuette, originally aboard the Blind Princess.",
+      "source": "Blizzard static Forever EU quest context; editorial paraphrase"
+    },
+    {
+      "id": 98208,
+      "objective": "Help recover the bloom sought by the visitor from Auberdine.",
       "source": "Blizzard static Forever EU quest context; editorial paraphrase"
     }
   ],
@@ -2297,6 +2342,48 @@
       "teaser": "Find Eliza at her grave, recover the Embalmer’s Heart and deliver it to Ello.",
       "verifiedByBlizzard": true,
       "sourceNote": "Official Forever EU completion observed 12 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec27-wetlands-399",
+      "title": "The Silver That Came Home",
+      "subtitle": "Silver, Shadows and the Bloom",
+      "questIds": [
+        281,
+        284,
+        285,
+        286,
+        98189
+      ],
+      "bookAnchor": "x-dec27-the-silver-that-came-home",
+      "teaser": "The marsh did not surrender its secrets all at once. In the imagined account of Xuthar's wanderings, each murloc hovel was a little world of mud, straw and weathered timber, and every empty barrel asked the same question: what had the Blind Princess carried that mattered so much to Menethil?",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed by 27 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec27-wetlands-400",
+      "title": "A Light That Should Not Shine",
+      "subtitle": "Silver, Shadows and the Bloom",
+      "questIds": [
+        290,
+        292
+      ],
+      "bookAnchor": "x-dec27-a-light-that-should-not-shine",
+      "teaser": "The tale of the Third Fleet had not ended with its wrecks. There was still an object beneath its ruin, and in the imagined story Xuthar felt its presence like a cold thought that would not go away.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed by 27 December 2026; narrative scenes are original fiction."
+    },
+    {
+      "id": "dec27-wetlands-401",
+      "title": "The Bloom and the Hide",
+      "subtitle": "Silver, Shadows and the Bloom",
+      "questIds": [
+        484,
+        98208
+      ],
+      "bookAnchor": "x-dec27-the-bloom-and-the-hide",
+      "teaser": "Even the Wetlands' most ordinary commissions held the stories of strangers. James Halloran's trade in cured skins connected the harbour to ports far beyond the marsh. Xuthar could picture bales being loaded by lanternlight, the familiar wooden planks creaking underfoot.",
+      "verifiedByBlizzard": true,
+      "sourceNote": "Official Forever EU completion observed by 27 December 2026; narrative scenes are original fiction."
     }
   ],
   "recollections": [

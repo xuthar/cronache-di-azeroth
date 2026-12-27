@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "character": "Xuthar Morvayne",
-  "recordedAt": "2026-12-26",
-  "location": "Wetlands and Menethil Harbor in player-supplied photographs; exact live position unconfirmed",
-  "source": "Forced Blizzard EU sync and eight Wetlands gameplay captures",
-  "scope": "22 additional official completed IDs since 24 December, nine since afternoon 26 December; 22 active. No exact hand-in times inferred.",
+  "recordedAt": "2026-12-27",
+  "location": "Wetlands quest context; exact live position unconfirmed",
+  "source": "Forced Blizzard EU sync; no new gameplay photographs",
+  "scope": "Nine new official completed IDs compared with 26 December; 31 active. Exact hand-in times and location unknown.",
   "readyForTurnIn": [
     {
       "id": 97894,
@@ -38,12 +38,36 @@
   ],
   "active": [
     {
+      "id": 98197,
+      "name": "Spoils of War",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98197"
+    },
+    {
       "id": 500,
       "name": "Crushridge Bounty",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=500"
+    },
+    {
+      "id": 471,
+      "name": "Apprentice's Duties",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=471"
+    },
+    {
+      "id": 293,
+      "name": "Cleansing the Eye",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=293"
     },
     {
       "id": 322,
@@ -110,6 +134,14 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=971"
     },
     {
+      "id": 1132,
+      "name": "Fiora Longears",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=1132"
+    },
+    {
       "id": 92432,
       "name": "An Alarming Request",
       "status": "active",
@@ -132,6 +164,14 @@
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=540"
+    },
+    {
+      "id": 464,
+      "name": "War Banners",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=464"
     },
     {
       "id": 1249,
@@ -182,12 +222,28 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=92489"
     },
     {
+      "id": 98190,
+      "name": "A Friend of the Family",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98190"
+    },
+    {
       "id": 94230,
       "name": "Craftsman's Writ: Explosive Sheep",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=94230"
+    },
+    {
+      "id": 98221,
+      "name": "From the Ashes",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98221"
     },
     {
       "id": 95647,
@@ -206,12 +262,28 @@
       "sourceUrl": "https://www.wowhead.com/forever/quest=98282"
     },
     {
+      "id": 98209,
+      "name": "Bloom of the Heavens",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98209"
+    },
+    {
       "id": 98463,
       "name": "Talk of the Town",
       "status": "active",
       "readyForTurnIn": false,
       "source": "Blizzard official EU API",
       "sourceUrl": "https://www.wowhead.com/forever/quest=98463"
+    },
+    {
+      "id": 98815,
+      "name": "Highland Hides",
+      "status": "active",
+      "readyForTurnIn": false,
+      "source": "Blizzard official EU API",
+      "sourceUrl": "https://www.wowhead.com/forever/quest=98815"
     }
   ],
   "historical": [
@@ -381,7 +453,7 @@
   },
   "characterLevel": 32,
   "characterLevelSource": "BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-12-26T22:26:43.000Z",
+  "characterLevelRecordedAt": "2026-12-27T19:32:02.000Z",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -1891,6 +1963,114 @@
       "dateOfHandIn": null,
       "objective": "Claim the seasonal Winter Veil Gift; exact contents not recorded.",
       "bookChapterId": "x-dec26-a-star-in-the-rain"
+    },
+    {
+      "id": 281,
+      "name": "Reclaiming Goods",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover the cargo of the Blind Princess from the murloc raiders.",
+      "bookChapterId": "x-dec27-the-silver-that-came-home"
+    },
+    {
+      "id": 284,
+      "name": "The Search Continues",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Search the nearby murloc hovels for the missing Menethil Statuette.",
+      "bookChapterId": "x-dec27-the-silver-that-came-home"
+    },
+    {
+      "id": 285,
+      "name": "Search More Hovels",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Continue inspecting the hovels for a clue to the statuette.",
+      "bookChapterId": "x-dec27-the-silver-that-came-home"
+    },
+    {
+      "id": 286,
+      "name": "Return the Statuette",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover the silver statuette from its straw-packed barrel.",
+      "bookChapterId": "x-dec27-the-silver-that-came-home"
+    },
+    {
+      "id": 290,
+      "name": "Lifting the Curse",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover the mysterious object linked to the curse of the fleet; cleansing is a separate active quest.",
+      "bookChapterId": "x-dec27-a-light-that-should-not-shine"
+    },
+    {
+      "id": 292,
+      "name": "The Eye of Paleth",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Recover the cursed Eye of Paleth from its chest.",
+      "bookChapterId": "x-dec27-a-light-that-should-not-shine"
+    },
+    {
+      "id": 484,
+      "name": "Young Crocolisk Skins",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Obtain young crocolisk skins for James Halloran's tanning trade.",
+      "bookChapterId": "x-dec27-the-bloom-and-the-hide"
+    },
+    {
+      "id": 98189,
+      "name": "Return the Statuette",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Return the Menethil Statuette, originally aboard the Blind Princess.",
+      "bookChapterId": "x-dec27-the-silver-that-came-home"
+    },
+    {
+      "id": 98208,
+      "name": "Bloom of the Heavens",
+      "confirmationType": "BlizzardOfficialAPI",
+      "status": "completed",
+      "officialApiVerified": true,
+      "countedAsDelivered": true,
+      "observedCompletedAt": "2026-12-27T14:37:14.000Z",
+      "dateOfHandIn": null,
+      "objective": "Help recover the bloom sought by the visitor from Auberdine.",
+      "bookChapterId": "x-dec27-the-bloom-and-the-hide"
     }
   ],
   "travelMilestones": [
@@ -10330,14 +10510,26 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1798324003,
+    "checkedAt": 1798399922,
     "level": 32,
-    "completedCount": 385,
-    "activeCount": 22,
+    "completedCount": 394,
+    "activeCount": 31,
     "active": [
+      {
+        "id": 98197,
+        "name": "Spoils of War"
+      },
       {
         "id": 500,
         "name": "Crushridge Bounty"
+      },
+      {
+        "id": 471,
+        "name": "Apprentice's Duties"
+      },
+      {
+        "id": 293,
+        "name": "Cleansing the Eye"
       },
       {
         "id": 322,
@@ -10372,6 +10564,10 @@
         "name": "Knowledge in the Deeps"
       },
       {
+        "id": 1132,
+        "name": "Fiora Longears"
+      },
+      {
         "id": 92432,
         "name": "An Alarming Request"
       },
@@ -10382,6 +10578,10 @@
       {
         "id": 540,
         "name": "Preserving Knowledge"
+      },
+      {
+        "id": 464,
+        "name": "War Banners"
       },
       {
         "id": 1249,
@@ -10408,8 +10608,16 @@
         "name": "Power Overwhelming"
       },
       {
+        "id": 98190,
+        "name": "A Friend of the Family"
+      },
+      {
         "id": 94230,
         "name": "Craftsman's Writ: Explosive Sheep"
+      },
+      {
+        "id": 98221,
+        "name": "From the Ashes"
       },
       {
         "id": 95647,
@@ -10420,12 +10628,20 @@
         "name": "Alchemical Hazards"
       },
       {
+        "id": 98209,
+        "name": "Bloom of the Heavens"
+      },
+      {
         "id": 98463,
         "name": "Talk of the Town"
+      },
+      {
+        "id": 98815,
+        "name": "Highland Hides"
       }
     ]
   },
-  "lastEditorialUpdate": "2026-12-26",
+  "lastEditorialUpdate": "2026-12-27",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -13440,5 +13656,287 @@
     "source": "Blizzard official EU live-blizzard · forced refresh",
     "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/52017960792",
     "note": "22 completions observed since 24 December, 13 already present at the afternoon check and nine additional at 23:26 CET. The API does not provide completion times or precise location. Eight photographs are player-supplied Wetlands scenery. Exact quest hand-in order, rewards and combat details are not inferred."
+  },
+  "officialQuestAuditDec27": {
+    "previousPublished": {
+      "checkedAt": 1798324003,
+      "level": 32,
+      "completedCount": 385,
+      "activeCount": 22,
+      "active": [
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 322,
+          "name": "Blessed Arm"
+        },
+        {
+          "id": 305,
+          "name": "In Search of the Excavation Team"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 1050,
+          "name": "Mythology of the Titans"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 1249,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 1302,
+          "name": "James Hyal"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 94230,
+          "name": "Craftsman's Writ: Explosive Sheep"
+        },
+        {
+          "id": 95647,
+          "name": "Lost in the Thicket Things"
+        },
+        {
+          "id": 98282,
+          "name": "Alchemical Hazards"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1798399922,
+      "level": 32,
+      "completedCount": 394,
+      "activeCount": 31,
+      "active": [
+        {
+          "id": 98197,
+          "name": "Spoils of War"
+        },
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 471,
+          "name": "Apprentice's Duties"
+        },
+        {
+          "id": 293,
+          "name": "Cleansing the Eye"
+        },
+        {
+          "id": 322,
+          "name": "Blessed Arm"
+        },
+        {
+          "id": 305,
+          "name": "In Search of the Excavation Team"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 1132,
+          "name": "Fiora Longears"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 1050,
+          "name": "Mythology of the Titans"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 464,
+          "name": "War Banners"
+        },
+        {
+          "id": 1249,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 1302,
+          "name": "James Hyal"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 98190,
+          "name": "A Friend of the Family"
+        },
+        {
+          "id": 94230,
+          "name": "Craftsman's Writ: Explosive Sheep"
+        },
+        {
+          "id": 98221,
+          "name": "From the Ashes"
+        },
+        {
+          "id": 95647,
+          "name": "Lost in the Thicket Things"
+        },
+        {
+          "id": 98282,
+          "name": "Alchemical Hazards"
+        },
+        {
+          "id": 98209,
+          "name": "Bloom of the Heavens"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        },
+        {
+          "id": 98815,
+          "name": "Highland Hides"
+        }
+      ]
+    },
+    "newCompletedIds": [
+      281,
+      284,
+      285,
+      286,
+      290,
+      292,
+      484,
+      98189,
+      98208
+    ],
+    "newActive": [
+      {
+        "id": 98197,
+        "name": "Spoils of War"
+      },
+      {
+        "id": 471,
+        "name": "Apprentice's Duties"
+      },
+      {
+        "id": 293,
+        "name": "Cleansing the Eye"
+      },
+      {
+        "id": 1132,
+        "name": "Fiora Longears"
+      },
+      {
+        "id": 464,
+        "name": "War Banners"
+      },
+      {
+        "id": 98190,
+        "name": "A Friend of the Family"
+      },
+      {
+        "id": 98221,
+        "name": "From the Ashes"
+      },
+      {
+        "id": 98209,
+        "name": "Bloom of the Heavens"
+      },
+      {
+        "id": 98815,
+        "name": "Highland Hides"
+      }
+    ],
+    "source": "Blizzard official EU live-blizzard · forced refresh",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/52160184234",
+    "note": "The nine IDs were already observed at 14:37 UTC; forced sync at 20:32 CET reconfirmed all 394 completions. No exact hand-in times or live location."
   }
 }

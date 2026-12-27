@@ -1280,6 +1280,26 @@ plans.push({
   "photo": "assets/images/screenshots/wetlands-2026-12-26-173209.jpg",
   "photoCaption": "The golden harbour · original gameplay capture, 17:32:09"
 });
+plans.push({
+  "date": "2026-12-27",
+  "day": "Sunday, 27 December",
+  "title": "Silver, Shadows and the Bloom",
+  "place": "Wetlands · quest context, live position unknown",
+  "level": "Level 32 · 394 completed quest IDs · 31 active",
+  "summary": "Nine additional completed IDs since 26 December. The Blind Princess's cargo, the Menethil Statuette, the cursed Eye of Paleth, a tanner’s commission and a bloom from the west tie these new adventures together. The verified 20:32 CET snapshot supplies no completion times or exact location.",
+  "stops": [
+    {
+      "time": "20:32 CET · Blizzard EU sync",
+      "title": "Nine new official completions",
+      "description": "Reclaiming Goods #281; The Search Continues #284; Search More Hovels #285; Return the Statuette #286; Lifting the Curse #290; The Eye of Paleth #292; Young Crocolisk Skins #484; Return the Statuette #98189; Bloom of the Heavens #98208."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec27-the-silver-that-came-home",
+  "bookLabel": "Read chapters 399–401",
+  "bookAnchor": "x-dec27-the-silver-that-came-home",
+  "reportUrl": "missions.html#wetlands-2026-12-27",
+  "reportLabel": "Read the verified mission record"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

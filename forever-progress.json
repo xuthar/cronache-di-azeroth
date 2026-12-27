@@ -3,7 +3,7 @@
   "source": "BlizzardOfficialAPI",
   "status": "active",
   "apiRegion": "eu",
-  "exportedAt": 1798382234,
+  "exportedAt": 1798399922,
   "characters": [
     {
       "id": "xuthar",
@@ -22,11 +22,11 @@
       "professions": [],
       "firstSeenAt": null,
       "lastSeenAt": null,
-      "checkedAt": 1798382234,
+      "checkedAt": 1798399922,
       "officialDetails": {
         "quests": {
           "source": "BlizzardOfficialAPI",
-          "snapshotAt": 1798382234,
+          "snapshotAt": 1798399922,
           "inProgressCount": 31,
           "completedCount": 394,
           "inProgress": [
@@ -1954,7 +1954,7 @@
               "briefing": "Not long ago a merchant vessel, the Blind Princess, was raided by Murlocs. Although the ship escaped intact, much of its cargo was dragged…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 284,
@@ -1963,7 +1963,7 @@
               "briefing": "You thoroughly search this cluster of Murloc hovels, and find no trace of the Menethil Statuette. Perhaps one of the two nearby hovels to…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 285,
@@ -1972,7 +1972,7 @@
               "briefing": "This grouping of Murloc hovels, after a thorough inspection, reveals nothing. ...but you're certain that the next clue you find will be fruitful. One…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 286,
@@ -1981,7 +1981,7 @@
               "briefing": "After pulling the barrel free from the muck and opening it, a silvery figurine is found packed in fine straw. It depicts a young,…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 288,
@@ -2008,7 +2008,7 @@
               "briefing": "To break the curse and free all of my brethren, the...thing...stowed on my ship must be retrieved and cleansed! I don't know what it…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 292,
@@ -2017,7 +2017,7 @@
               "briefing": "Opening the chest reveals a blackened orb, pulsing with an eerie light. It is the treasure of which Fitzsimmons spoke: a Cursed Eye of…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 321,
@@ -2314,7 +2314,7 @@
               "briefing": "I'm James Halloran, the tanner. My cured crocolisk skins are sought after all over, shipments leaving by boat to ports around the world. Met…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 505,
@@ -3943,7 +3943,7 @@
               "briefing": "My goodness, it's--it's beautiful! The Blind Princess was to deliver this to Menethil Harbor before tragedy struck. We were so close! I believe it…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98208,
@@ -3952,7 +3952,7 @@
               "briefing": "I came to Menethil Harbor from Auberdine, from the great tree Teldrassil, to recover a bloom of great import to my people. My people's…",
               "objective": null,
               "objectiveSource": null,
-              "metadataSource": "BlizzardStaticForeverEU"
+              "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             },
             {
               "id": 98284,
@@ -4099,18 +4099,8 @@
               "metadataSource": "PreviouslyVerifiedBlizzardStaticForeverEU"
             }
           ],
-          "newlyObservedCompletedIds": [
-            281,
-            284,
-            285,
-            286,
-            290,
-            292,
-            484,
-            98189,
-            98208
-          ],
-          "comparedWithSnapshotAt": 1798328524,
+          "newlyObservedCompletedIds": [],
+          "comparedWithSnapshotAt": 1798382234,
           "interpretation": "Snapshot only. A missing quest is not evidence of completion, abandonment or delivery. Manual quest journal is never overwritten."
         },
         "professions": {
@@ -4126,7 +4116,7 @@
         "achievements": {
           "trackedCount": 27
         },
-        "profileCheckedAt": 1798382234
+        "profileCheckedAt": 1798399922
       }
     }
   ],

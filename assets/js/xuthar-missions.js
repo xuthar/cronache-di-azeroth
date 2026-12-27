@@ -289,6 +289,50 @@
     "sourceNote": "Official Forever EU completion observed by 26 December 2026; narrative scenes are original fiction."
   }
 ]];
+    episodeList.push(...[
+  {
+    "id": "dec27-wetlands-399",
+    "title": "The Silver That Came Home",
+    "subtitle": "Silver, Shadows and the Bloom",
+    "questIds": [
+      281,
+      284,
+      285,
+      286,
+      98189
+    ],
+    "bookAnchor": "x-dec27-the-silver-that-came-home",
+    "teaser": "The marsh did not surrender its secrets all at once. In the imagined account of Xuthar's wanderings, each murloc hovel was a little world of mud, straw and weathered timber, and every empty barrel asked the same question: what had the Blind Princess carried that mattered so much to Menethil?",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 27 December 2026; narrative scenes are original fiction."
+  },
+  {
+    "id": "dec27-wetlands-400",
+    "title": "A Light That Should Not Shine",
+    "subtitle": "Silver, Shadows and the Bloom",
+    "questIds": [
+      290,
+      292
+    ],
+    "bookAnchor": "x-dec27-a-light-that-should-not-shine",
+    "teaser": "The tale of the Third Fleet had not ended with its wrecks. There was still an object beneath its ruin, and in the imagined story Xuthar felt its presence like a cold thought that would not go away.",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 27 December 2026; narrative scenes are original fiction."
+  },
+  {
+    "id": "dec27-wetlands-401",
+    "title": "The Bloom and the Hide",
+    "subtitle": "Silver, Shadows and the Bloom",
+    "questIds": [
+      484,
+      98208
+    ],
+    "bookAnchor": "x-dec27-the-bloom-and-the-hide",
+    "teaser": "Even the Wetlands' most ordinary commissions held the stories of strangers. James Halloran's trade in cured skins connected the harbour to ports far beyond the marsh. Xuthar could picture bales being loaded by lanternlight, the familiar wooden planks creaking underfoot.",
+    "verifiedByBlizzard": true,
+    "sourceNote": "Official Forever EU completion observed by 27 December 2026; narrative scenes are original fiction."
+  }
+]);
     const recollections = new Map();
     for (const memory of editorial?.recollections || []) {
       for (const id of memory.questIds) recollections.set(id, memory.text);

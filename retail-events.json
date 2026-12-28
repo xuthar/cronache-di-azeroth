@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:08:35.184Z",
+  "updatedAt": "2026-12-28T06:08:40.544Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -751,6 +751,15 @@
       "allDay": false,
       "category": "PvP",
       "url": "https://www.wowhead.com/event=664"
+    },
+    {
+      "id": "wow-event-1793-1813968000000@wowlazymacros.com",
+      "title": "Darkspear Dash",
+      "startAt": "2027-06-26T00:00:00.000Z",
+      "endAt": "2027-06-28T00:00:00.000Z",
+      "allDay": false,
+      "category": "World events",
+      "url": "https://www.wowhead.com/event=1793"
     }
   ]
 }

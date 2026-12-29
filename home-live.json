@@ -2,9 +2,15 @@
   "forever": {
     "launchAt": "2026-11-04T23:00:00.000Z",
     "sourceUrl": "https://worldofwarcraft.blizzard.com/it-it/news/24302093/",
-    "checkedAt": "2026-12-29T12:20:38.140Z"
+    "checkedAt": "2026-12-29T20:14:06.449Z"
   },
   "news": [
+    {
+      "title": "All New Battle Pets in Patch 12.2: Eclipse",
+      "url": "https://www.wowhead.com/news=384334/all-new-battle-pets-in-patch-12-2-eclipse",
+      "category": "PTR",
+      "publishedAt": "2026-12-29T18:35:11.000Z"
+    },
     {
       "title": "New Patch 12.2 Item Teases Possible Delve Set Bonus",
       "url": "https://www.wowhead.com/news=384332/new-patch-12-2-item-teases-possible-delve-set-bonus",
@@ -22,20 +28,14 @@
       "url": "https://www.wowhead.com/news=384346/prot-paladins-tier-is-simple-but-strong-in-patch-12-2",
       "category": "PTR",
       "publishedAt": "2026-12-24T20:00:00.000Z"
-    },
-    {
-      "title": "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
-      "url": "https://www.wowhead.com/news=384345/set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set-review",
-      "category": "PTR",
-      "publishedAt": "2026-12-24T15:00:00.000Z"
     }
   ],
-  "newsUpdatedAt": "2026-12-29T12:20:38.139Z",
-  "generatedAt": "2026-12-29T12:20:38.129Z",
+  "newsUpdatedAt": "2026-12-29T20:14:06.448Z",
+  "generatedAt": "2026-12-29T20:14:06.352Z",
   "newsSource": "Wowhead",
   "newsSourceUrl": "https://www.wowhead.com/news",
   "newsRefreshMinutes": 15,
-  "newsFeedBuiltAt": "Tue, 29 Dec 2026 06:20:36 -0600",
+  "newsFeedBuiltAt": "Tue, 29 Dec 2026 14:13:51 -0600",
   "newsFetchError": false,
   "launchCheckError": false
 }

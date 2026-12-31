@@ -1300,6 +1300,26 @@ plans.push({
   "reportUrl": "missions.html#wetlands-2026-12-27",
   "reportLabel": "Read the verified mission record"
 });
+plans.push({
+  "date": "2026-12-31",
+  "day": "Thursday, 31 December",
+  "title": "The road waits at the turning of the year",
+  "place": "Official profile checkpoint · live location unknown",
+  "level": "Level 32 · 394 completed quest IDs · 31 active",
+  "summary": "The Blizzard EU check at 14:39 CET confirms the unchanged record from 27 December; no new quest IDs completed or changes to active quest membership were observed. This is a factual checkpoint, not a reconstruction of actual travel.",
+  "stops": [
+    {
+      "time": "14:39 CET · Blizzard EU refresh",
+      "title": "Year-end ledger",
+      "description": "The latest recorded journey remains Silver, Shadows and the Bloom. The active quest list includes Cleansing the Eye, Bloom of the Heavens, Apprentice's Duties, War Banners, In Search of the Excavation Team. The individual objective states are unavailable."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec27-the-bloom-and-the-hide",
+  "bookLabel": "Resume chapter 401",
+  "reportUrl": "missions.html#year-end-profile-2026-12-31",
+  "reportLabel": "View the verified profile checkpoint",
+  "bookAnchor": "x-dec27-the-bloom-and-the-hide"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:06:10.297Z",
+  "updatedAt": "2026-12-31T13:39:05.292Z",
   "sourceName": "WoW Lazy Tools public calendar",
   "sourceUrl": "https://tools.wowlazymacros.com/world-events",
   "feedUrl": "https://tools.wowlazymacros.com/api/world-events.ics",
@@ -733,6 +733,24 @@
       "allDay": false,
       "category": "World events",
       "url": "https://www.wowhead.com/event=1793"
+    },
+    {
+      "id": "wow-event-563-1814256000000@wowlazymacros.com",
+      "title": "Battleground Bonus Event",
+      "startAt": "2027-06-29T08:00:00.000Z",
+      "endAt": "2027-07-06T07:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=563"
+    },
+    {
+      "id": "wow-event-1047-1814259600000@wowlazymacros.com",
+      "title": "PvP Brawl: Cooking Impossible",
+      "startAt": "2027-06-29T09:00:00.000Z",
+      "endAt": "2027-07-06T09:00:00.000Z",
+      "allDay": false,
+      "category": "PvP",
+      "url": "https://www.wowhead.com/event=1047"
     }
   ]
 }

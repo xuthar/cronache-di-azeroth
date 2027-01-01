@@ -453,7 +453,7 @@
   },
   "characterLevel": 32,
   "characterLevelSource": "BlizzardOfficialAPI",
-  "characterLevelRecordedAt": "2026-12-31T13:39:11.000Z",
+  "characterLevelRecordedAt": "2027-01-01T19:58:03.000Z",
   "confirmedCompleted": [
     {
       "id": "bounty-on-garrick-padfoot",
@@ -10510,7 +10510,7 @@
     ]
   },
   "latestOfficialSnapshot": {
-    "checkedAt": 1798724351,
+    "checkedAt": 1798833483,
     "level": 32,
     "completedCount": 394,
     "activeCount": 31,
@@ -10641,7 +10641,7 @@
       }
     ]
   },
-  "lastEditorialUpdate": "2026-12-31",
+  "lastEditorialUpdate": "2027-01-01",
   "officialQuestAuditNov22": {
     "schemaVersion": 1,
     "date": "2026-11-22",
@@ -14210,5 +14210,277 @@
     "source": "Blizzard official EU live-blizzard · forced refresh",
     "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/52974634446",
     "note": "No change from 27 December. Exact completion times, live position, objectives, profession rank and equipment not inferred."
+  },
+  "officialQuestAuditJan01": {
+    "previousPublished": {
+      "checkedAt": 1798724351,
+      "level": 32,
+      "completedCount": 394,
+      "activeCount": 31,
+      "active": [
+        {
+          "id": 98197,
+          "name": "Spoils of War"
+        },
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 471,
+          "name": "Apprentice's Duties"
+        },
+        {
+          "id": 293,
+          "name": "Cleansing the Eye"
+        },
+        {
+          "id": 322,
+          "name": "Blessed Arm"
+        },
+        {
+          "id": 305,
+          "name": "In Search of the Excavation Team"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 1132,
+          "name": "Fiora Longears"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 1050,
+          "name": "Mythology of the Titans"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 464,
+          "name": "War Banners"
+        },
+        {
+          "id": 1249,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 1302,
+          "name": "James Hyal"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 98190,
+          "name": "A Friend of the Family"
+        },
+        {
+          "id": 94230,
+          "name": "Craftsman's Writ: Explosive Sheep"
+        },
+        {
+          "id": 98221,
+          "name": "From the Ashes"
+        },
+        {
+          "id": 95647,
+          "name": "Lost in the Thicket Things"
+        },
+        {
+          "id": 98282,
+          "name": "Alchemical Hazards"
+        },
+        {
+          "id": 98209,
+          "name": "Bloom of the Heavens"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        },
+        {
+          "id": 98815,
+          "name": "Highland Hides"
+        }
+      ]
+    },
+    "verified": {
+      "checkedAt": 1798833483,
+      "level": 32,
+      "completedCount": 394,
+      "activeCount": 31,
+      "active": [
+        {
+          "id": 98197,
+          "name": "Spoils of War"
+        },
+        {
+          "id": 500,
+          "name": "Crushridge Bounty"
+        },
+        {
+          "id": 471,
+          "name": "Apprentice's Duties"
+        },
+        {
+          "id": 293,
+          "name": "Cleansing the Eye"
+        },
+        {
+          "id": 322,
+          "name": "Blessed Arm"
+        },
+        {
+          "id": 305,
+          "name": "In Search of the Excavation Team"
+        },
+        {
+          "id": 377,
+          "name": "Crime and Punishment"
+        },
+        {
+          "id": 94241,
+          "name": "Craftsman's Writ: Dark Leather Tunic"
+        },
+        {
+          "id": 659,
+          "name": "Hints of a New Plague?"
+        },
+        {
+          "id": 565,
+          "name": "Bartolo's Yeti Fur Cloak"
+        },
+        {
+          "id": 1078,
+          "name": "Retrieval for Mauren"
+        },
+        {
+          "id": 971,
+          "name": "Knowledge in the Deeps"
+        },
+        {
+          "id": 1132,
+          "name": "Fiora Longears"
+        },
+        {
+          "id": 92432,
+          "name": "An Alarming Request"
+        },
+        {
+          "id": 1050,
+          "name": "Mythology of the Titans"
+        },
+        {
+          "id": 540,
+          "name": "Preserving Knowledge"
+        },
+        {
+          "id": 464,
+          "name": "War Banners"
+        },
+        {
+          "id": 1249,
+          "name": "The Missing Diplomat"
+        },
+        {
+          "id": 559,
+          "name": "Farren's Proof"
+        },
+        {
+          "id": 1302,
+          "name": "James Hyal"
+        },
+        {
+          "id": 2926,
+          "name": "Gnogaine"
+        },
+        {
+          "id": 6981,
+          "name": "The Glowing Shard"
+        },
+        {
+          "id": 92489,
+          "name": "Power Overwhelming"
+        },
+        {
+          "id": 98190,
+          "name": "A Friend of the Family"
+        },
+        {
+          "id": 94230,
+          "name": "Craftsman's Writ: Explosive Sheep"
+        },
+        {
+          "id": 98221,
+          "name": "From the Ashes"
+        },
+        {
+          "id": 95647,
+          "name": "Lost in the Thicket Things"
+        },
+        {
+          "id": 98282,
+          "name": "Alchemical Hazards"
+        },
+        {
+          "id": 98209,
+          "name": "Bloom of the Heavens"
+        },
+        {
+          "id": 98463,
+          "name": "Talk of the Town"
+        },
+        {
+          "id": 98815,
+          "name": "Highland Hides"
+        }
+      ]
+    },
+    "newCompletedIds": [],
+    "newActive": [],
+    "removedActive": [],
+    "source": "Blizzard official EU live-blizzard · forced refresh",
+    "sourceUrl": "https://github.com/xuthar/cronache-di-azeroth/actions/runs/53191428166",
+    "note": "No change from 31 December. Exact completion times, live position, objectives, profession rank and equipment not inferred."
   }
 }

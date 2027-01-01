@@ -1320,6 +1320,26 @@ plans.push({
   "reportLabel": "View the verified profile checkpoint",
   "bookAnchor": "x-dec27-the-bloom-and-the-hide"
 });
+plans.push({
+  "date": "2027-01-01",
+  "day": "Friday, 1 January",
+  "title": "A new year, an unwritten road",
+  "place": "Official profile checkpoint · live location unknown",
+  "level": "Level 32 · 394 completed quest IDs · 31 active",
+  "summary": "At 20:58 CET the Blizzard EU snapshot confirms that the quest membership and level remain unchanged. No gameplay or participation in the Booty Bay gathering is established by this check.",
+  "stops": [
+    {
+      "time": "20:58 CET · Blizzard EU refresh",
+      "title": "First 2027 ledger check",
+      "description": "The latest recorded journey remains Silver, Shadows and the Bloom. The active quest log includes Cleansing the Eye, Bloom of the Heavens, Apprentice's Duties, War Banners, In Search of the Excavation Team. The individual objective states are unavailable."
+    }
+  ],
+  "bookUrl": "book.html?character=xuthar#x-dec27-the-bloom-and-the-hide",
+  "bookLabel": "Resume chapter 401",
+  "reportUrl": "missions.html#new-year-profile-2027-01-01",
+  "reportLabel": "View the verified profile checkpoint",
+  "bookAnchor": "x-dec27-the-bloom-and-the-hide"
+});
 plans.sort((a,b)=>a.date.localeCompare(b.date));
 return plans;
 })();

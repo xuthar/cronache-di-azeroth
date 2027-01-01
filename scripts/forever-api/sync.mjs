@@ -258,3 +258,5 @@ main().catch(e=>{console.error(e.message);process.exitCode=1;});
 // Refresh requested 2026-12-27; verified importer unchanged.
 
 // Refresh requested 2026-12-31 ahead of the Booty Bay New Year gathering; importer unchanged.
+
+// Refresh requested 2027-01-01; importer unchanged.

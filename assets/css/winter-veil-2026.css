@@ -13,3 +13,12 @@
 .wv-special .wv-note{color:#c6c7c1;border-left:3px solid #bb945c;padding-left:1rem}
 .wv-special .wv-chapter a{color:#ffd69b}
 @media(max-width:650px){.wv-special .wv-chapter{padding:1rem}.wv-special .north-heading h2{overflow-wrap:anywhere}}
+
+/* Closed-season archival treatment — the historical photos stay untouched. */
+@media screen {
+body[data-site-shell] .wv-special .north-heading,body[data-site-shell] .wv-special .ml-heading{border-top-color:#91b6d2}
+body[data-site-shell] .wv-special :is(.north-line,.north-tag,.eyebrow,.ml-kicker,.wv-ornament){color:#c1def0}
+body[data-site-shell] .wv-special .north-card,body[data-site-shell] .wv-special.ml-feature,body[data-site-shell] .wv-special .wv-chapter{background:linear-gradient(135deg,#142b40,#0c1928);border-color:#85b2cc66;color:#e3edf6}
+body[data-site-shell] .wv-special :is(.north-heading h2 em,.ml-heading h1 em,.wv-chapter h2,.wv-chapter a){color:#c7e6fb}
+body[data-site-shell] .wv-special :is(.north-tag,.southshore-strip a,.ml-shot,.wv-note){border-color:#89b5d075}
+}

@@ -233,58 +233,8 @@ body[data-site-shell] .site-footer {
   background: #080e18;
 }
 
-/* Winter Veil: pine, brass and cranberry around the original chronicles. */
-body[data-site-season="winter-veil"] .site-header {
-  background: radial-gradient(ellipse at 50% -30%, #39634b55, transparent 72%), #091813;
-  border-bottom-color: #d1ad685e;
-}
-body[data-site-season="winter-veil"] .site-header::before {
-  content: '';
-  position: absolute;
-  inset: -7px 0 auto;
-  height: 52px;
-  z-index: 4;
-  background: url('../images/winter-veil-garland.svg') center top / 540px 54px repeat-x;
-  pointer-events: none;
-  filter: drop-shadow(0 4px 4px #0006);
-}
-body[data-site-season="winter-veil"] .site-bar { position: relative; padding-top: 22px; }
-body[data-site-season="winter-veil"] .site-wordmark { text-shadow: 0 3px 16px #000, 0 0 30px #e8ba5d35; }
-body[data-site-season="winter-veil"] .site-navigation { border-top-color: #c7a35f45; }
-body[data-site-season="winter-veil"] .site-section-nav { background: #101f1b; border-top-color: #ba9b6045; }
-body[data-site-season="winter-veil"] .site-dropdown { background: #14241f; border-color: #b9a16c80; }
-body[data-site-season="winter-veil"] .site-dropdown > a:hover,
-body[data-site-season="winter-veil"] .site-dropdown > a[aria-current="page"] { background: #d8b8791c; }
-.wv-ribbon { position: relative; z-index: 2; border-top: 1px solid #d2b47625; background: linear-gradient(90deg, #14251d00, #2543348c 30%, #2a47398c 70%, #14251d00); }
-.wv-ribbon-inner { width: min(var(--site-width), calc(100% - 64px)); min-height: 46px; margin: auto; display: flex; justify-content: center; align-items: center; gap: 13px; padding: 4px 0; }
-.wv-emblem { display: block; width: 37px; height: 37px; flex: none; filter: drop-shadow(0 2px 3px #0008); }
-.wv-name { font: 1.125rem/1.3 Georgia, 'Times New Roman', serif; color: #f4d99e; letter-spacing: .055em; white-space: nowrap; }
-.wv-greeting { font: .875rem/1.5 Arial, sans-serif; color: #c3d2bd; padding-left: 16px; border-left: 1px solid #d6ba7545; }
-.wv-snow-toggle { margin-left: 16px; min-height: 32px; padding: 5px 10px; border: 1px solid #d4b16a55; border-radius: 3px; color: #e8d6af; background: #081a1577; font: .875rem/1.4 Arial, sans-serif; cursor: pointer; white-space: nowrap; }
-.wv-snow-toggle:hover { background: #284535; border-color: #e4c787; }
-.wv-snow-toggle::before { content: '❄'; padding-right: 7px; color: #dae8e0; }
-.wv-snow { position: absolute; inset: 0 0 auto; height: 240px; overflow: hidden; pointer-events: none; z-index: 3; contain: paint; }
-.wv-snow i { position: absolute; top: -8px; left: var(--wv-left); width: var(--wv-size); height: var(--wv-size); border-radius: 50%; background: #f3f7f1; box-shadow: 0 0 5px #d4e9e86b; opacity: 0; animation: wv-snowfall var(--wv-duration) var(--wv-delay) linear infinite; }
-body[data-winter-snow="off"] .wv-snow { display: none; }
-@keyframes wv-snowfall { 0% { transform: translate3d(0, 0, 0); opacity: 0; } 15% { opacity: .7; } 80% { opacity: .5; } 100% { transform: translate3d(22px, 245px, 0); opacity: 0; } }
-body[data-site-season="winter-veil"] .site-footer { position: relative; background: radial-gradient(ellipse at 50% 110%, #274a3545, transparent 70%), #091610; border-top-color: #d5b57466; }
-body[data-site-season="winter-veil"] .site-footer::before { content: ''; position: absolute; inset: -15px 0 auto; height: 30px; pointer-events: none; background: url('../images/winter-veil-garland.svg') center top / 390px 39px repeat-x; opacity: .8; }
-.wv-footer-wish { grid-column: 1 / -1; margin: 0; padding-top: 12px; border-top: 1px solid #c4a66e26; color: #d8c49a; font: italic 1rem/1.65 Georgia, 'Times New Roman', serif; }
-@media (max-width: 760px) {
-  body[data-site-season="winter-veil"] .site-header::before { height: 37px; background-size: 400px 40px; inset-block-start: -9px; }
-  body[data-site-season="winter-veil"] .site-bar { padding-top: 19px; }
-  .wv-ribbon-inner { width: calc(100% - 36px); gap: 10px; min-height: 43px; }
-  .wv-emblem { width: 31px; height: 31px; }
-  .wv-name { font-size: 1rem; }
-  .wv-greeting { padding-left: 12px; font-size: .875rem; }
-  .wv-snow-toggle { margin-left: auto; }
-  .wv-snow { height: 190px; }
-  .wv-snow i:nth-child(n+8) { display: none; }
-}
-@media (max-width: 560px) { .wv-greeting { display: none; } .wv-ribbon-inner { justify-content: flex-start; } }
-@media (prefers-reduced-motion: reduce) { .wv-snow { display: none; } .wv-snow i { animation: none; } .wv-snow-toggle { display: none; } }
-@media print { .wv-ribbon, .wv-snow, .wv-footer-wish { display: none !important; } }
-
+/* Historical Winter Veil decorations remain archived as assets, never mounted. */
+.wv-ribbon,.wv-snow,.wv-footer-wish{display:none!important}
 
 /* 2026-11-29 — compact editorial layout.
    Preserve the fantasy artwork, seasonal shell, quest controls and book pagination. */
@@ -602,3 +552,81 @@ body[data-site-season="winter-veil"] .site-footer::before { content: ''; positio
     body[data-site-shell] main section#stockades-announcement > div > p { font-size: 1.0625rem; }
   }
 }
+
+/* WINTER 2027 · Frostfall. Shared chrome and quiet, readable cold-season accents.
+   Preserve screenshot/artwork colours and semantic progress/status colours. */
+@media screen {
+  body[data-site-shell] {
+    --section-accent:#b9daf2;--section-glow:#35618770;
+    --bg:#08121f;--panel:#13283a;--ink:#e6edf7;--muted:#a8bed2;--gold:#b7d9ee;--line:#92bcd63b;
+    background-color:#08121f;
+    background-image:radial-gradient(ellipse at 2% 12%,#2d5a7550,transparent 58%),radial-gradient(ellipse at 98% 0%,#456e9466,transparent 60%),linear-gradient(180deg,#0e2032,#08121f 70rem);
+    background-size:100% 55rem,100% 55rem,100% 100%;background-repeat:no-repeat;color:#e6edf7;
+  }
+  body[data-site-shell] .site-header {
+    color:#e7f2fc;background:radial-gradient(ellipse at 50% -70%,#689dc49c,transparent 72%),linear-gradient(145deg,#102b41,#0a1728 65%,#102b41);
+    border-top:2px solid #d6edffad;border-bottom:1px solid #8fc1e17d;box-shadow:0 12px 32px #0005;
+  }
+  body[data-site-shell] .site-header::before,body[data-site-shell] .site-header::after {
+    content:'';position:absolute;top:0;width:min(28vw,360px);height:116px;pointer-events:none;z-index:0;
+    background:url('../images/frost-lattice.svg') left top / contain no-repeat;opacity:.65;
+  }
+  body[data-site-shell] .site-header::before{left:0}
+  body[data-site-shell] .site-header::after{right:0;transform:scaleX(-1)}
+  body[data-site-shell] .site-bar{position:relative;z-index:2}
+  body[data-site-shell] .site-brand{color:#edf7ff!important}
+  body[data-site-shell] .site-crest{filter:drop-shadow(0 0 15px #8acbff65)}
+  body[data-site-shell] .site-wordmark{text-shadow:0 3px 16px #000,0 0 25px #9dcfff54}
+  body[data-site-shell] .site-wordmark i{color:#b6dafe}
+  body[data-site-shell] .site-brand small{color:#b4cadf}
+  body[data-site-shell] .site-navigation{position:relative;z-index:5;border-top-color:#a6d2f047}
+  body[data-site-shell] .site-navigation > a,body[data-site-shell] .site-group > summary{color:#dfebf7}
+  body[data-site-shell] .site-navigation > a:is(:hover,[aria-current]),body[data-site-shell] .site-group:is(.site-current-group,[open]) > summary{color:#dcf2ff;border-bottom-color:#b7ddfa}
+  body[data-site-shell] .site-dropdown{background:#102539;border-color:#94bed26e}
+  body[data-site-shell] .site-dropdown > a{color:#e0ecf7}
+  body[data-site-shell] .site-dropdown > a:is(:hover,[aria-current]){background:#77b7de24;color:#eef8ff}
+  body[data-site-shell] .site-section-nav{background:#0b1c2c;border-top-color:#92bbd244}
+  body[data-site-shell] .site-section-nav > a{color:#b8d2e8}
+  body[data-site-shell] .site-section-nav > a:is(:hover,[aria-current]){color:#eef8ff;border-color:#b7ddfa}
+  body[data-site-shell] .site-menu-toggle{border-color:#9fc8e280;color:#d9ecfd}
+  body[data-site-shell] .site-header :focus-visible,body[data-site-shell] .site-footer :focus-visible{outline-color:#bae4ff}
+  .frost-ribbon{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:14px;min-height:37px;padding:4px 18px;font:600 .68rem/1.4 Arial,sans-serif;letter-spacing:.16em;color:#d5ecff;border-block:1px solid #90b8d42b;background:linear-gradient(90deg,transparent,#3b657952 50%,transparent)}
+  .frost-greeting{color:#afc6db;letter-spacing:.06em;font-weight:400;border-left:1px solid #93b7d250;padding-left:14px}
+  .frost-snow-toggle{font:500 .72rem/1.4 Arial,sans-serif;letter-spacing:0;border:1px solid #92bce259;border-radius:4px;padding:5px 9px;color:#c9e6ff;background:#0a1a2c;cursor:pointer;white-space:nowrap}
+  .frost-snow-toggle:hover{background:#284760}.frost-snow-toggle::before{content:'❄';margin-right:5px}
+  .frost-snow{position:absolute;inset:0 0 auto;height:220px;overflow:hidden;pointer-events:none;z-index:1;contain:paint}
+  .frost-snow i{position:absolute;top:-8px;left:var(--flake-x);width:var(--flake-size);height:var(--flake-size);border-radius:50%;background:#dbf4ff;box-shadow:0 0 6px #bde8ff82;opacity:0;animation:frostfall var(--flake-time) var(--flake-delay) linear infinite}
+  body[data-winter-snow="off"] .frost-snow{display:none}
+  @keyframes frostfall{0%{transform:translate3d(0,0,0);opacity:0}15%{opacity:.65}80%{opacity:.45}100%{transform:translate3d(30px,230px,0);opacity:0}}
+  body[data-site-shell] .site-footer{background:radial-gradient(ellipse at 50% 130%,#2f59754f,transparent 70%),#0a1a29;border-top-color:#91bedb66;color:#b9cddd}
+  body[data-site-shell] .site-footer a:hover{color:#d8f3ff}
+  /* Visual accents only: do not recolour green/yellow quest states or artwork. */
+  body[data-site-shell] :where(.eyebrow,.north-line,.north-tag,.qa-kicker,.qa-lead,.edition-line span:first-child,.quiet-link){color:#b6d8ee}
+  body[data-site-shell] :where(.qa-hero,.qa-panel,.north-card,.dw-feature,.wetlands-feature,.site-gallery-intro){border-color:#8bb9d344;box-shadow:0 10px 24px #020d1966}
+  body[data-site-shell] .qa-hero{background:linear-gradient(110deg,#0d2136f3,#234c68c9),url('../images/social-preview.jpg') center/cover}
+  body[data-site-shell] .qa-panel{background:linear-gradient(135deg,#142c40,#0c1928)}
+  body[data-site-shell] .qa-hero h1{color:#e9f4ff}
+  body[data-site-shell] :where(.qa-hero h1 em,.qa-panel h2,.north-heading h2 em,.north-heading h1 em,.qa-title,.pa-card-icon){color:#c3e3f7}
+  body[data-site-shell] .qa-summary > div{border-color:#85b4d445;background:#071929b5}
+  body[data-site-shell] .qa-summary > div:not(.done,.active) b{color:#c1e3ff}
+  .frost-edition{position:relative;overflow:hidden;isolation:isolate;min-height:clamp(245px,27vw,350px);margin:24px auto 16px;padding:clamp(24px,4vw,48px);display:flex;align-items:center;justify-content:flex-start;border:1px solid #a6d3ec8c;border-radius:12px;background:linear-gradient(90deg,#061522fa 0%,#0d2134ea 35%,#15334b62 70%,#0b213844),linear-gradient(0deg,#091c2ccb,transparent 60%),url('../images/screenshots/hillsbrad-2026-12-19-211610.webp') center 53%/cover;box-shadow:0 14px 35px #0006}
+  .frost-edition-copy{max-width:650px;position:relative;z-index:1}
+  .frost-edition h1{font:400 clamp(2.2rem,4.7vw,4.1rem)/1.04 Georgia,serif;color:#f0f8ff;margin:8px 0 12px;letter-spacing:-.04em}
+  .frost-edition h1 em{color:#b9e1fa}
+  .frost-edition p:not(.eyebrow){max-width:55ch;color:#d7e5ef;font-size:.95rem;line-height:1.55}
+  .frost-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .frost-actions a{padding:9px 13px;background:#18384dcf;border:1px solid #a1cce16b;border-radius:5px;color:#e2f2ff;font-weight:600;font-size:.82rem}
+  .frost-actions a:hover{background:#345b75}
+  .frost-edition-caption{position:absolute;right:14px;bottom:10px;max-width:calc(100% - 28px);font-size:.72rem;color:#c9e4f7;background:#061521bf;padding:3px 7px;border-radius:3px}
+  .frost-archive{margin:28px auto;color:#c5d6e5}
+  .frost-archive>details{border:1px solid #97c5de48;background:#102234;border-radius:8px;padding:12px 16px}
+  .frost-archive summary{cursor:pointer;color:#dbeeff;font-weight:650;font-size:.93rem}
+  .frost-archive summary small{display:block;color:#a6bdcf;font-weight:400;margin-left:17px}
+  .frost-archive-content{padding-top:12px}
+  .frost-archive .wrap{width:100%!important}
+  .frost-archive-note{padding:12px 14px;border:1px solid #90bfdb3d;border-radius:6px;margin-bottom:16px;background:#0b1a28}
+  .frost-archive-note h3{margin:.35rem 0;color:#d0e7f5}
+  @media(max-width:760px){.frost-ribbon{gap:9px;font-size:.62rem}.frost-greeting{display:none}.frost-snow i:nth-child(n+9){display:none}.frost-edition{padding:25px 20px 52px;background-position:55% center}.frost-edition-caption{font-size:.65rem}.frost-actions{gap:7px}.frost-actions a{font-size:.74rem;padding:8px 9px}}
+  @media(prefers-reduced-motion:reduce){.frost-snow,.frost-snow-toggle{display:none}.frost-snow i{animation:none}}
+}
+@media print{.frost-ribbon,.frost-snow{display:none!important}}

@@ -43,42 +43,31 @@
   });
   document.documentElement.classList.add('site-shell-ready');
 
-  // One small Winter Veil treatment shared by every page and nested gallery.
-  if (document.body.dataset.siteSeason !== 'winter-veil') return;
-  const assetBase = new URL('../images/', document.currentScript.src);
+  // The cold season is shared by every page, including earlier static pages.
+  document.body.dataset.siteSeason = 'frost';
   const ribbon = document.createElement('div');
-  ribbon.className = 'wv-ribbon';
-  const inner = document.createElement('div');
-  inner.className = 'wv-ribbon-inner';
-  const emblem = document.createElement('img');
-  emblem.src = new URL('winter-veil-emblem.svg', assetBase).href;
-  emblem.className = 'wv-emblem';
-  emblem.alt = '';
-  emblem.width = 120;
-  emblem.height = 120;
+  ribbon.className = 'frost-ribbon';
   const name = document.createElement('span');
-  name.className = 'wv-name';
-  name.textContent = 'Winter Veil';
+  name.textContent = 'WINTER IN AZEROTH';
   const greeting = document.createElement('span');
-  greeting.className = 'wv-greeting';
-  greeting.textContent = 'A little magic for every road.';
+  greeting.className = 'frost-greeting';
+  greeting.textContent = 'The quiet of the frozen roads';
   const snowButton = document.createElement('button');
   snowButton.type = 'button';
-  snowButton.className = 'wv-snow-toggle';
+  snowButton.className = 'frost-snow-toggle';
   snowButton.setAttribute('aria-label', 'Snow animation');
-  inner.append(emblem, name, greeting, snowButton);
-  ribbon.append(inner);
+  ribbon.append(name, greeting, snowButton);
   header.querySelector('.site-bar').after(ribbon);
 
   const snow = document.createElement('div');
-  snow.className = 'wv-snow';
+  snow.className = 'frost-snow';
   snow.setAttribute('aria-hidden', 'true');
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 16; i++) {
     const flake = document.createElement('i');
-    flake.style.setProperty('--wv-left', (3 + i * 8.2) + '%');
-    flake.style.setProperty('--wv-duration', (9 + i % 4 * 2) + 's');
-    flake.style.setProperty('--wv-delay', (-i * 1.7) + 's');
-    flake.style.setProperty('--wv-size', (i % 3 === 0 ? 3 : 2) + 'px');
+    flake.style.setProperty('--flake-x', (2 + i * 6.1) + '%');
+    flake.style.setProperty('--flake-time', (12 + i % 5 * 2) + 's');
+    flake.style.setProperty('--flake-delay', (-i * 1.9) + 's');
+    flake.style.setProperty('--flake-size', (i % 3 === 0 ? 3 : 2) + 'px');
     snow.append(flake);
   }
   header.prepend(snow);
@@ -100,11 +89,16 @@
   motion.addEventListener('change', renderSnow);
   renderSnow();
 
-  const footer = document.querySelector('.site-footer-inner');
-  if (footer) {
-    const wish = document.createElement('p');
-    wish.className = 'wv-footer-wish';
-    wish.textContent = 'Warm fires. Good company. Happy Winter Veil, traveller.';
-    footer.append(wish);
-  }
+  // Existing shared links to past festivities continue to work after archiving.
+  const revealArchive = () => {
+    const key = location.hash.slice(1);
+    const target = key && document.getElementById(key);
+    const archive = target && target.closest('.frost-archive details');
+    if (archive && !archive.open) {
+      archive.open = true;
+      requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+    }
+  };
+  window.addEventListener('hashchange', revealArchive);
+  revealArchive();
 })();

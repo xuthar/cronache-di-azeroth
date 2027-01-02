@@ -1,0 +1,96 @@
+# profession|cap|faction|name|location|mapId|x|y|kind
+Alchemy|75|Alliance|Tel'Athir|Stormwind City, Mage Quarter|1453|55.5|85.6|Trainer
+Alchemy|75|Alliance|Alchemist Mallory|Elwynn Forest, road to Northshire|1429|39.8|48.6|Trainer
+Alchemy|75|Horde|Whuut|Orgrimmar, The Drag|1454|55.8|32.9|Trainer
+Alchemy|150|Alliance|Lilyssia Nightbreeze|Stormwind City, Mage Quarter|1453|55.7|86.1|Trainer
+Alchemy|150|Alliance|Tally Berryfizz|Ironforge, Tinker Town|1455|67.2|54.2|Trainer
+Alchemy|150|Horde|Yelmak|Orgrimmar, The Drag|1454|56.8|33.0|Trainer
+Alchemy|150|Both|Jaxin Chong|Stranglethorn Vale, Booty Bay|1434|28.0|78.0|Trainer
+Alchemy|225|Alliance|Ainethil|Darnassus, Craftsmen's Terrace|1457|54.9|24.0|Trainer
+Alchemy|225|Alliance|Linzy Blackbolt|Alterac Mountains, Dalaran|1416|18.6|62.4|Trainer
+Alchemy|225|Horde|Doctor Herbert Halsey|Undercity, Apothecarium|1458|47.8|73.3|Trainer
+Alchemy|300|Alliance|Kylanna Windwhisper|Feralas, Feathermoon Stronghold|1444|32.6|43.8|Trainer
+Alchemy|300|Horde|Rogvar|Swamp of Sorrows, Stonard|1435|48.5|55.8|Trainer
+Alchemy|300|Both|Master Mycologist Shurome|Felwood, Emerald Sanctuary|1448|51.4|82.0|Trainer
+Blacksmithing|75|Alliance|Smith Argus|Elwynn Forest, Goldshire|1429|41.7|65.5|Trainer
+Blacksmithing|75|Alliance|Dane Lindgren|Stormwind City, Dwarven District|1453|64.1|37.0|Trainer
+Blacksmithing|75|Horde|Ug'thok|Orgrimmar, Valley of Honor|1454|80.8|23.7|Trainer
+Blacksmithing|150|Alliance|Therum Deepforge|Stormwind City, Dwarven District|1453|63.7|37.0|Trainer
+Blacksmithing|150|Horde|Snarl|Orgrimmar, Valley of Honor|1454|79.6|23.3|Trainer
+Blacksmithing|225|Alliance|Bengus Deepforge|Ironforge, Great Forge|1455|52.5|41.5|Trainer
+Blacksmithing|225|Horde|Saru Steelfury|Orgrimmar, Valley of Honor|1454|82.3|23.0|Trainer
+Blacksmithing|300|Both|Brikk Keencraft|Stranglethorn Vale, Booty Bay|1434|29.0|75.6|Trainer
+Enchanting|75|Alliance|Betty Quin|Stormwind City, Mage Quarter|1453|43.2|63.8|Trainer
+Enchanting|75|Horde|Jhag|Orgrimmar, The Drag|1454|53.6|38.2|Trainer
+Enchanting|150|Alliance|Lucan Cordell|Stormwind City, Mage Quarter|1453|43.0|64.4|Trainer
+Enchanting|150|Alliance|Gimble Thistlefuzz|Ironforge, Great Forge|1455|60.0|45.4|Trainer
+Enchanting|150|Horde|Godan|Orgrimmar, The Drag|1454|53.8|38.4|Trainer
+Enchanting|225|Alliance|Kitta Firewind|Elwynn Forest, Tower of Azora|1429|64.8|70.6|Trainer
+Enchanting|225|Horde|Hgarth|Stonetalon Mountains, Sun Rock Retreat|1442|49.2|57.2|Trainer
+Enchanting|300|Both|Annora|Uldaman; pin ingresso posteriore, non NPC|1418|66.0|43.0|Trainer
+Engineering|75|Alliance|Sprite Jumpsprocket|Stormwind City, Dwarven District|1453|61.8|30.8|Trainer
+Engineering|75|Horde|Thund|Orgrimmar, Valley of Honor|1454|75.8|24.6|Trainer
+Engineering|75|Both|Tinkerwiz|The Barrens, Ratchet|1413|62.6|36.2|Trainer
+Engineering|150|Alliance|Lilliam Sparkspindle|Stormwind City, Dwarven District|1453|62.2|30.4|Trainer
+Engineering|150|Horde|Nogg|Orgrimmar, Valley of Honor|1454|75.8|25.2|Trainer
+Engineering|225|Alliance|Springspindle Fizzlegear|Ironforge, Tinker Town|1455|68.4|44.0|Trainer
+Engineering|225|Horde|Roxxik|Orgrimmar, Valley of Honor|1454|76.0|25.0|Trainer
+Engineering|300|Both|Buzzek Bracketswing|Tanaris, Gadgetzan|1446|52.2|27.6|Trainer
+Engineering|300|Both|Kaylaena Springwhisper|Mount Hyjal|2482|60.2|61.4|Trainer
+Leatherworking|75|Alliance|Adele Fielder|Elwynn Forest, Goldshire|1429|46.4|62.2|Trainer
+Leatherworking|75|Alliance|Randal Worth|Stormwind City, Old Town|1453|67.4|49.4|Trainer
+Leatherworking|75|Horde|Kamari|Orgrimmar, The Drag|1454|63.0|45.0|Trainer
+Leatherworking|150|Alliance|Simon Tanner|Stormwind City, Old Town|1453|67.2|49.4|Trainer
+Leatherworking|150|Horde|Karolek|Orgrimmar, The Drag|1454|62.8|44.4|Trainer
+Leatherworking|225|Alliance|Telonis|Darnassus, Craftsmen's Terrace|1457|64.4|21.4|Trainer
+Leatherworking|225|Horde|Una|Thunder Bluff|1456|41.4|42.6|Trainer
+Leatherworking|300|Alliance|Drakk Stonehand|Hinterlands, Aerie Peak, Wildhammer Keep|1425|13.4|43.4|Trainer
+Leatherworking|300|Horde|Hahrana Ironhide|Feralas, Camp Mojache|1444|74.4|43.0|Trainer
+Tailoring|75|Alliance|Lawrence Schneider|Stormwind City, Duncan's Textiles|1453|43.6|73.8|Trainer
+Tailoring|75|Alliance|Eldrin|Elwynn Forest, Eastvale Logging Camp|1429|79.2|69.0|Trainer
+Tailoring|75|Horde|Snang|Orgrimmar, The Drag|1454|63.0|49.6|Trainer
+Tailoring|150|Alliance|Sellandus|Stormwind City, Mage Quarter|1453|42.0|76.2|Trainer
+Tailoring|150|Horde|Magar|Orgrimmar, The Drag|1454|63.4|50.0|Trainer
+Tailoring|150|Both|Grarnik Goodstitch|Stranglethorn Vale, Booty Bay|1434|28.6|76.8|Trainer
+Tailoring|225|Alliance|Georgio Bolero|Stormwind City, Duncan's Textiles|1453|43.2|73.6|Trainer
+Tailoring|225|Horde|Josef Gregorian|Undercity, Magic Quarter|1458|70.6|30.6|Trainer
+Tailoring|300|Alliance|Timothy Worthington|Dustwallow Marsh, Theramore|1445|66.2|51.6|Trainer
+Tailoring|300|Horde|Daryl Stack|Hillsbrad Foothills, Tarren Mill|1424|63.6|20.8|Trainer
+Herbalism|75|Alliance|Nancy Songflower|Elwynn Forest, Northshire|1429|52.4|43.8|Trainer
+Herbalism|75,150,225,300|Alliance|Tannysa|Stormwind City, Mage Quarter|1453|44.8|77.0|Trainer
+Herbalism|75,150,225,300|Alliance|Firodren Mooncaller|Darnassus, Temple Gardens|1457|48.0|68.4|Trainer
+Herbalism|75,150,225,300|Horde|Jandi|Orgrimmar, The Drag|1454|55.6|39.6|Trainer
+Herbalism|75,150,225,300|Horde|Martha Alliestar|Undercity, Apothecarium|1458|54.6|50.4|Trainer
+Herbalism|150,225,300|Both|Flora Silverwind|Stranglethorn Vale, Booty Bay|1434|27.6|77.8|Trainer
+Mining|75|Alliance|Kelsey Fargo|Elwynn Forest, Northshire|1429|47.2|32.6|Trainer
+Mining|75,150,225,300|Alliance|Gelman Stonehand|Stormwind City, Dwarven District|1453|51.0|17.2|Trainer
+Mining|75,150,225,300|Alliance|Geofram Bouldertoe|Ironforge, Great Forge|1455|50.2|26.0|Trainer
+Mining|75,150,225,300|Horde|Makaru|Orgrimmar, Valley of Honor|1454|73.0|26.4|Trainer
+Mining|75,150,225,300|Horde|Brek Stonehoof|Thunder Bluff|1456|34.6|57.6|Trainer
+Mining|150,225,300|Both|Pikkle|Tanaris, Gadgetzan|1446|51.0|28.0|Trainer
+Skinning|75|Alliance|Riley Peltskinner|Elwynn Forest, Northshire|1429|47.0|39.8|Trainer
+Skinning|75,150,225,300|Alliance|Maris Granger|Stormwind City, Old Town|1453|67.8|49.0|Trainer
+Skinning|75,150,225,300|Alliance|Helene Peltskinner|Elwynn Forest, Goldshire|1429|46.2|62.2|Trainer
+Skinning|75,150,225,300|Horde|Thuwd|Orgrimmar, The Drag|1454|63.2|45.2|Trainer
+Skinning|75,150,225,300|Horde|Mooranta|Thunder Bluff|1456|44.6|43.0|Trainer
+Skinning|75,150,225,300|Both|Mendalass Tattermend|Zephras Isle, Shen'dar Village|2521|43.2|43.4|Trainer
+Cooking|75,150|Alliance|Tomas|Elwynn Forest, Goldshire|1429|44.2|66.0|Trainer
+Cooking|75,150|Alliance|Stephen Ryback|Stormwind City, Old Town|1453|78.2|53.0|Trainer
+Cooking|75,150|Horde|Zamja|Orgrimmar, The Drag|1454|57.6|53.6|Trainer
+Cooking|225|Alliance|Shandrina|Ashenvale, Silverwind Refuge|1440|49.6|67.0|Expert Cookbook
+Cooking|225|Horde|Wulan|Desolace, Shadowprey Village|1443|26.2|69.8|Expert Cookbook
+Cooking|300|Both|Dirge Quikcleave|Tanaris, Gadgetzan inn|1446|52.6|28.0|Clamlette Surprise #6610
+First Aid|75,150|Alliance|Michelle Belle|Elwynn Forest, Goldshire|1429|43.4|65.6|Trainer
+First Aid|75,150|Alliance|Shaina Fuller|Stormwind City, Cathedral of Light|1453|42.8|26.6|Trainer
+First Aid|75,150|Horde|Arnok|Orgrimmar, Valley of Spirits|1454|34.0|84.4|Trainer
+First Aid|225|Alliance|Deneb Walker|Arathi Highlands, Stromgarde Keep|1417|27.0|58.8|Expert First Aid - Under Wraps
+First Aid|225|Horde|Balai Lok'Wein|Dustwallow Marsh, Brackenwall Village|1445|36.4|30.4|Expert First Aid - Under Wraps
+First Aid|300|Alliance|Doctor Gustaf VanHowzen|Dustwallow Marsh, Theramore, Foothold Citadel|1445|67.6|48.8|Triage #6624
+First Aid|300|Horde|Doctor Gregory Victor|Arathi Highlands, Hammerfall|1417|73.4|36.8|Triage #6622
+Fishing|75,150|Alliance|Arnold Leland|Stormwind City, Trade District canal|1453|55.0|69.6|Trainer
+Fishing|75,150|Alliance|Harold Riggs|Wetlands, Menethil Harbor|1437|8.2|58.6|Trainer
+Fishing|75,150|Alliance|Lee Brown|Elwynn Forest, Goldshire|1429|47.6|62.2|Trainer
+Fishing|75,150|Horde|Lumak|Orgrimmar, Valley of Honor|1454|69.8|29.6|Trainer
+Fishing|75,150|Both|Myizz Luckycatch|Stranglethorn Vale, Booty Bay|1434|27.6|77.0|Trainer
+Fishing|225|Both|Old Man Heming|Stranglethorn Vale, Booty Bay|1434|27.4|77.0|Expert Fishing - The Bass and You
+Fishing|300|Both|Nat Pagle|Dustwallow Marsh, Tidefury Cove|1445|58.6|60.0|Nat Pagle, Angler Extreme #6607

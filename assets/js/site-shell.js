@@ -12,6 +12,11 @@
     link.textContent='Quest Atlas';
     oldLink.after(link);
   }
+  for (const oldLink of header.querySelectorAll('a[href$="/quest-atlas.html"]')) {
+    if (oldLink.parentElement.querySelector('a[href$="/profession-atlas.html"]')) continue;
+    const link=document.createElement('a'); link.href=new URL('profession-atlas.html',oldLink.href).href;
+    link.textContent='Professions'; oldLink.after(link);
+  }
   const groups = [...header.querySelectorAll('details')];
   const canonical = path => path.replace(/index\.html$/, '').replace(/\/$/, '');
   const current = canonical(location.pathname);

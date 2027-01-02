@@ -630,3 +630,52 @@ body[data-site-shell] .site-footer {
   @media(prefers-reduced-motion:reduce){.frost-snow,.frost-snow-toggle{display:none}.frost-snow i{animation:none}}
 }
 @media print{.frost-ribbon,.frost-snow{display:none!important}}
+
+/* Frostfall heraldry · locally hosted Cinzel (SIL OFL 1.1). */
+@font-face {
+  font-family: 'Cinzel'; font-style: normal; font-weight: 400 900;
+  font-display: swap; src: url('../fonts/cinzel-latin.woff2') format('woff2');
+}
+@media screen {
+  body[data-site-shell] .site-bar{min-height:145px;padding-block:12px}
+  body[data-site-shell] .site-brand{gap:clamp(14px,2.4vw,36px);max-width:100%}
+  body[data-site-shell] .site-brand>span{min-width:0}
+  body[data-site-shell] .site-crest{width:clamp(76px,10vw,130px);mix-blend-mode:normal;filter:drop-shadow(0 3px 4px #000b) drop-shadow(0 0 12px #9dd5ff65)}
+  body[data-site-shell] .site-wordmark {
+    font-family:Cinzel,Georgia,'Times New Roman',serif;font-weight:700;
+    font-size:clamp(1.7rem,3.8vw,3.7rem);line-height:1.04;letter-spacing:-.043em;
+    color:#e4f2ff;filter:drop-shadow(0 2px 1px #000b) drop-shadow(0 0 13px #7bb9dd4d);
+    text-shadow:none;
+    background:linear-gradient(180deg,#f9fdff 2%,#c4e3f7 38%,#93b7d1 58%,#ebf8ff 74%,#c1d9ee 93%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  body[data-site-shell] .site-wordmark i{
+    font-style:italic;font-family:Georgia,'Times New Roman',serif;font-weight:500;
+    text-transform:lowercase;letter-spacing:0;font-size:.57em;color:#acc9e4;
+    -webkit-text-fill-color:#bddbf4;position:relative;vertical-align:.09em
+  }
+  body[data-site-shell] .site-brand small {
+    display:flex;align-items:center;justify-content:center;gap:12px;color:#bed3e6;
+    font-family:Cinzel,Georgia,serif;font-weight:600;letter-spacing:.15em;
+    font-size:clamp(.55rem,.9vw,.76rem);margin-top:.65rem;line-height:1.4
+  }
+  body[data-site-shell] .site-brand small::before,body[data-site-shell] .site-brand small::after {
+    content:'';height:5px;width:clamp(14px,4vw,60px);flex:none;
+    background:linear-gradient(90deg,transparent 0%,#9dc8e6 90%,#e0f6ff 100%) center/100% 1px no-repeat,
+      linear-gradient(45deg,transparent 33%,#c3dff1 34%,#c3dff1 66%,transparent 67%) right center/5px 5px no-repeat
+  }
+  body[data-site-shell] .site-brand small::after{transform:scaleX(-1)}
+  body[data-site-shell] .frost-edition h1 {
+    font-family:Cinzel,Georgia,serif;font-weight:700;letter-spacing:-.045em;
+    font-size:clamp(2rem,4.2vw,3.8rem);text-shadow:0 3px 16px #0007
+  }
+  body[data-site-shell] .frost-edition h1 em{font-weight:600;font-style:normal;color:#bbe5ff}
+  @media(max-width:760px){
+    body[data-site-shell] .site-bar{min-height:100px;padding-block:10px}
+    body[data-site-shell] .site-brand{gap:9px}
+    body[data-site-shell] .site-crest{width:clamp(52px,12.5vw,85px)}
+    body[data-site-shell] .site-wordmark{font-size:clamp(1rem,3.5vw,2.2rem);line-height:1.14;letter-spacing:-.04em}
+    body[data-site-shell] .site-brand small{gap:6px;letter-spacing:.08em;font-size:clamp(.42rem,1.7vw,.62rem);margin-top:5px;text-align:center}
+    body[data-site-shell] .site-brand small::before,body[data-site-shell] .site-brand small::after{width:12px}
+  }
+}

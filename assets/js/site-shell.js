@@ -45,6 +45,8 @@
 
   // The cold season is shared by every page, including earlier static pages.
   document.body.dataset.siteSeason = 'frost';
+  const crest = header.querySelector('.site-crest');
+  if (crest) crest.src = new URL('../images/chronicles-crest-frost.webp', document.currentScript.src).href;
   const ribbon = document.createElement('div');
   ribbon.className = 'frost-ribbon';
   const name = document.createElement('span');

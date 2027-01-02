@@ -18,3 +18,6 @@ python scripts/profession-atlas/build.py /path/to/inputs assets/data/professions
 ```
 
 This produces `index.json` and per-profession metadata/recipe shards, but preserves `guide.json` and `trainers.tsv`. Review rank and quest notes before updating them. The generator and guide are original code and prose. No secrets or authentication required. The site uses exact latest known game build; if game data changes, rebuild and verify instead of claiming an automatic update occurred.
+
+## Teaching-item / pattern catalogue
+Run `python scripts/profession-atlas/patterns.py /path/to/inputs assets/data/professions` with the items, spells, NPCs and quests bulk JSONs from EverlookDB. Then gzip deterministically each *-patterns.json and pattern-refs.json (mtime=0); publish the .json.gz files and pattern-index.json. Catalog includes non-internal profession Recipe items and items linked to profession spells, including gathering manuals. Default view excludes items not marked obtainable. Source pairs are retained in full with item, quest and NPC names/locations resolved by ID; unnamed source types remain explicitly unknown. NPC evidence is not evidence of the item drop relationship; classic-only and community NPC data are labeled. No drop percentages or exact coordinates are invented.

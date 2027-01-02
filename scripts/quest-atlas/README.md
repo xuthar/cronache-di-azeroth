@@ -1,0 +1,15 @@
+# Forever quest atlas
+
+The public atlas is separate from the personal narrative quest journal. It combines quest IDs with the existing EU official profile (`live-blizzard/forever-progress.json`) and never modifies that profile. An active repeated quest takes priority over an old completed flag; the old completion remains counted in lifetime progress. A missing ID is **not** proof that a mission has never been accepted or is available to this character. Internal, faction/class gated, seasonal, cut or unreleased game records may occur. The level column is the quest level; minimum acceptance level is separately shown and may be absent. Unknown fields are left unknown.
+
+## Data and licenses
+
+`assets/data/quest-atlas/seed.json` is a compact derived factual index, GPL-3.0-only (license in the same folder). The source is intentionally distinct from the user interface. No quest descriptions, objectives or walkthroughs are copied. Source references:
+
+- Polestar Forever DB, 2026.12.1, client 1.60.1.71346, commit `faf271e1798a8e984bcf1983a5a5deb93d971d59`, `forever-db/data/quest.jsonl`, GPL-3.0-only; area labels from the same repo's `rust/tests/golden/codex/input/sources/wago/1.60.1.70450/AreaTable.csv` (game AreaTable). https://github.com/Polestar-Guides/polestar/tree/faf271e1798a8e984bcf1983a5a5deb93d971d59/forever-db
+- Forever Knowledge Base (QuestieDB, GPLv3), January 1, 2027, build 1.60.1.71619: https://gblaku.github.io/wow-forever-kb/api/quests.json and https://gblaku.github.io/wow-forever-kb/api/meta.json . https://github.com/gBlaku/wow-forever-kb
+- **Data from ForeverDB.net** (https://foreverdb.net), through the separately credited GPL mirror https://github.com/tyler3497/forever-quests/tree/main/foreverdb (snapshot 2026-11-02, build 1.60.1.70707); used only for factual category/zone/NPC names and missing IDs/levels. Its Classic-sourced location data is not evidence that a player can accept a quest today.
+
+Recreate the seed with Python `build-seed.py <polestar quest.jsonl> <forever-kb quests.json> <foreverdb mirror quests.json> <AreaTable.csv> <output>`. All matching is by integer quest ID, never by title. The generated index is a reference, not a fully verified live-world availability list. 
+
+`sync.mjs` retrieves the official static `static-forever-eu` quest areas, categories and types and their member quests via Blizzard's authenticated game data endpoints. It never uses account endpoints or publishes secrets. The workflow reuses the already configured Blizzard Actions credentials once weekly and on manual call; on invalid/incomplete fetch it leaves the previous catalog intact. The catalogue publishes on an independent `live-quest-atlas` branch; the existing scheduled character sync is unchanged. The page deduplicates all sources and marks entries present in Blizzard's catalog or profile. Official API index records contain names and categories, not a verified quest-level field; levels come from the cited community data. Additional unmatched IDs may have unknown level until another community update. The baseline personal fallback contains only public quest state from the already published feed. 

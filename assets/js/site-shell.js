@@ -4,6 +4,14 @@
   if (!header) return;
   const nav = header.querySelector('nav');
   const toggle = header.querySelector('.site-menu-toggle');
+  // Add the separate master quest atlas to the shared journey navigation.
+  for (const oldLink of header.querySelectorAll('a[href$="/missions.html"]')) {
+    if (oldLink.parentElement.querySelector('a[href$="/quest-atlas.html"]')) continue;
+    const link=document.createElement('a');
+    link.href=new URL('quest-atlas.html',oldLink.href).href;
+    link.textContent='Quest Atlas';
+    oldLink.after(link);
+  }
   const groups = [...header.querySelectorAll('details')];
   const canonical = path => path.replace(/index\.html$/, '').replace(/\/$/, '');
   const current = canonical(location.pathname);

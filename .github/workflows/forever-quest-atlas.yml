@@ -1,0 +1,45 @@
+name: Forever quest atlas catalog
+on:
+  schedule:
+    - cron: '35 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/forever-quest-atlas.yml'
+      - 'scripts/quest-atlas/sync.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: forever-quest-atlas-publish
+  cancel-in-progress: false
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify script
+        run: node --check scripts/quest-atlas/sync.mjs
+      - name: Import official Forever catalogue
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+        run: node scripts/quest-atlas/sync.mjs "$RUNNER_TEMP/quest-atlas.json"
+      - name: Publish catalogue on isolated branch
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          blob=$(git hash-object -w "$RUNNER_TEMP/quest-atlas.json")
+          tree=$(printf '100644 blob %s\tquest-atlas.json\n' "$blob" | git mktree)
+          if git fetch origin live-quest-atlas --depth=1; then
+            parent=$(git rev-parse FETCH_HEAD)
+            commit=$(git commit-tree "$tree" -p "$parent" -m 'Sync official Forever quest atlas')
+          else
+            commit=$(git commit-tree "$tree" -m 'Initial official Forever quest atlas')
+          fi
+          git push origin "$commit:refs/heads/live-quest-atlas"
